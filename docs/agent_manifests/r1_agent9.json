@@ -1,0 +1,359 @@
+{
+ "Intel": {
+  "methods": {
+   "regularUpdate": {
+    "ret": "void",
+    "args": ""
+   },
+   "frameDropChange": {
+    "ret": "void",
+    "args": "FrameDrop"
+   },
+   "targetFpsChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyThermalState": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "destroy": {
+    "ret": "void",
+    "args": ""
+   },
+   "restart": {
+    "ret": "void",
+    "args": ""
+   },
+   "getSucProb": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "findActInTable": {
+    "ret": "uint64_t",
+    "args": "std::__1::vector<std::__1::vector<ControllerAction, std::__1::allocator<ControllerAction> >, std::__1::allocator<std::__1::vector<ControllerAction, std::__1::allocator<ControllerAction> > > >&, std::__1::vector<ControllerAction, std::__1::allocator<ControllerAction> >"
+   },
+   "Intel": {
+    "ret": "void",
+    "args": ""
+   },
+   "~Intel": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "uint64_t",
+    "args": "std::__1::shared_ptr<SysRecorder>&"
+   },
+   "loadQtable": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::shared_ptr<SysRecorder>&"
+   },
+   "saveNewTable": {
+    "ret": "uint64_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::shared_ptr<SysRecorder>&"
+   },
+   "runIntel": {
+    "ret": "void",
+    "args": "bool, std::__1::shared_ptr<SysRecorder>&, std::__1::shared_ptr<SystemContainer>&"
+   },
+   "checkActionInTable": {
+    "ret": "uint64_t",
+    "args": "std::__1::vector<ControllerAction, std::__1::allocator<ControllerAction> >&"
+   },
+   "getTotalRewards": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<SysRecorder>&, int"
+   },
+   "isSufficient": {
+    "ret": "bool",
+    "args": ""
+   },
+   "isRandom": {
+    "ret": "bool",
+    "args": ""
+   },
+   "allowTryInsufficient": {
+    "ret": "void",
+    "args": ""
+   },
+   "allowTraining": {
+    "ret": "void",
+    "args": ""
+   },
+   "disallowTraining": {
+    "ret": "void",
+    "args": ""
+   },
+   "outputLog": {
+    "ret": "void",
+    "args": ""
+   },
+   "doDecision": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<SysRecorder>&, std::__1::map<CONTROLTYPE, ClusterInfo, std::__1::less<CONTROLTYPE>, std::__1::allocator<std::__1::pair<CONTROLTYPE const, ClusterInfo> > >&"
+   },
+   "updateIntel": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<SysRecorder>&"
+   },
+   "updateFeedbackconfig": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<SysRecorder>&"
+   }
+  },
+  "pseudocode": [
+   "0x18c328_Intel__findActInTable.c",
+   "0x18c53c_Intel__Intel.c",
+   "0x18c5f8_Intel___Intel.c",
+   "0x18c6c4_Intel___Intel.c",
+   "0x18c6e8_Intel__init.c",
+   "0x18c77c_Intel__saveNewTable.c",
+   "0x18c83c_Intel__runIntel.c",
+   "0x18c8f8_Intel__checkActionInTable.c",
+   "0x18c948_Intel__getTotalRewards.c",
+   "0x18cd6c_Intel__isSufficient.c",
+   "0x18cd74_Intel__isRandom.c",
+   "0x18cd7c_Intel__allowTryInsufficient.c",
+   "0x18cd88_Intel__allowTraining.c",
+   "0x18cd94_Intel__disallowTraining.c",
+   "0x18cd9c_Intel__outputLog.c",
+   "0x18cda8_Intel__doDecision.c",
+   "0x18cdbc_Intel__updateIntel.c",
+   "0x18cdf4_Intel__updateFeedbackconfig.c"
+  ]
+ },
+ "Reward": {
+  "methods": {
+   "Reward": {
+    "ret": "void",
+    "args": ""
+   },
+   "getFpsReward": {
+    "ret": "float",
+    "args": "float, float, int"
+   },
+   "getTempRew": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "getUsageRew": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "getCpuFreqRew": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "getGpuFreqRew": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "getGpuLoadRew": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "getFpsTrendReward": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "getStabRew": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "getCpuLoadRew": {
+    "ret": "int32_t",
+    "args": "float"
+   },
+   "getCpuBusyRew": {
+    "ret": "int",
+    "args": "float, int, int"
+   },
+   "getFrameTimeRew": {
+    "ret": "float",
+    "args": "float, float"
+   }
+  },
+  "pseudocode": [
+   "0x183a1c_Reward__Reward.c",
+   "0x183c50_Reward__getFpsReward.c",
+   "0x183d64_Reward__getFpsTrendReward.c",
+   "0x183d6c_Reward__getStabRew.c",
+   "0x183d90_Reward__getCpuLoadRew.c",
+   "0x183db8_Reward__getCpuBusyRew.c",
+   "0x183f30_Reward__getFrameTimeRew.c"
+  ]
+ },
+ "BaseReward": {
+  "methods": {
+   "BaseReward": {
+    "ret": "void",
+    "args": ""
+   },
+   "getTotal": {
+    "ret": "float",
+    "args": "std::__1::map<REWARDTYPE, float, std::__1::less<REWARDTYPE>, std::__1::allocator<std::__1::pair<REWARDTYPE const, float> > >"
+   }
+  },
+  "pseudocode": [
+   "0x1831a0_BaseReward__BaseReward.c",
+   "0x1831b0_BaseReward__getTotal.c"
+  ]
+ },
+ "Qlearning": {
+  "methods": {
+   "Qlearning": {
+    "ret": "void",
+    "args": ""
+   },
+   "~Qlearning": {
+    "ret": "void",
+    "args": ""
+   },
+   "regularUpdate": {
+    "ret": "void",
+    "args": ""
+   },
+   "restart": {
+    "ret": "void",
+    "args": ""
+   },
+   "destroy": {
+    "ret": "void",
+    "args": ""
+   },
+   "getMaxQ": {
+    "ret": "void",
+    "args": ""
+   },
+   "getActionSet": {
+    "ret": "QActionSet*",
+    "args": "int&"
+   },
+   "updateDecisions": {
+    "ret": "void",
+    "args": ""
+   },
+   "updateQState": {
+    "ret": "void",
+    "args": "QActionSet&, int&, std::__1::vector<float, std::__1::allocator<float> >&, int&"
+   },
+   "updateQTable": {
+    "ret": "void",
+    "args": "int, float, float"
+   },
+   "init": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<SysRecorder>&"
+   },
+   "loadQtable": {
+    "ret": "int32_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::shared_ptr<SysRecorder>&"
+   },
+   "saveNewTable": {
+    "ret": "bool",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::shared_ptr<SysRecorder>&"
+   },
+   "checkActionInTable": {
+    "ret": "void",
+    "args": "std::__1::vector<ControllerAction, std::__1::allocator<ControllerAction> >&"
+   },
+   "outputLog": {
+    "ret": "void",
+    "args": ""
+   },
+   "getStageReward": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<SysRecorder>&, std::__1::shared_ptr<SystemContainer>&"
+   },
+   "getAction": {
+    "ret": "void",
+    "args": "bool, std::__1::shared_ptr<SysRecorder>&, std::__1::shared_ptr<SystemContainer>&, int, int&"
+   },
+   "runIntel": {
+    "ret": "void",
+    "args": "bool, std::__1::shared_ptr<SysRecorder>&, std::__1::shared_ptr<SystemContainer>&"
+   }
+  },
+  "pseudocode": [
+   "0x12a7f8_std____shared_ptr_pointer_Qlearning__std__default_delete_Qlearning__st.c",
+   "0x17b084_Qlearning__Qlearning.c",
+   "0x17b1f8_Qlearning___Qlearning.c",
+   "0x17b438_Qlearning___Qlearning.c",
+   "0x17b45c_Qlearning__regularUpdate.c",
+   "0x17b4ac_Qlearning__restart.c",
+   "0x17b5f4_Qlearning__destroy.c",
+   "0x17b778_Qlearning__getMaxQ.c",
+   "0x17bbd8_Qlearning__getActionSet.c",
+   "0x17be9c_Qlearning__updateDecisions.c",
+   "0x17c25c_Qlearning__updateQState.c",
+   "0x17c888_Qlearning__updateQTable.c",
+   "0x17cb98_Qlearning__init.c",
+   "0x17d1c4_Qlearning__loadQtable.c",
+   "0x17d6a8_Qlearning__saveNewTable.c",
+   "0x17dbdc_Qlearning__checkActionInTable.c",
+   "0x17ddfc_Qlearning__outputLog.c",
+   "0x17e448_Qlearning__getStageReward.c",
+   "0x17e6a8_Qlearning__getAction.c",
+   "0x17f478_Qlearning__runIntel.c"
+  ]
+ },
+ "Qstate": {
+  "methods": {
+   "operator=": {
+    "ret": "Qstate",
+    "args": "Qstate&&"
+   },
+   "Qstate": {
+    "ret": "void",
+    "args": "Qstate const&"
+   },
+   "resize": {
+    "ret": "void",
+    "args": "int, bool"
+   },
+   "setAllQstateEmpty": {
+    "ret": "void",
+    "args": ""
+   },
+   "operator[]": {
+    "ret": "int64_t",
+    "args": "int"
+   },
+   "setStateCurrent": {
+    "ret": "void",
+    "args": "int, int"
+   },
+   "initStates": {
+    "ret": "void",
+    "args": "int, int"
+   },
+   "getQsateSize": {
+    "ret": "int",
+    "args": ""
+   },
+   "getQStateOfType": {
+    "ret": "uint32_t",
+    "args": "int, std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "getFrameTimeState": {
+    "ret": "int",
+    "args": "float, float"
+   }
+  },
+  "pseudocode": [
+   "0x17d050_Qstate__operator_.c",
+   "0x17fd24_Qstate__Qstate.c",
+   "0x18224c_Qstate__resize.c",
+   "0x1823fc_Qstate__setAllQstateEmpty.c",
+   "0x18251c_Qstate__operator__.c",
+   "0x182540_Qstate__setStateCurrent.c",
+   "0x1826e8_Qstate__setStateCurrent.c",
+   "0x182894_Qstate__initStates.c",
+   "0x1829a8_Qstate__getQsateSize.c",
+   "0x1829c8_Qstate__Qstate.c",
+   "0x182ba4_Qstate__getQStateOfType.c",
+   "0x182c38_Qstate__getFrameTimeState.c"
+  ]
+ }
+}

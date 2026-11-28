@@ -1,0 +1,82 @@
+{
+ "HighResolution": {
+  "methods": {
+   "notifyStateChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "HighResolution": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1980f8_HighResolution__notifyStateChange.c",
+   "0x198298_HighResolution__HighResolution.c"
+  ]
+ },
+ "FloatWindow": {
+  "methods": {
+   "FloatWindow": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyFloatWindow": {
+    "ret": "void",
+    "args": "bool"
+   }
+  },
+  "pseudocode": [
+   "0x197e64_FloatWindow__FloatWindow.c",
+   "0x197e74_FloatWindow__notifyFloatWindow.c"
+  ]
+ },
+ "FrameControl": {
+  "methods": {
+   "FrameControl": {
+    "ret": "void",
+    "args": ""
+   },
+   "makeControlRequest": {
+    "ret": "bool",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, int, float"
+   },
+   "setFps": {
+    "ret": "void",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, float"
+   },
+   "releaseRequest": {
+    "ret": "int32_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   }
+  },
+  "pseudocode": [
+   "0x18f2f4_FrameControl__FrameControl.c",
+   "0x18f344_FrameControl__makeControlRequest.c",
+   "0x18f9b4_FrameControl__setFps.c",
+   "0x18fb88_FrameControl__releaseRequest.c"
+  ]
+ },
+ "FpsCalculator": {
+  "methods": {
+   "update": {
+    "ret": "bool",
+    "args": "int"
+   }
+  },
+  "pseudocode": [
+   "0x132e90_FpsCalculator__update.c"
+  ]
+ },
+ "CpuBusyThreshold": {
+  "methods": {
+   "toString": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1647e0_CpuBusyThreshold__toString.c"
+  ]
+ }
+}

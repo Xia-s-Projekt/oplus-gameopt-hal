@@ -1,0 +1,99 @@
+
+/* ChargingStrategy::updateModel(FrsModel&, Json::Value const&) */
+
+void __thiscall
+ChargingStrategy::updateModel(ChargingStrategy *this,FrsModel *param_1,Value *param_2)
+
+{
+  void *pvVar1;
+  long lVar2;
+  int *piVar3;
+  int iVar4;
+  SceneCenter *pSVar5;
+  ulong uVar6;
+  int *piVar7;
+  ulong local_90;
+  undefined8 uStack_88;
+  void *local_80;
+  uint local_78 [4];
+  void *local_68;
+  int *local_60;
+  int *local_58;
+  undefined8 local_50;
+  long local_48;
+  
+  lVar2 = tpidr_el0;
+  local_48 = *(long *)(lVar2 + 0x28);
+  pthread_mutex_lock((pthread_mutex_t *)&DAT_001f0df8);
+  if (DAT_001f0e20 == (SceneCenter *)0x0) {
+    pSVar5 = operator_new(0x1f0);
+    SceneCenter::SceneCenter(pSVar5);
+    DAT_001f0e20 = pSVar5;
+  }
+  pSVar5 = DAT_001f0e20;
+  pthread_mutex_unlock((pthread_mutex_t *)&DAT_001f0df8);
+  iVar4 = SceneCenter::getSceneState(pSVar5,0xf);
+  uVar6 = Json::Value::isMember(param_2,"charging");
+  piVar3 = local_58;
+  if ((0 < iVar4) && ((uVar6 & 1) != 0)) {
+    local_60 = (int *)0x0;
+    local_58 = (int *)0x0;
+    local_50 = 0;
+    uVar6 = Json::Value::isMember(param_2,"charging");
+    piVar7 = (int *)0x0;
+    if ((uVar6 & 1) != 0) {
+      Json::Value::operator[](param_2,"charging");
+      Json::Value::asString();
+      uStack_88 = 0;
+      local_80 = (void *)0x0;
+      local_90 = 0x2c02;
+      GPA::parseArray((string *)local_78,(vector *)&local_60,(string *)&local_90);
+      if ((local_90 & 1) != 0) {
+        operator_delete(local_80);
+      }
+      if (((byte)local_78[0]._0_1_ & 1) != 0) {
+        operator_delete(local_68);
+      }
+      uVar6 = (long)local_58 - (long)local_60 >> 2;
+      local_78[0] = 0;
+      if (uVar6 < 2) {
+        std::vector<int,std::allocator<int>>::__append
+                  ((vector<int,std::allocator<int>> *)&local_60,2 - uVar6,(int *)local_78);
+      }
+      else if ((long)local_58 - (long)local_60 != 8) {
+        local_58 = local_60 + 2;
+      }
+      *(int *)(param_1 + 0x1c) = *(int *)(param_1 + 0x1c) + *local_60;
+      *(int *)(param_1 + 4) = *(int *)(param_1 + 4) + local_60[1];
+      piVar7 = local_60;
+    }
+    piVar3 = local_58;
+    if (0 < DAT_001f0800) {
+      FrsModel::toJsonString(param_1);
+      pvVar1 = (void *)((ulong)local_78 | 1);
+      if ((local_78[0] & 1) != 0) {
+        pvVar1 = local_68;
+      }
+      __android_log_print(3,"gameoptHal","ChargingStrategy: update frs model: %s",pvVar1);
+      piVar7 = local_60;
+      piVar3 = local_58;
+      if ((local_78[0] & 1) != 0) {
+        operator_delete(local_68);
+        piVar7 = local_60;
+        piVar3 = local_58;
+      }
+    }
+    local_58 = piVar7;
+    if (local_58 != (int *)0x0) {
+      operator_delete(local_58);
+      piVar3 = local_58;
+    }
+  }
+  local_58 = piVar3;
+  if (*(long *)(lVar2 + 0x28) != local_48) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}
+

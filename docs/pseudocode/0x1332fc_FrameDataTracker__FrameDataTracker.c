@@ -1,0 +1,91 @@
+
+/* FrameDataTracker::FrameDataTracker() */
+
+void __thiscall FrameDataTracker::FrameDataTracker(FrameDataTracker *this)
+
+{
+  *(undefined4 *)this = 0x3fc00000;
+  *(undefined4 *)(this + 0xc) = 0x14;
+  *(undefined8 *)(this + 4) = 0xffffffffffffffff;
+  *(undefined8 *)(this + 0x18) = 0;
+  *(undefined8 *)(this + 0x10) = 0;
+  *(undefined8 *)(this + 0x28) = 0;
+  *(undefined8 *)(this + 0x20) = 0;
+  *(undefined8 *)(this + 0x38) = 0;
+  *(undefined8 *)(this + 0x30) = 0;
+  this[0x40] = (FrameDataTracker)0x0;
+  *(FrameDataTracker **)(this + 0x48) = this + 0x48;
+  *(FrameDataTracker **)(this + 0x50) = this + 0x48;
+  *(undefined8 *)(this + 0x58) = 0;
+  *(FrameDataTracker **)(this + 0x60) = this + 0x60;
+  *(FrameDataTracker **)(this + 0x68) = this + 0x60;
+  *(undefined8 *)(this + 0x70) = 0;
+  *(undefined8 *)(this + 0x264) = 0x1e0000000a;
+  *(undefined8 *)(this + 0x25c) = 0x78;
+  *(undefined8 *)(this + 0x274) = 0xffffffff00000000;
+  *(undefined8 *)(this + 0x26c) = 0x500000005;
+  *(undefined4 *)(this + 0x27c) = 0xffffffff;
+  *(undefined8 *)(this + 0x90) = 0;
+  *(undefined8 *)(this + 0x88) = 0;
+  *(undefined8 *)(this + 0xa0) = 0;
+  *(undefined8 *)(this + 0x98) = 0;
+  *(undefined8 *)(this + 0xb0) = 0;
+  *(undefined8 *)(this + 0xa8) = 0;
+  *(undefined8 *)(this + 0xc0) = 0;
+  *(undefined8 *)(this + 0xb8) = 0;
+  *(undefined8 *)(this + 0xd0) = 0;
+  *(undefined8 *)(this + 200) = 0;
+  *(undefined8 *)(this + 0xe0) = 0;
+  *(undefined8 *)(this + 0xd8) = 0;
+  *(undefined8 *)(this + 0x110) = 0;
+  *(undefined8 *)(this + 0x108) = 0;
+  *(undefined8 *)(this + 0x120) = 0;
+  *(undefined8 *)(this + 0x118) = 0;
+  *(undefined8 *)(this + 0xf0) = 0;
+  *(undefined8 *)(this + 0xe8) = 0;
+  *(undefined8 *)(this + 0x130) = 0;
+  *(undefined8 *)(this + 0x128) = 0;
+  *(undefined8 *)(this + 0x140) = 0;
+  *(undefined8 *)(this + 0x138) = 0;
+  *(undefined8 *)(this + 0x100) = 0;
+  *(undefined8 *)(this + 0xf8) = 0;
+  *(undefined8 *)(this + 0x150) = 0;
+  *(undefined8 *)(this + 0x148) = 0;
+  *(undefined8 *)(this + 0x160) = 0;
+  *(undefined8 *)(this + 0x158) = 0;
+  *(undefined8 *)(this + 0x80) = 0;
+  *(undefined8 *)(this + 0x78) = 0;
+  *(undefined8 *)(this + 0x170) = 0;
+  *(undefined8 *)(this + 0x168) = 0;
+  *(undefined8 *)(this + 0x180) = 0;
+  *(undefined8 *)(this + 0x178) = 0;
+  *(undefined8 *)(this + 400) = 0;
+  *(undefined8 *)(this + 0x188) = 0;
+  *(undefined8 *)(this + 0x1a0) = 0;
+  *(undefined8 *)(this + 0x198) = 0;
+  *(undefined8 *)(this + 0x1b0) = 0;
+  *(undefined8 *)(this + 0x1a8) = 0;
+  *(undefined8 *)(this + 0x1c0) = 0;
+  *(undefined8 *)(this + 0x1b8) = 0;
+  *(undefined8 *)(this + 0x1d0) = 0;
+  *(undefined8 *)(this + 0x1c8) = 0;
+  *(undefined8 *)(this + 0x1e0) = 0;
+  *(undefined8 *)(this + 0x1d8) = 0;
+  *(undefined8 *)(this + 0x1f0) = 0;
+  *(undefined8 *)(this + 0x1e8) = 0;
+  *(undefined8 *)(this + 0x200) = 0;
+  *(undefined8 *)(this + 0x1f8) = 0;
+  *(undefined8 *)(this + 0x210) = 0;
+  *(undefined8 *)(this + 0x208) = 0;
+  *(undefined8 *)(this + 0x220) = 0;
+  *(undefined8 *)(this + 0x218) = 0;
+  *(undefined8 *)(this + 0x230) = 0;
+  *(undefined8 *)(this + 0x228) = 0;
+  *(undefined8 *)(this + 0x240) = 0;
+  *(undefined8 *)(this + 0x238) = 0;
+  *(undefined8 *)(this + 0x250) = 0;
+  *(undefined8 *)(this + 0x248) = 0;
+  *(undefined4 *)(this + 600) = 0;
+  return;
+}
+

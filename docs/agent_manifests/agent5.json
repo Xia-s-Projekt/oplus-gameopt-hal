@@ -1,0 +1,1328 @@
+{
+ "FreqControl": {
+  "methods": {
+   "FreqControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1639084
+   },
+   "deleteController": {
+    "ret": "void",
+    "args": "",
+    "addr": 1639604
+   },
+   "addMaxRequest": {
+    "ret": "void",
+    "args": "int, unsigned long",
+    "addr": 1643044
+   },
+   "addMinRequest": {
+    "ret": "void",
+    "args": "int, unsigned long",
+    "addr": 1646792
+   },
+   "releaseCoreControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1651664
+   },
+   "releaseCpuAll": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1652856
+   },
+   "reset": {
+    "ret": "void",
+    "args": "",
+    "addr": 1654428
+   },
+   "setMtkORMS": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1654496
+   },
+   "formatFreqString": {
+    "ret": "void",
+    "args": "",
+    "addr": 1654508
+   },
+   "formatMaxString": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1654664
+   },
+   "formatMinString": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1655296
+   },
+   "reformatFreqString": {
+    "ret": "void",
+    "args": "",
+    "addr": 1655844
+   },
+   "reformatMaxString": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1656000
+   },
+   "reformatMinString": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1656536
+   }
+  },
+  "pseudocode": [
+   "0x1901a4_FreqControl__freqWrite.c",
+   "0x1902ac_FreqControl__FreqControl.c",
+   "0x1904b4_FreqControl__deleteController.c",
+   "0x1904e8_FreqControl__doCpuMaxControl.c",
+   "0x191060_FreqControl__decideMax.c",
+   "0x191224_FreqControl__addMaxRequest.c",
+   "0x1913c8_FreqControl__doCpuMinControl.c",
+   "0x191f04_FreqControl__decideMin.c",
+   "0x1920c8_FreqControl__addMinRequest.c",
+   "0x19226c_FreqControl__releaseCpuMaxControl.c",
+   "0x192a94_FreqControl__releaseCpuMinControl.c",
+   "0x19327c_FreqControl__doCoreControl.c",
+   "0x1933d0_FreqControl__releaseCoreControl.c",
+   "0x1934ac_FreqControl__doBoost.c",
+   "0x1935d8_FreqControl__doAllControl.c",
+   "0x193728_FreqControl__releaseBoost.c",
+   "0x193774_FreqControl__releaseAllControl.c",
+   "0x193878_FreqControl__releaseCpuAll.c",
+   "0x193e9c_FreqControl__reset.c",
+   "0x193ee0_FreqControl__setMtkORMS.c",
+   "0x193eec_FreqControl__formatFreqString.c",
+   "0x193f88_FreqControl__formatMaxString.c",
+   "0x194200_FreqControl__formatMinString.c",
+   "0x194424_FreqControl__reformatFreqString.c",
+   "0x1944c0_FreqControl__reformatMaxString.c",
+   "0x1946d8_FreqControl__reformatMinString.c",
+   "0x1948f0_FreqControl__registerAuthority.c"
+  ]
+ },
+ "FreqGovernor": {
+  "methods": {
+   "FreqGovernor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1520140
+   },
+   "init": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1521572
+   },
+   "systemContainerConstruction": {
+    "ret": "void",
+    "args": "",
+    "addr": 1522224
+   },
+   "startService": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1522796
+   },
+   "checkSysDataStatus": {
+    "ret": "byte",
+    "args": "",
+    "addr": 1524252
+   },
+   "stopService": {
+    "ret": "void",
+    "args": "",
+    "addr": 1536620
+   },
+   "setFreqModel": {
+    "ret": "void",
+    "args": "FreqModel&",
+    "addr": 1536772
+   },
+   "setMainLoopState": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1536780
+   },
+   "initRecorder": {
+    "ret": "void",
+    "args": "",
+    "addr": 1536840
+   },
+   "notifyTunningStateChange": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1537288
+   },
+   "systemContainerDeconstruction": {
+    "ret": "void",
+    "args": "",
+    "addr": 1537920
+   },
+   "notifyFreqLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1538076
+   },
+   "notifyCoreControlChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1539388
+   },
+   "clear": {
+    "ret": "void",
+    "args": "",
+    "addr": 1540928
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1541048
+   },
+   "notifyFrameBudget": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1541224
+   },
+   "modeSwitch": {
+    "ret": "void",
+    "args": "FreqModel&",
+    "addr": 1541232
+   },
+   "notifyBoostStateChange": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1541412
+   },
+   "notifyIntervalChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1541520
+   },
+   "notifyBuckStateChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1541684
+   },
+   "notifyMFCpuLevel": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1541708
+   },
+   "notifyPowerSaveChange": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1541772
+   },
+   "notifyCpuBusyLimitChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1541792
+   },
+   "notifyDataTracker": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1541808
+   },
+   "notifyFrameDrop": {
+    "ret": "void",
+    "args": "FrameDrop",
+    "addr": 1542540
+   },
+   "~FreqGovernor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1775760
+   }
+  },
+  "pseudocode": [
+   "0x17320c_FreqGovernor__FreqGovernor.c",
+   "0x1737a4_FreqGovernor__init.c",
+   "0x173a30_FreqGovernor__systemContainerConstruction.c",
+   "0x173c6c_FreqGovernor__startService.c",
+   "0x17421c_FreqGovernor__checkSysDataStatus.c",
+   "0x174388_FreqGovernor__run.c",
+   "0x17726c_FreqGovernor__stopService.c",
+   "0x177304_FreqGovernor__setFreqModel.c",
+   "0x17730c_FreqGovernor__setMainLoopState.c",
+   "0x177348_FreqGovernor__initRecorder.c",
+   "0x177508_FreqGovernor__notifyTunningStateChange.c",
+   "0x177780_FreqGovernor__systemContainerDeconstruction.c",
+   "0x17781c_FreqGovernor__notifyFreqLimitChange.c",
+   "0x177d3c_FreqGovernor__notifyCoreControlChange.c",
+   "0x178340_FreqGovernor__clear.c",
+   "0x1783b8_FreqGovernor__notifyFrameProduce.c",
+   "0x178468_FreqGovernor__notifyFrameBudget.c",
+   "0x178470_FreqGovernor__modeSwitch.c",
+   "0x178524_FreqGovernor__notifyBoostStateChange.c",
+   "0x178590_FreqGovernor__notifyIntervalChange.c",
+   "0x1785c4_FreqGovernor__notifyFreqLimitChange.c",
+   "0x1785fc_FreqGovernor__notifyCoreControlChange.c",
+   "0x178634_FreqGovernor__notifyBuckStateChange.c",
+   "0x17864c_FreqGovernor__notifyMFCpuLevel.c",
+   "0x17868c_FreqGovernor__notifyPowerSaveChange.c",
+   "0x1786a0_FreqGovernor__notifyCpuBusyLimitChange.c",
+   "0x1786b0_FreqGovernor__notifyDataTracker.c",
+   "0x1786bc_FreqGovernor__notifyFastParamChange.c",
+   "0x178824_FreqGovernor__notifyfeedbackChange.c",
+   "0x17898c_FreqGovernor__notifyFrameDrop.c",
+   "0x178a00_FreqGovernor__notifyCpuBusyThreshold.c",
+   "0x178a44_FreqGovernor__notifyCpuLoadParams.c",
+   "0x1b1890_FreqGovernor___FreqGovernor.c"
+  ]
+ },
+ "FreqTunning": {
+  "methods": {
+   "registerFeature": {
+    "ret": "void",
+    "args": "GPAFEATURES",
+    "addr": 1766760
+   },
+   "FreqTunning": {
+    "ret": "void",
+    "args": "",
+    "addr": 1771600
+   },
+   "~FreqTunning": {
+    "ret": "void",
+    "args": "",
+    "addr": 1772288
+   },
+   "isFeatureEnable": {
+    "ret": "bool",
+    "args": "unsigned long",
+    "addr": 1772324
+   },
+   "featureStart": {
+    "ret": "bool",
+    "args": "FreqModel&",
+    "addr": 1772348
+   },
+   "featureStop": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1772960
+   },
+   "runControlThread": {
+    "ret": "void",
+    "args": "",
+    "addr": 1773024
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FreqModel&",
+    "addr": 1773712
+   },
+   "setFastParams": {
+    "ret": "void",
+    "args": "",
+    "addr": 1775248
+   },
+   "setFeedbackParams": {
+    "ret": "void",
+    "args": "",
+    "addr": 1775440
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1775632
+   },
+   "notifyTimeBudgetChange": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1775640
+   }
+  },
+  "pseudocode": [
+   "0x1b0850_FreqTunning__FreqTunning.c",
+   "0x1b09e0_FreqTunning___FreqTunning.c",
+   "0x1b0b00_FreqTunning___FreqTunning.c",
+   "0x1b0b24_FreqTunning__isFeatureEnable.c",
+   "0x1b0b3c_FreqTunning__featureStart.c",
+   "0x1b0da0_FreqTunning__featureStop.c",
+   "0x1b0de0_FreqTunning__runControlThread.c",
+   "0x1b1090_FreqTunning__updateModel.c",
+   "0x1b1690_FreqTunning__setFastParams.c",
+   "0x1b1750_FreqTunning__setFeedbackParams.c",
+   "0x1b1810_FreqTunning__notifyFrameProduce.c",
+   "0x1b1818_FreqTunning__notifyTimeBudgetChange.c"
+  ]
+ },
+ "FrameTunning": {
+  "methods": {
+   "FrameTunning": {
+    "ret": "void",
+    "args": "",
+    "addr": 1766276
+   },
+   "~FrameTunning": {
+    "ret": "void",
+    "args": "",
+    "addr": 1766716
+   },
+   "isFeatureEnable": {
+    "ret": "ulong",
+    "args": "unsigned long",
+    "addr": 1766752
+   },
+   "registerFeature": {
+    "ret": "void",
+    "args": "GPAFEATURES",
+    "addr": 1766760
+   },
+   "featureStart": {
+    "ret": "undefined8 __thiscall",
+    "args": "FrameModel&",
+    "addr": 1766872
+   },
+   "featureStop": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1767124
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FrameModel&",
+    "addr": 1767176
+   }
+  },
+  "pseudocode": [
+   "0x1af384_FrameTunning__FrameTunning.c",
+   "0x1af4a8_FrameTunning___FrameTunning.c",
+   "0x1af53c_FrameTunning___FrameTunning.c",
+   "0x1af560_FrameTunning__isFeatureEnable.c",
+   "0x1af5d8_FrameTunning__featureStart.c",
+   "0x1af6d4_FrameTunning__featureStop.c",
+   "0x1af708_FrameTunning__updateModel.c"
+  ]
+ },
+ "Frs": {
+  "methods": {
+   "registerFeature": {
+    "ret": "void",
+    "args": "GPAFEATURES",
+    "addr": 1766760
+   },
+   "Frs": {
+    "ret": "void",
+    "args": "",
+    "addr": 1769264
+   },
+   "~Frs": {
+    "ret": "void",
+    "args": "",
+    "addr": 1769548
+   },
+   "isFeatureEnable": {
+    "ret": "ulong",
+    "args": "unsigned long",
+    "addr": 1769648
+   },
+   "featureStart": {
+    "ret": "undefined8 __thiscall",
+    "args": "FrsModel&",
+    "addr": 1769656
+   },
+   "featureStop": {
+    "ret": "void",
+    "args": "",
+    "addr": 1769836
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FrsModel&",
+    "addr": 1769852
+   }
+  },
+  "pseudocode": [
+   "0x1af568_Frs__registerFeature.c",
+   "0x1aff30_Frs__Frs.c",
+   "0x1afff0_Frs___Frs.c",
+   "0x1b004c_Frs___Frs.c",
+   "0x1b00b0_Frs__isFeatureEnable.c",
+   "0x1b00b8_Frs__featureStart.c",
+   "0x1b016c_Frs__featureStop.c",
+   "0x1b017c_Frs__updateModel.c"
+  ]
+ },
+ "FrsGovernor": {
+  "methods": {
+   "FrsGovernor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1514048
+   },
+   "initModel": {
+    "ret": "void",
+    "args": "FrsModel&",
+    "addr": 1514144
+   },
+   "notifyEnvTemp": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1514832
+   },
+   "notifyShellTemp": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1514976
+   },
+   "makeFrameControl": {
+    "ret": "uint",
+    "args": "int, float",
+    "addr": 1515268
+   },
+   "resetFps": {
+    "ret": "void",
+    "args": "",
+    "addr": 1515980
+   },
+   "notifyTempOffsetChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1516384
+   },
+   "notifyTempGapChange": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1516456
+   },
+   "notifyMinimumFpsChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1516528
+   },
+   "notifyStartTempChange": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1516600
+   },
+   "notifyTargetTempChange": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1516672
+   },
+   "notifySlopChange": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1516744
+   },
+   "notifyMidPositionChange": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1516816
+   },
+   "notifySpeedChange": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1516888
+   }
+  },
+  "pseudocode": [
+   "0x171a40_FrsGovernor__FrsGovernor.c",
+   "0x171aa0_FrsGovernor__initModel.c",
+   "0x171d50_FrsGovernor__notifyEnvTemp.c",
+   "0x171de0_FrsGovernor__notifyShellTemp.c",
+   "0x171f04_FrsGovernor__makeFrameControl.c",
+   "0x1721cc_FrsGovernor__resetFps.c",
+   "0x172360_FrsGovernor__notifyTempOffsetChange.c",
+   "0x1723a8_FrsGovernor__notifyTempGapChange.c",
+   "0x1723f0_FrsGovernor__notifyMinimumFpsChange.c",
+   "0x172438_FrsGovernor__notifyStartTempChange.c",
+   "0x172480_FrsGovernor__notifyTargetTempChange.c",
+   "0x1724c8_FrsGovernor__notifySlopChange.c",
+   "0x172510_FrsGovernor__notifyMidPositionChange.c",
+   "0x172558_FrsGovernor__notifySpeedChange.c"
+  ]
+ },
+ "FrameGovernor": {
+  "methods": {
+   "FrameGovernor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1501552
+   },
+   "~FrameGovernor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1501896
+   },
+   "releaseControl": {
+    "ret": "uint",
+    "args": "",
+    "addr": 1502116
+   },
+   "initModel": {
+    "ret": "void",
+    "args": "FrameModel&",
+    "addr": 1502372
+   },
+   "notifyTargetFps": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1504340
+   },
+   "notifyTemp": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1504852
+   },
+   "calculateFps": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1505324
+   },
+   "decideFps": {
+    "ret": "int",
+    "args": "",
+    "addr": 1507848
+   },
+   "makeControl": {
+    "ret": "uint",
+    "args": "int, float",
+    "addr": 1508332
+   },
+   "setRefreshRate": {
+    "ret": "void",
+    "args": "int, float",
+    "addr": 1508888
+   },
+   "notifyEnvTemp": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1509148
+   },
+   "getNLFrameLimit": {
+    "ret": "ulong",
+    "args": "float, int&",
+    "addr": 1509284
+   },
+   "recalculate": {
+    "ret": "void",
+    "args": "",
+    "addr": 1510016
+   },
+   "endLoop": {
+    "ret": "void",
+    "args": "",
+    "addr": 1510304
+   },
+   "resetFps": {
+    "ret": "void",
+    "args": "",
+    "addr": 1510432
+   },
+   "notifyFpsRangeChange": {
+    "ret": "void",
+    "args": "Range&",
+    "addr": 1510880
+   },
+   "notifyTempOffsetChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1511540
+   }
+  },
+  "pseudocode": [
+   "0x16e970_FrameGovernor__FrameGovernor.c",
+   "0x16eac8_FrameGovernor___FrameGovernor.c",
+   "0x16eba4_FrameGovernor__releaseControl.c",
+   "0x16eca4_FrameGovernor__initModel.c",
+   "0x16f18c_FrameGovernor__notifyResetScenes.c",
+   "0x16f454_FrameGovernor__notifyTargetFps.c",
+   "0x16f654_FrameGovernor__notifyTemp.c",
+   "0x16f82c_FrameGovernor__calculateFps.c",
+   "0x170208_FrameGovernor__decideFps.c",
+   "0x1703ec_FrameGovernor__makeControl.c",
+   "0x170618_FrameGovernor__setRefreshRate.c",
+   "0x17071c_FrameGovernor__notifyEnvTemp.c",
+   "0x1707a4_FrameGovernor__getNLFrameLimit.c",
+   "0x170a80_FrameGovernor__recalculate.c",
+   "0x170ba0_FrameGovernor__endLoop.c",
+   "0x170c20_FrameGovernor__resetFps.c",
+   "0x170de0_FrameGovernor__notifyFpsRangeChange.c",
+   "0x171074_FrameGovernor__notifyTempOffsetChange.c",
+   "0x17116c_FrameGovernor__notifyShapeChange.c",
+   "0x171274_FrameGovernor__notifyNLShape.c"
+  ]
+ },
+ "FrameBudget": {
+  "methods": {
+   "FrameBudget": {
+    "ret": "void",
+    "args": "",
+    "addr": 1389164
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "int, long",
+    "addr": 1389444
+   },
+   "addFrameInterval": {
+    "ret": "bool",
+    "args": "int, long",
+    "addr": 1390128
+   },
+   "calibrateConsumeTime": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1390432
+   },
+   "reset": {
+    "ret": "void",
+    "args": "",
+    "addr": 1390580
+   },
+   "notifyTargetFpsChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1390740
+   },
+   "notifyThermalFpsChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1390980
+   },
+   "registerFpsCallback": {
+    "ret": "void",
+    "args": "",
+    "addr": 1391420
+   }
+  },
+  "pseudocode": [
+   "0x15326c_FrameBudget__FrameBudget.c",
+   "0x153384_FrameBudget__notifyFrameProduce.c",
+   "0x153630_FrameBudget__addFrameInterval.c",
+   "0x153760_FrameBudget__calibrateConsumeTime.c",
+   "0x1537f4_FrameBudget__reset.c",
+   "0x153894_FrameBudget__notifyTargetFpsChange.c",
+   "0x153984_FrameBudget__notifyThermalFpsChange.c",
+   "0x153b3c_FrameBudget__registerFpsCallback.c"
+  ]
+ },
+ "FrameControl": {
+  "methods": {
+   "FrameControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1635060
+   }
+  },
+  "pseudocode": [
+   "0x18f2f4_FrameControl__FrameControl.c",
+   "0x18f344_FrameControl__makeControlRequest.c",
+   "0x18f9b4_FrameControl__setFps.c",
+   "0x18fb88_FrameControl__releaseRequest.c"
+  ]
+ },
+ "FrameDataTracker": {
+  "methods": {
+   "FrameDataTracker": {
+    "ret": "void",
+    "args": "",
+    "addr": 1258236
+   },
+   "notifyProduceFrame": {
+    "ret": "void",
+    "args": "long",
+    "addr": 1258452
+   },
+   "monitorFpsForDynamicBoost": {
+    "ret": "void",
+    "args": "long",
+    "addr": 1258976
+   },
+   "printFps": {
+    "ret": "void",
+    "args": "",
+    "addr": 1259672
+   },
+   "notifyCalculateFpsChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1260080
+   },
+   "reset": {
+    "ret": "void",
+    "args": "",
+    "addr": 1260500
+   },
+   "registerFpsCallback": {
+    "ret": "void",
+    "args": "",
+    "addr": 1260852
+   }
+  },
+  "pseudocode": [
+   "0x1332fc_FrameDataTracker__FrameDataTracker.c",
+   "0x1333d4_FrameDataTracker__notifyProduceFrame.c",
+   "0x1335e0_FrameDataTracker__monitorFpsForDynamicBoost.c",
+   "0x133898_FrameDataTracker__printFps.c",
+   "0x133a30_FrameDataTracker__notifyCalculateFpsChange.c",
+   "0x133bd4_FrameDataTracker__reset.c",
+   "0x133d34_FrameDataTracker__registerFpsCallback.c"
+  ]
+ },
+ "FrameInsert": {
+  "methods": {
+   "FrameInsert": {
+    "ret": "void",
+    "args": "",
+    "addr": 1671364
+   },
+   "frameInsertChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1671416
+   }
+  },
+  "pseudocode": [
+   "0x1980c4_FrameInsert__FrameInsert.c"
+  ]
+ },
+ "FpsCalculator": {
+  "methods": {
+   "update": {
+    "ret": "bool",
+    "args": "int",
+    "addr": 1257104
+   }
+  },
+  "pseudocode": [
+   "0x132e90_FpsCalculator__update.c"
+  ]
+ },
+ "HighResolution": {
+  "methods": {
+   "notifyStateChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1671416
+   },
+   "HighResolution": {
+    "ret": "void",
+    "args": "",
+    "addr": 1671832
+   }
+  },
+  "pseudocode": [
+   "0x1980f8_HighResolution__notifyStateChange.c",
+   "0x198298_HighResolution__HighResolution.c"
+  ]
+ },
+ "FloatWindow": {
+  "methods": {
+   "FloatWindow": {
+    "ret": "void",
+    "args": "",
+    "addr": 1670756
+   },
+   "notifyFloatWindow": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1670772
+   }
+  },
+  "pseudocode": [
+   "0x197e64_FloatWindow__FloatWindow.c",
+   "0x197e74_FloatWindow__notifyFloatWindow.c"
+  ]
+ },
+ "CpuGovernor": {
+  "methods": {
+   "CpuGovernor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1671956
+   },
+   "getCpuGovernor": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1673612
+   },
+   "isMultiTLEnable": {
+    "ret": "bool",
+    "args": "int",
+    "addr": 1674152
+   },
+   "resetTLControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1675144
+   },
+   "releaseTLControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1675416
+   }
+  },
+  "pseudocode": [
+   "0x198314_CpuGovernor__CpuGovernor.c",
+   "0x1983ec_CpuGovernor__doTLControl.c",
+   "0x1985fc_CpuGovernor__readOriginTargetLoad.c",
+   "0x19898c_CpuGovernor__getCpuGovernor.c",
+   "0x198ba8_CpuGovernor__isMultiTLEnable.c",
+   "0x198d04_CpuGovernor__writeTargetLoad.c",
+   "0x198f88_CpuGovernor__resetTLControl.c",
+   "0x199098_CpuGovernor__releaseTLControl.c"
+  ]
+ },
+ "CpuControlPanel": {
+  "methods": {
+   "CpuControlPanel": {
+    "ret": "void",
+    "args": "",
+    "addr": 1676888
+   },
+   "reset": {
+    "ret": "void",
+    "args": "",
+    "addr": 1676948
+   },
+   "init": {
+    "ret": "void",
+    "args": "",
+    "addr": 1677016
+   },
+   "updateShellTemp": {
+    "ret": "void",
+    "args": "float",
+    "addr": 1677352
+   },
+   "setLimitHighTemp": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1678128
+   },
+   "isCpuCtrlPaneEnable": {
+    "ret": "CpuControlPanel",
+    "args": "",
+    "addr": 1679284
+   },
+   "getFreqLevelArray": {
+    "ret": "void",
+    "args": "",
+    "addr": 1679292
+   },
+   "isCpuCtrlHighTemp": {
+    "ret": "CpuControlPanel",
+    "args": "",
+    "addr": 1679408
+   }
+  },
+  "pseudocode": [
+   "0x199658_CpuControlPanel__CpuControlPanel.c",
+   "0x199694_CpuControlPanel__reset.c",
+   "0x1996d8_CpuControlPanel__init.c",
+   "0x199828_CpuControlPanel__updateShellTemp.c",
+   "0x199a10_CpuControlPanel__notifyHighTempStateChange.c",
+   "0x199b30_CpuControlPanel__setLimitHighTemp.c",
+   "0x199bac_CpuControlPanel__setCpuCtrlPanelState.c",
+   "0x199ca8_CpuControlPanel__setCpuCtrlPanelFreqs.c",
+   "0x199fb4_CpuControlPanel__isCpuCtrlPaneEnable.c",
+   "0x199fbc_CpuControlPanel__getFreqLevelArray.c",
+   "0x19a030_CpuControlPanel__isCpuCtrlHighTemp.c"
+  ]
+ },
+ "MemFreqControl": {
+  "methods": {
+   "MemFreqControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1690652
+   }
+  },
+  "pseudocode": [
+   "0x19cc1c_MemFreqControl__MemFreqControl.c",
+   "0x19cc20_MemFreqControl__writeControl.c",
+   "0x19d2bc_MemFreqControl__doMemFreqControl.c",
+   "0x19d32c_MemFreqControl__doDdrControl.c",
+   "0x19d4c4_MemFreqControl__releaseMemFreqControl.c",
+   "0x19d564_MemFreqControl__releaseDdrControl.c"
+  ]
+ },
+ "ScreenModeControl": {
+  "methods": {
+   "ScreenModeControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1689376
+   },
+   "setRefreshRate": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1689916
+   }
+  },
+  "pseudocode": [
+   "0x19c720_ScreenModeControl__ScreenModeControl.c",
+   "0x19c738_ScreenModeControl__makeRequest.c",
+   "0x19c93c_ScreenModeControl__setRefreshRate.c",
+   "0x19caf0_ScreenModeControl__releaseRequest.c"
+  ]
+ },
+ "GeneralControl": {
+  "methods": {
+   "GeneralControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1759712
+   },
+   "init": {
+    "ret": "void",
+    "args": "CommonModel&",
+    "addr": 1759836
+   },
+   "startControl": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1759944
+   },
+   "doBusNoLimit": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1760932
+   },
+   "setTargetLoad": {
+    "ret": "void",
+    "args": "",
+    "addr": 1761176
+   },
+   "setCpusCtrl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1761364
+   },
+   "resetControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1762104
+   },
+   "pipelineBoostControl": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1762784
+   },
+   "loadBalanceControl": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1763028
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "CommonModel&",
+    "addr": 1763268
+   },
+   "setRtg": {
+    "ret": "void",
+    "args": "",
+    "addr": 1764444
+   }
+  },
+  "pseudocode": [
+   "0x1ad9e0_GeneralControl__GeneralControl.c",
+   "0x1ada5c_GeneralControl__init.c",
+   "0x1adac8_GeneralControl__startControl.c",
+   "0x1adea4_GeneralControl__doBusNoLimit.c",
+   "0x1adf98_GeneralControl__setTargetLoad.c",
+   "0x1ae054_GeneralControl__setCpusCtrl.c",
+   "0x1ae338_GeneralControl__resetControl.c",
+   "0x1ae5e0_GeneralControl__pipelineBoostControl.c",
+   "0x1ae6d4_GeneralControl__loadBalanceControl.c",
+   "0x1ae7c4_GeneralControl__updateModel.c",
+   "0x1aec5c_GeneralControl__setRtg.c"
+  ]
+ },
+ "CoreControl": {
+  "methods": {
+   "CoreControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1657752
+   },
+   "coreCtrlRead": {
+    "ret": "int",
+    "args": "int",
+    "addr": 1659396
+   },
+   "init": {
+    "ret": "void",
+    "args": "",
+    "addr": 1660180
+   }
+  },
+  "pseudocode": [
+   "0x194b98_CoreControl__CoreControl.c",
+   "0x195204_CoreControl__coreCtrlRead.c",
+   "0x1952d0_CoreControl__coreCtrlWrite.c",
+   "0x195370_CoreControl__writeControl.c",
+   "0x195514_CoreControl__init.c",
+   "0x195638_CoreControl__releaseCoreControl.c",
+   "0x1957a0_CoreControl__saveCoreCtlDefaultConfig.c",
+   "0x1957bc_CoreControl__doCoreControl.c"
+  ]
+ },
+ "PartialControl": {
+  "methods": {
+   "PartialControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1661768
+   },
+   "partialCtrlRead": {
+    "ret": "int",
+    "args": "int",
+    "addr": 1662808
+   },
+   "partialCtrlWrite": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1663032
+   },
+   "releasePartialControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1663596
+   }
+  },
+  "pseudocode": [
+   "0x195b48_PartialControl__PartialControl.c",
+   "0x195f58_PartialControl__partialCtrlRead.c",
+   "0x196038_PartialControl__partialCtrlWrite.c",
+   "0x196184_PartialControl__doPartialControl.c",
+   "0x19626c_PartialControl__releasePartialControl.c"
+  ]
+ },
+ "CgroupControl": {
+  "methods": {
+   "CgroupControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1681724
+   },
+   "releaseAll": {
+    "ret": "void",
+    "args": "",
+    "addr": 1682904
+   },
+   "getCpusetCpusPath": {
+    "ret": "void",
+    "args": "OPLUS_CGROUP",
+    "addr": 1683000
+   },
+   "getOriginCpusValue": {
+    "ret": "void",
+    "args": "OPLUS_CGROUP",
+    "addr": 1683272
+   }
+  },
+  "pseudocode": [
+   "0x19a93c_CgroupControl__CgroupControl.c",
+   "0x19add8_CgroupControl__releaseAll.c",
+   "0x19ae38_CgroupControl__getCpusetCpusPath.c",
+   "0x19af48_CgroupControl__getOriginCpusValue.c",
+   "0x19b0a0_CgroupControl__doCpusControl.c",
+   "0x19b79c_CgroupControl__applyCpusControl.c"
+  ]
+ },
+ "EDControl": {
+  "methods": {
+   "EDControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1679848
+   },
+   "registerEDSignalHandler": {
+    "ret": "void",
+    "args": "",
+    "addr": 1680848
+   },
+   "unregisterEDSignalHandler": {
+    "ret": "void",
+    "args": "",
+    "addr": 1681576
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "",
+    "addr": 1681712
+   }
+  },
+  "pseudocode": [
+   "0x19a1e8_EDControl__EDControl.c",
+   "0x19a368_EDControl__constructBoostModel.c",
+   "0x19a5d0_EDControl__registerEDSignalHandler.c",
+   "0x19a8a8_EDControl__unregisterEDSignalHandler.c",
+   "0x19a930_EDControl__notifyFrameProduce.c"
+  ]
+ },
+ "OrmsControl": {
+  "methods": {
+   "OrmsControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1664088
+   },
+   "freqControlData": {
+    "ret": "void",
+    "args": "int, ORMSCONTROLTYPE, unsigned long",
+    "addr": 1664432
+   },
+   "sendControlData": {
+    "ret": "void",
+    "args": "",
+    "addr": 1664480
+   },
+   "resetControlData": {
+    "ret": "void",
+    "args": "",
+    "addr": 1664688
+   }
+  },
+  "pseudocode": [
+   "0x196458_OrmsControl__OrmsControl.c",
+   "0x1965b0_OrmsControl__freqControlData.c",
+   "0x1965e0_OrmsControl__sendControlData.c",
+   "0x1966b0_OrmsControl__resetControlData.c"
+  ]
+ },
+ "RtgColocate": {
+  "methods": {
+   "~RtgColocate": {
+    "ret": "void",
+    "args": "",
+    "addr": 1222648
+   },
+   "RtgColocate": {
+    "ret": "void",
+    "args": "",
+    "addr": 1664996
+   },
+   "enableRtgColocate": {
+    "ret": "void",
+    "args": "",
+    "addr": 1665292
+   },
+   "disableRtgColocate": {
+    "ret": "void",
+    "args": "",
+    "addr": 1665908
+   },
+   "setRtgColocate": {
+    "ret": "void",
+    "args": "",
+    "addr": 1666524
+   }
+  },
+  "pseudocode": [
+   "0x1967e4_RtgColocate__RtgColocate.c",
+   "0x19690c_RtgColocate__enableRtgColocate.c",
+   "0x196b74_RtgColocate__disableRtgColocate.c",
+   "0x196ddc_RtgColocate__setRtgColocate.c"
+  ]
+ },
+ "FakeCpuMaxFreq": {
+  "methods": {
+   "setFake": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1667640
+   },
+   "enableFake": {
+    "ret": "uint",
+    "args": "",
+    "addr": 1667764
+   },
+   "disableFake": {
+    "ret": "uint",
+    "args": "",
+    "addr": 1668056
+   }
+  },
+  "pseudocode": [
+   "0x197238_FakeCpuMaxFreq__setFake.c",
+   "0x1972b4_FakeCpuMaxFreq__enableFake.c",
+   "0x1973d8_FakeCpuMaxFreq__disableFake.c"
+  ]
+ },
+ "UahControl": {
+  "methods": {
+   "UahControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1686080
+   },
+   "ruleCtl": {
+    "ret": "undefined4 __thiscall",
+    "args": "UahRuleCmd, int",
+    "addr": 1686100
+   }
+  },
+  "pseudocode": [
+   "0x19ba40_UahControl__UahControl.c",
+   "0x19ba54_UahControl__ruleCtl.c",
+   "0x19bd0c_UahControl__makeResourceInfo.c",
+   "0x19c044_UahControl__ruleCtl.c"
+  ]
+ },
+ "BaseFeature": {
+  "methods": {
+   "isFeatureEnable": {
+    "ret": "bool",
+    "args": "unsigned long",
+    "addr": 1222492
+   },
+   "registerFeatures": {
+    "ret": "void",
+    "args": "GPAFEATURES, BaseFeature*",
+    "addr": 1222644
+   },
+   "BaseFeature": {
+    "ret": "void",
+    "args": "",
+    "addr": 1756788
+   },
+   "~BaseFeature": {
+    "ret": "void",
+    "args": "",
+    "addr": 1757148
+   },
+   "getFeatureType": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1757216
+   }
+  },
+  "pseudocode": [
+   "0x1ace74_BaseFeature__BaseFeature.c",
+   "0x1acfa0_BaseFeature___BaseFeature.c",
+   "0x1acfdc_BaseFeature___BaseFeature.c",
+   "0x1ad020_BaseFeature__getFeatureType.c"
+  ]
+ },
+ "CpuBusyThreshold": {
+  "methods": {
+   "toString": {
+    "ret": "void",
+    "args": "",
+    "addr": 1460192
+   }
+  },
+  "pseudocode": [
+   "0x1647e0_CpuBusyThreshold__toString.c"
+  ]
+ },
+ "CpuCluster": {
+  "methods": {
+   "CpuCluster": {
+    "ret": "void",
+    "args": "CpuCluster const&",
+    "addr": 1720696
+   }
+  },
+  "pseudocode": [
+   "0x1a4178_CpuCluster__CpuCluster.c"
+  ]
+ }
+}

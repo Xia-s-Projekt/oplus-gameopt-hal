@@ -1,0 +1,8 @@
+CompileFlags:
+  Add:
+    - -Iinclude
+  Compiler:
+    clangd: clangd
+Diagnostics:
+  Suppress:
+    - pp_file_not_found

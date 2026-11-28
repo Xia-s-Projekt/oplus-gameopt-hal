@@ -1,0 +1,1434 @@
+{
+ "GameScene": {
+  "methods": {
+   "GameScene": {
+    "ret": "void",
+    "args": "",
+    "addr": 1778484
+   },
+   "~GameScene": {
+    "ret": "void",
+    "args": "",
+    "addr": 1790240
+   },
+   "addMapSignal": {
+    "ret": "void",
+    "args": "",
+    "addr": 1790304
+   },
+   "addGameSceneToRecognize": {
+    "ret": "void",
+    "args": "GAMESCENETYPE, SceneStrategy&",
+    "addr": 1792696
+   },
+   "runMainLoop": {
+    "ret": "void",
+    "args": "",
+    "addr": 1808300
+   },
+   "getSceneName": {
+    "ret": "void",
+    "args": "GAMESCENETYPE",
+    "addr": 1817484
+   },
+   "notifyGameScene": {
+    "ret": "void",
+    "args": "GAMESCENETYPE",
+    "addr": 1818228
+   },
+   "start": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1825292
+   },
+   "prepare": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1825944
+   },
+   "stop": {
+    "ret": "void",
+    "args": "",
+    "addr": 1828232
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1830072
+   },
+   "notifyDrawcall": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1831332
+   },
+   "notifyGameSignalChange": {
+    "ret": "void",
+    "args": "int, int, int",
+    "addr": 1831784
+   },
+   "notifyMDVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1836124
+   },
+   "notifyMDCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1836344
+   },
+   "notifyLYVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1836520
+   },
+   "notifyLYCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1836696
+   },
+   "notifyCYJYVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1836872
+   },
+   "notifyDQVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1837048
+   },
+   "notifyDQCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1837224
+   },
+   "notifyYXGVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1837400
+   },
+   "notifyXMVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1837576
+   },
+   "notifyXMCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1837752
+   },
+   "notifyFDVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1837928
+   },
+   "notifyFDCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1838104
+   },
+   "notifyAbypass": {
+    "ret": "void",
+    "args": "",
+    "addr": 1838280
+   },
+   "notifyTcg": {
+    "ret": "void",
+    "args": "",
+    "addr": 1838456
+   },
+   "sendMessage": {
+    "ret": "void",
+    "args": "GameMessage const&",
+    "addr": 1838632
+   },
+   "handleMessage": {
+    "ret": "void",
+    "args": "GameMessage const&",
+    "addr": 1838944
+   }
+  },
+  "pseudocode": [
+   "0x1b2334_GameScene__GameScene.c",
+   "0x1b4e38_GameScene___GameScene.c",
+   "0x1b5088_GameScene___GameScene.c",
+   "0x1b50ec_GameScene___GameScene.c",
+   "0x1b5160_GameScene__addMapSignal.c",
+   "0x1b5ab8_GameScene__addGameSceneToRecognize.c",
+   "0x1b97ac_GameScene__runMainLoop.c",
+   "0x1bb470_GameScene__updateFreqModel.c",
+   "0x1bbb8c_GameScene__getSceneName.c",
+   "0x1bbe74_GameScene__notifyGameScene.c",
+   "0x1bc4d0_GameScene__provideGameMessageCallback.c",
+   "0x1bc598_GameScene__parseConfig.c",
+   "0x1bce7c_GameScene__parseSceneStrategy.c",
+   "0x1bda0c_GameScene__start.c",
+   "0x1bdc98_GameScene__prepare.c",
+   "0x1be588_GameScene__stop.c",
+   "0x1bec50_GameScene__initRecorder.c",
+   "0x1becb8_GameScene__notifyFrameProduce.c",
+   "0x1becf8_GameScene__notifyInputData.c",
+   "0x1bf1a4_GameScene__notifyDrawcall.c",
+   "0x1bf368_GameScene__notifyGameSignalChange.c",
+   "0x1c045c_GameScene__notifyMDVillage.c",
+   "0x1c0538_GameScene__notifyMDCity.c",
+   "0x1c05e8_GameScene__notifyLYVillage.c",
+   "0x1c0698_GameScene__notifyLYCity.c",
+   "0x1c0748_GameScene__notifyCYJYVillage.c",
+   "0x1c07f8_GameScene__notifyDQVillage.c",
+   "0x1c08a8_GameScene__notifyDQCity.c",
+   "0x1c0958_GameScene__notifyYXGVillage.c",
+   "0x1c0a08_GameScene__notifyXMVillage.c",
+   "0x1c0ab8_GameScene__notifyXMCity.c",
+   "0x1c0b68_GameScene__notifyFDVillage.c",
+   "0x1c0c18_GameScene__notifyFDCity.c",
+   "0x1c0cc8_GameScene__notifyAbypass.c",
+   "0x1c0d78_GameScene__notifyTcg.c",
+   "0x1c0e28_GameScene__sendMessage.c",
+   "0x1c0f60_GameScene__handleMessage.c"
+  ]
+ },
+ "GameStart": {
+  "methods": {
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1843852
+   },
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1844304
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1844956
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "~GameStart": {
+    "ret": "void",
+    "args": "",
+    "addr": 1867340
+   }
+  },
+  "pseudocode": [
+   "0x1c228c_GameStart__applySceneStrategy.c",
+   "0x1c2450_GameStart__setStrategy.c",
+   "0x1c26dc_GameStart__getEventName.c",
+   "0x1c7dbc_GameStart___GameStart.c",
+   "0x1c7e4c_GameStart___GameStart.c"
+  ]
+ },
+ "MapAbypass": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1860212
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1860460
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1860876
+   },
+   "~MapAbypass": {
+    "ret": "void",
+    "args": "",
+    "addr": 1867056
+   }
+  },
+  "pseudocode": [
+   "0x1c6274_MapAbypass__applySceneStrategy.c",
+   "0x1c636c_MapAbypass__setStrategy.c",
+   "0x1c650c_MapAbypass__getEventName.c",
+   "0x1c7ca0_MapAbypass___MapAbypass.c",
+   "0x1c7d30_MapAbypass___MapAbypass.c"
+  ]
+ },
+ "MapCYJYVillage": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1858892
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1859144
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1859564
+   },
+   "~MapCYJYVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1866488
+   }
+  },
+  "pseudocode": [
+   "0x1c5d4c_MapCYJYVillage__applySceneStrategy.c",
+   "0x1c5e48_MapCYJYVillage__setStrategy.c",
+   "0x1c5fec_MapCYJYVillage__getEventName.c",
+   "0x1c7a68_MapCYJYVillage___MapCYJYVillage.c",
+   "0x1c7af8_MapCYJYVillage___MapCYJYVillage.c"
+  ]
+ },
+ "MapDQCity": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1854260
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1854500
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1854908
+   },
+   "~MapDQCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1864500
+   }
+  },
+  "pseudocode": [
+   "0x1c4b34_MapDQCity__applySceneStrategy.c",
+   "0x1c4c24_MapDQCity__setStrategy.c",
+   "0x1c4dbc_MapDQCity__getEventName.c",
+   "0x1c72a4_MapDQCity___MapDQCity.c",
+   "0x1c7334_MapDQCity___MapDQCity.c"
+  ]
+ },
+ "MapDQVillage": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1854916
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1855160
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1855572
+   },
+   "~MapDQVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1864784
+   }
+  },
+  "pseudocode": [
+   "0x1c4dc4_MapDQVillage__applySceneStrategy.c",
+   "0x1c4eb8_MapDQVillage__setStrategy.c",
+   "0x1c5054_MapDQVillage__getEventName.c",
+   "0x1c73c0_MapDQVillage___MapDQVillage.c",
+   "0x1c7450_MapDQVillage___MapDQVillage.c"
+  ]
+ },
+ "MapFDCity": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1856900
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1857140
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1857548
+   },
+   "~MapFDCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1865636
+   }
+  },
+  "pseudocode": [
+   "0x1c5584_MapFDCity__applySceneStrategy.c",
+   "0x1c5674_MapFDCity__setStrategy.c",
+   "0x1c580c_MapFDCity__getEventName.c",
+   "0x1c7714_MapFDCity___MapFDCity.c",
+   "0x1c77a4_MapFDCity___MapFDCity.c"
+  ]
+ },
+ "MapFDVillage": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1857556
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1857800
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1858212
+   },
+   "~MapFDVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1865920
+   }
+  },
+  "pseudocode": [
+   "0x1c5814_MapFDVillage__applySceneStrategy.c",
+   "0x1c5908_MapFDVillage__setStrategy.c",
+   "0x1c5aa4_MapFDVillage__getEventName.c",
+   "0x1c7830_MapFDVillage___MapFDVillage.c",
+   "0x1c78c0_MapFDVillage___MapFDVillage.c"
+  ]
+ },
+ "MapLYCity": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1852940
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1853180
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1853588
+   },
+   "~MapLYCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1863932
+   }
+  },
+  "pseudocode": [
+   "0x1c460c_MapLYCity__applySceneStrategy.c",
+   "0x1c46fc_MapLYCity__setStrategy.c",
+   "0x1c4894_MapLYCity__getEventName.c",
+   "0x1c706c_MapLYCity___MapLYCity.c",
+   "0x1c70fc_MapLYCity___MapLYCity.c"
+  ]
+ },
+ "MapLYVillage": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1853596
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1853840
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1854252
+   },
+   "~MapLYVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1864216
+   }
+  },
+  "pseudocode": [
+   "0x1c489c_MapLYVillage__applySceneStrategy.c",
+   "0x1c4990_MapLYVillage__setStrategy.c",
+   "0x1c4b2c_MapLYVillage__getEventName.c",
+   "0x1c7188_MapLYVillage___MapLYVillage.c",
+   "0x1c7218_MapLYVillage___MapLYVillage.c"
+  ]
+ },
+ "MapMDCity": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1851620
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1851860
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1852268
+   },
+   "~MapMDCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1863364
+   }
+  },
+  "pseudocode": [
+   "0x1c40e4_MapMDCity__applySceneStrategy.c",
+   "0x1c41d4_MapMDCity__setStrategy.c",
+   "0x1c436c_MapMDCity__getEventName.c",
+   "0x1c6e34_MapMDCity___MapMDCity.c",
+   "0x1c6ec4_MapMDCity___MapMDCity.c"
+  ]
+ },
+ "MapMDVillage": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1852276
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1852520
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1852932
+   },
+   "~MapMDVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1863648
+   }
+  },
+  "pseudocode": [
+   "0x1c4374_MapMDVillage__applySceneStrategy.c",
+   "0x1c4468_MapMDVillage__setStrategy.c",
+   "0x1c4604_MapMDVillage__getEventName.c",
+   "0x1c6f50_MapMDVillage___MapMDVillage.c",
+   "0x1c6fe0_MapMDVillage___MapMDVillage.c"
+  ]
+ },
+ "MapTCG": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1859572
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1859804
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1860204
+   },
+   "~MapTCG": {
+    "ret": "void",
+    "args": "",
+    "addr": 1866772
+   }
+  },
+  "pseudocode": [
+   "0x1c5ff4_MapTCG__applySceneStrategy.c",
+   "0x1c60dc_MapTCG__setStrategy.c",
+   "0x1c626c_MapTCG__getEventName.c",
+   "0x1c7b84_MapTCG___MapTCG.c",
+   "0x1c7c14_MapTCG___MapTCG.c"
+  ]
+ },
+ "MapXMCity": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1855580
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1855820
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1856228
+   },
+   "~MapXMCity": {
+    "ret": "void",
+    "args": "",
+    "addr": 1865068
+   }
+  },
+  "pseudocode": [
+   "0x1c505c_MapXMCity__applySceneStrategy.c",
+   "0x1c514c_MapXMCity__setStrategy.c",
+   "0x1c52e4_MapXMCity__getEventName.c",
+   "0x1c74dc_MapXMCity___MapXMCity.c",
+   "0x1c756c_MapXMCity___MapXMCity.c"
+  ]
+ },
+ "MapXMVillage": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1856236
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1856480
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1856892
+   },
+   "~MapXMVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1865352
+   }
+  },
+  "pseudocode": [
+   "0x1c52ec_MapXMVillage__applySceneStrategy.c",
+   "0x1c53e0_MapXMVillage__setStrategy.c",
+   "0x1c557c_MapXMVillage__getEventName.c",
+   "0x1c75f8_MapXMVillage___MapXMVillage.c",
+   "0x1c7688_MapXMVillage___MapXMVillage.c"
+  ]
+ },
+ "MapYXGVillage": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1858220
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1858468
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1858884
+   },
+   "~MapYXGVillage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1866204
+   }
+  },
+  "pseudocode": [
+   "0x1c5aac_MapYXGVillage__applySceneStrategy.c",
+   "0x1c5ba4_MapYXGVillage__setStrategy.c",
+   "0x1c5d44_MapYXGVillage__getEventName.c",
+   "0x1c794c_MapYXGVillage___MapYXGVillage.c",
+   "0x1c79dc_MapYXGVillage___MapYXGVillage.c"
+  ]
+ },
+ "SceneLoading": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1845100
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1845424
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1845840
+   },
+   "~SceneLoading": {
+    "ret": "void",
+    "args": "",
+    "addr": 1861028
+   }
+  },
+  "pseudocode": [
+   "0x1c276c_SceneLoading__applySceneStrategy.c",
+   "0x1c28b0_SceneLoading__setStrategy.c",
+   "0x1c2a50_SceneLoading__getEventName.c",
+   "0x1c6514_SceneLoading___SceneLoading.c",
+   "0x1c65a4_SceneLoading___SceneLoading.c"
+  ]
+ },
+ "SceneSwitch": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1845848
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1846200
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1846620
+   },
+   "needDelete": {
+    "ret": "byte",
+    "args": "",
+    "addr": 1846628
+   },
+   "~SceneSwitch": {
+    "ret": "void",
+    "args": "",
+    "addr": 1861376
+   }
+  },
+  "pseudocode": [
+   "0x1c2a58_SceneSwitch__applySceneStrategy.c",
+   "0x1c2bb8_SceneSwitch__setStrategy.c",
+   "0x1c2d5c_SceneSwitch__getEventName.c",
+   "0x1c2d64_SceneSwitch__needDelete.c",
+   "0x1c6670_SceneSwitch___SceneSwitch.c",
+   "0x1c6700_SceneSwitch___SceneSwitch.c"
+  ]
+ },
+ "RoleFreeze": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1848392
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1848704
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1849108
+   },
+   "~RoleFreeze": {
+    "ret": "void",
+    "args": "",
+    "addr": 1862228
+   }
+  },
+  "pseudocode": [
+   "0x1c3448_RoleFreeze__applySceneStrategy.c",
+   "0x1c3580_RoleFreeze__setStrategy.c",
+   "0x1c3714_RoleFreeze__getEventName.c",
+   "0x1c69c4_RoleFreeze___RoleFreeze.c",
+   "0x1c6a54_RoleFreeze___RoleFreeze.c"
+  ]
+ },
+ "Parachute": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1849116
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1849436
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1849848
+   },
+   "~Parachute": {
+    "ret": "void",
+    "args": "",
+    "addr": 1862512
+   }
+  },
+  "pseudocode": [
+   "0x1c23cc_Parachute__cancelSceneStrategy.c",
+   "0x1c26e4_Parachute__getMaxLimitChange.c",
+   "0x1c371c_Parachute__applySceneStrategy.c",
+   "0x1c385c_Parachute__setStrategy.c",
+   "0x1c39f8_Parachute__getEventName.c",
+   "0x1c6ae0_Parachute___Parachute.c",
+   "0x1c6b70_Parachute___Parachute.c"
+  ]
+ },
+ "Drive": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1849856
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1850172
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1850580
+   },
+   "~Drive": {
+    "ret": "void",
+    "args": "",
+    "addr": 1862796
+   }
+  },
+  "pseudocode": [
+   "0x1c3a00_Drive__applySceneStrategy.c",
+   "0x1c3b3c_Drive__setStrategy.c",
+   "0x1c3cd4_Drive__getEventName.c",
+   "0x1c6bfc_Drive___Drive.c",
+   "0x1c6c8c_Drive___Drive.c"
+  ]
+ },
+ "Landing": {
+  "methods": {
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1850588
+   },
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1850988
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1851196
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1851612
+   },
+   "~Landing": {
+    "ret": "void",
+    "args": "",
+    "addr": 1863080
+   }
+  },
+  "pseudocode": [
+   "0x1c3cdc_Landing__applySceneStrategy.c",
+   "0x1c3e6c_Landing__cancelSceneStrategy.c",
+   "0x1c3f3c_Landing__setStrategy.c",
+   "0x1c40dc_Landing__getEventName.c",
+   "0x1c6d18_Landing___Landing.c",
+   "0x1c6da8_Landing___Landing.c"
+  ]
+ },
+ "Tuanzhan": {
+  "methods": {
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1846644
+   },
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1847032
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1847232
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1847644
+   },
+   "needDelete": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1847652
+   },
+   "~Tuanzhan": {
+    "ret": "void",
+    "args": "",
+    "addr": 1861660
+   }
+  },
+  "pseudocode": [
+   "0x1c2d74_Tuanzhan__applySceneStrategy.c",
+   "0x1c2ef8_Tuanzhan__cancelSceneStrategy.c",
+   "0x1c2fc0_Tuanzhan__setStrategy.c",
+   "0x1c315c_Tuanzhan__getEventName.c",
+   "0x1c3164_Tuanzhan__needDelete.c",
+   "0x1c678c_Tuanzhan___Tuanzhan.c",
+   "0x1c681c_Tuanzhan___Tuanzhan.c"
+  ]
+ },
+ "FierceBattle": {
+  "methods": {
+   "cancelSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844172
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1844964
+   },
+   "needDelete": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1847652
+   },
+   "applySceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1847660
+   },
+   "setStrategy": {
+    "ret": "void",
+    "args": "SceneStrategy&",
+    "addr": 1847976
+   },
+   "getEventName": {
+    "ret": "int32_t",
+    "args": "",
+    "addr": 1848384
+   },
+   "~FierceBattle": {
+    "ret": "void",
+    "args": "",
+    "addr": 1861944
+   }
+  },
+  "pseudocode": [
+   "0x1c316c_FierceBattle__applySceneStrategy.c",
+   "0x1c32a8_FierceBattle__setStrategy.c",
+   "0x1c3440_FierceBattle__getEventName.c",
+   "0x1c68a8_FierceBattle___FierceBattle.c",
+   "0x1c6938_FierceBattle___FierceBattle.c"
+  ]
+ },
+ "GameSceneRecognition": {
+  "methods": {
+   "startCollectDrawcall": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1810240
+   },
+   "recognizeGameStart": {
+    "ret": "void",
+    "args": "",
+    "addr": 1811308
+   },
+   "recognizeLoading": {
+    "ret": "void",
+    "args": "",
+    "addr": 1811500
+   },
+   "recognizeSceneSwitch": {
+    "ret": "void",
+    "args": "",
+    "addr": 1812352
+   },
+   "recognizeTuanzhan": {
+    "ret": "void",
+    "args": "",
+    "addr": 1812768
+   },
+   "recognizeFierceBattle": {
+    "ret": "void",
+    "args": "",
+    "addr": 1813456
+   },
+   "recognizeRoleFreeze": {
+    "ret": "void",
+    "args": "",
+    "addr": 1814204
+   },
+   "recognizeParachute": {
+    "ret": "void",
+    "args": "",
+    "addr": 1814728
+   },
+   "recognizeDrive": {
+    "ret": "void",
+    "args": "",
+    "addr": 1815040
+   },
+   "recognizeLanding": {
+    "ret": "void",
+    "args": "",
+    "addr": 1815352
+   },
+   "stopCollectInput": {
+    "ret": "void",
+    "args": "",
+    "addr": 1828664
+   },
+   "stopCollectDrawcall": {
+    "ret": "void",
+    "args": "",
+    "addr": 1829188
+   },
+   "startCollectInput": {
+    "ret": "void",
+    "args": "",
+    "addr": 1829444
+   },
+   "GameSceneRecognition": {
+    "ret": "void",
+    "args": "",
+    "addr": 1841168
+   },
+   "doRecognize": {
+    "ret": "void",
+    "args": "GAMESCENETYPE, int",
+    "addr": 1842512
+   },
+   "startCollectFrameInfo": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1843008
+   },
+   "~GameSceneRecognition": {
+    "ret": "void",
+    "args": "",
+    "addr": 1872684
+   }
+  },
+  "pseudocode": [
+   "0x1b9f40_GameSceneRecognition__startCollectDrawcall.c",
+   "0x1ba36c_GameSceneRecognition__recognizeGameStart.c",
+   "0x1ba42c_GameSceneRecognition__recognizeLoading.c",
+   "0x1ba780_GameSceneRecognition__recognizeSceneSwitch.c",
+   "0x1ba920_GameSceneRecognition__recognizeTuanzhan.c",
+   "0x1babd0_GameSceneRecognition__recognizeFierceBattle.c",
+   "0x1baebc_GameSceneRecognition__recognizeRoleFreeze.c",
+   "0x1bb0c8_GameSceneRecognition__recognizeParachute.c",
+   "0x1bb200_GameSceneRecognition__recognizeDrive.c",
+   "0x1bb338_GameSceneRecognition__recognizeLanding.c",
+   "0x1be290_GameSceneRecognition__init.c",
+   "0x1be738_GameSceneRecognition__stopCollectInput.c",
+   "0x1be944_GameSceneRecognition__stopCollectDrawcall.c",
+   "0x1bea44_GameSceneRecognition__startCollectInput.c",
+   "0x1c1810_GameSceneRecognition__GameSceneRecognition.c",
+   "0x1c1d50_GameSceneRecognition__doRecognize.c",
+   "0x1c1f40_GameSceneRecognition__startCollectFrameInfo.c",
+   "0x1c932c_GameSceneRecognition___GameSceneRecognition.c"
+  ]
+ },
+ "InfoCollector": {
+  "methods": {
+   "updateTaskutil": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1810912
+   },
+   "updateDrawCall": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1831400
+   },
+   "newFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1840348
+   },
+   "~InfoCollector": {
+    "ret": "void",
+    "args": "",
+    "addr": 1873064
+   }
+  },
+  "pseudocode": [
+   "0x1ba068_InfoCollector__updateCpuLoad.c",
+   "0x1ba1e0_InfoCollector__updateTaskutil.c",
+   "0x1bedbc_InfoCollector__updateInputData.c",
+   "0x1bf1e8_InfoCollector__updateDrawCall.c",
+   "0x1c14dc_InfoCollector__newFrameProduce.c",
+   "0x1c94a8_InfoCollector___InfoCollector.c",
+   "0x1c955c_InfoCollector__CpuInfo___CpuInfo.c"
+  ]
+ },
+ "InfoCollector::CpuInfo": {
+  "methods": {
+   "~CpuInfo": {
+    "ret": "void",
+    "args": "",
+    "addr": 1873244
+   }
+  },
+  "pseudocode": [
+   "0x1c955c_InfoCollector__CpuInfo___CpuInfo.c"
+  ]
+ },
+ "FeatureReactor": {
+  "methods": {
+   "FeatureReactor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1879336
+   }
+  },
+  "pseudocode": [
+   "0x1cad28_FeatureReactor__FeatureReactor.c",
+   "0x1cad54_FeatureReactor__registerGameSceneObserver.c",
+   "0x1cb148_FeatureReactor__switchGameSceneObserver.c",
+   "0x1cb41c_FeatureReactor__releaseGameSceneObserver.c"
+  ]
+ },
+ "GameSceneObserver": {
+  "methods": {
+   "~GameSceneObserver": {
+    "ret": "void",
+    "args": "",
+    "addr": 1881752
+   },
+   "releaseSceneMonitor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1881820
+   },
+   "getRegisteredScenes": {
+    "ret": "void",
+    "args": "",
+    "addr": 1882080
+   },
+   "unregisterMonitor": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1883204
+   }
+  },
+  "pseudocode": [
+   "0x1cb66c_GameSceneObserver__GameSceneObserver.c",
+   "0x1cb698_GameSceneObserver___GameSceneObserver.c",
+   "0x1cb6dc_GameSceneObserver__releaseSceneMonitor.c",
+   "0x1cb7e0_GameSceneObserver__getRegisteredScenes.c",
+   "0x1cb934_GameSceneObserver__registerMonitor.c",
+   "0x1cbc44_GameSceneObserver__unregisterMonitor.c"
+  ]
+ },
+ "MemWrapper": {
+  "methods": {
+   "~MemWrapper": {
+    "ret": "void",
+    "args": "",
+    "addr": 1885592
+   },
+   "getMem": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1886080
+   },
+   "getSize": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1886088
+   }
+  },
+  "pseudocode": [
+   "0x1cbf60_MemWrapper__MemWrapper.c",
+   "0x1cc598_MemWrapper___MemWrapper.c",
+   "0x1cc780_MemWrapper__getMem.c",
+   "0x1cc788_MemWrapper__getSize.c"
+  ]
+ },
+ "GameSceneCenter": {
+  "methods": {
+   "GameSceneCenter": {
+    "ret": "void",
+    "args": "",
+    "addr": 1469628
+   },
+   "notifyGameScene": {
+    "ret": "void",
+    "args": "int, int, int",
+    "addr": 1469668
+   },
+   "gameSceneChange": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1471736
+   },
+   "reset": {
+    "ret": "void",
+    "args": "",
+    "addr": 1471808
+   }
+  },
+  "pseudocode": [
+   "0x166cbc_GameSceneCenter__GameSceneCenter.c",
+   "0x166ce4_GameSceneCenter__notifyGameScene.c",
+   "0x16707c_GameSceneCenter__registerCallback.c",
+   "0x1673b4_GameSceneCenter__unregisterCallback.c",
+   "0x1674f8_GameSceneCenter__gameSceneChange.c",
+   "0x167540_GameSceneCenter__reset.c"
+  ]
+ },
+ "BaseGameScene": {
+  "methods": {
+   "needDelete": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1222492
+   },
+   "~BaseGameScene": {
+    "ret": "void",
+    "args": "",
+    "addr": 1861168
+   },
+   "getMaxLimitChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1625500
+   }
+  },
+  "pseudocode": [
+   "0x1c6630_BaseGameScene___BaseGameScene.c"
+  ]
+ }
+}

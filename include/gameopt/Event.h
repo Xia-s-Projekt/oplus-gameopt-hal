@@ -1,0 +1,41 @@
+/*
+ * Event - reconstructed class declaration.
+ *
+ * Signatures are recovered from the mangled symbols of
+ * vendor.oplus.hardware.gameopt-service
+ * (sha256 80f0d63ec1113cdf1dbbac98f9bc49332ec2d347c475ee4f895ffd77269eb0da).
+ * Method bodies live in the matching .cpp; the raw decompilation is
+ * under docs/pseudocode/.
+ */
+
+#pragma once
+
+#include <cstdint>
+#include <functional>
+#include <list>
+#include <map>
+#include <memory>
+#include <set>
+#include <string>
+#include <utility>
+#include <vector>
+
+#include "gameopt/Types.h"
+
+namespace gopt {
+
+class Event {
+public:
+    Event();
+    void addAlgorithmEvent(bool, int32_t);
+    void addEvent(EVENTTYPE, int32_t, bool);
+    void addReadEvent(bool, int32_t);
+    uint64_t eraseEvent(EVENTTYPE);
+    int32_t getOneEvent();
+    int32_t getPeriod(EVENTTYPE);
+    void increCount();
+    void newLoop();
+    void reset();
+};
+
+}  // namespace gopt

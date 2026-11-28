@@ -1,0 +1,370 @@
+{
+ "GpaCore": {
+  "methods": {
+   "GpaCore": {
+    "ret": "void",
+    "args": ""
+   },
+   "startCoreService": {
+    "ret": "int32_t",
+    "args": "bool, ModelPackage&"
+   },
+   "checkGPAFeatureEnable": {
+    "ret": "uint64_t",
+    "args": "unsigned long"
+   },
+   "setGameModeNotification": {
+    "ret": "void",
+    "args": ""
+   },
+   "checkWhiteList": {
+    "ret": "void",
+    "args": ""
+   },
+   "setGpaStateNotification": {
+    "ret": "void",
+    "args": ""
+   },
+   "startFrameProduceNotification": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "startFrameConsumeNotification": {
+    "ret": "void",
+    "args": ""
+   },
+   "startEnvTempNotification": {
+    "ret": "void",
+    "args": ""
+   },
+   "stopCoreService": {
+    "ret": "void",
+    "args": ""
+   },
+   "stopFrameProduceNotification": {
+    "ret": "void",
+    "args": ""
+   },
+   "stopFrameConsumeNotification": {
+    "ret": "void",
+    "args": ""
+   },
+   "unsetGameModeNotification": {
+    "ret": "void",
+    "args": ""
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "CommonModel&"
+   },
+   "getGpaRunningState": {
+    "ret": "bool",
+    "args": ""
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "notityFtrcFpsChanged": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyTopApp": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "notifyTimeBudget": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "getWhiteListFlag": {
+    "ret": "bool",
+    "args": ""
+   },
+   "freqControlOn": {
+    "ret": "void",
+    "args": ""
+   },
+   "freqControlOff": {
+    "ret": "void",
+    "args": ""
+   },
+   "setFrameBudgetCallback": {
+    "ret": "void",
+    "args": "std::__1::function<void ()>"
+   }
+  },
+  "pseudocode": [
+   "0x19e02c_GpaCore__GpaCore.c",
+   "0x19e2cc_GpaCore__startCoreService.c",
+   "0x19e738_GpaCore__checkGPAFeatureEnable.c",
+   "0x19e740_GpaCore__setGameModeNotification.c",
+   "0x19e7e4_GpaCore__checkWhiteList.c",
+   "0x19e8b8_GpaCore__setGpaStateNotification.c",
+   "0x19ea30_GpaCore__startFrameProduceNotification.c",
+   "0x19ebd8_GpaCore__startFrameConsumeNotification.c",
+   "0x19ed00_GpaCore__startEnvTempNotification.c",
+   "0x19edb4_GpaCore__stopCoreService.c",
+   "0x19f064_GpaCore__stopFrameProduceNotification.c",
+   "0x19f198_GpaCore__stopFrameConsumeNotification.c",
+   "0x19f2c0_GpaCore__unsetGameModeNotification.c",
+   "0x19f364_GpaCore__updateModel.c",
+   "0x19f410_GpaCore__updateModel.c",
+   "0x19f490_GpaCore__updateModel.c",
+   "0x19f510_GpaCore__updateModel.c",
+   "0x19f590_GpaCore__updateModel.c",
+   "0x19f648_GpaCore__getGpaRunningState.c",
+   "0x19f698_GpaCore__notifyFrameProduce.c",
+   "0x19f6e4_GpaCore__notityFtrcFpsChanged.c",
+   "0x19f750_GpaCore__notifyTopApp.c",
+   "0x19f8d0_GpaCore__notifyTimeBudget.c",
+   "0x19f8e4_GpaCore__getWhiteListFlag.c",
+   "0x19f8ec_GpaCore__freqControlOn.c",
+   "0x19f954_GpaCore__freqControlOff.c",
+   "0x19fb48_GpaCore__setFrameBudgetCallback.c"
+  ]
+ },
+ "DataPipe": {
+  "methods": {
+   "DataPipe": {
+    "ret": "void",
+    "args": ""
+   },
+   "readCpuLoad": {
+    "ret": "void",
+    "args": ""
+   },
+   "readCpuBusy": {
+    "ret": "void",
+    "args": ""
+   },
+   "readCurrentGpuFreq": {
+    "ret": "void",
+    "args": ""
+   },
+   "readGpulimitedFreq": {
+    "ret": "void",
+    "args": ""
+   },
+   "readFbgUtil": {
+    "ret": "void",
+    "args": "RTGTYPE"
+   },
+   "readFbgRunningTime": {
+    "ret": "void",
+    "args": ""
+   },
+   "readCpuStructure": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "readGpuAvailableFreqTable": {
+    "ret": "void",
+    "args": "CHIPVENDOR"
+   },
+   "readCurrentCpuFreq": {
+    "ret": "void",
+    "args": ""
+   },
+   "readCpulimitedFreq": {
+    "ret": "void",
+    "args": ""
+   },
+   "getChipName": {
+    "ret": "void",
+    "args": ""
+   },
+   "readPlatformName": {
+    "ret": "void",
+    "args": ""
+   },
+   "readModelName": {
+    "ret": "void",
+    "args": ""
+   },
+   "readSoCVendor": {
+    "ret": "void",
+    "args": ""
+   },
+   "getAllData": {
+    "ret": "void",
+    "args": "std::__1::vector<EVENTTYPE, std::__1::allocator<EVENTTYPE> >"
+   },
+   "controlCpuMaxFreqs": {
+    "ret": "uint32_t",
+    "args": "unsigned long, CLUSTERS"
+   },
+   "releaseCpuMaxFreqs": {
+    "ret": "uint32_t",
+    "args": "CLUSTERS"
+   },
+   "controlCpuMinFreqs": {
+    "ret": "uint32_t",
+    "args": "unsigned long, CLUSTERS"
+   },
+   "releaseCpuMinFreqs": {
+    "ret": "uint32_t",
+    "args": "CLUSTERS"
+   },
+   "controlCore": {
+    "ret": "uint32_t",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "releaseControlCore": {
+    "ret": "void",
+    "args": ""
+   },
+   "formatFreqControl": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x12a7f4_std____shared_ptr_emplace_DataPipe_std__allocator_DataPipe______on_zer.c",
+   "0x1a0090_DataPipe__DataPipe.c",
+   "0x1a01cc_DataPipe__readCpuLoad.c",
+   "0x1a0234_DataPipe__readGpulimitedFreq.c",
+   "0x1a029c_DataPipe__readFbgUtil.c",
+   "0x1a0304_DataPipe__readFbgRunningTime.c",
+   "0x1a035c_DataPipe__readCpuStructure.c",
+   "0x1a03c4_DataPipe__readGpuAvailableFreqTable.c",
+   "0x1a0504_DataPipe__readCurrentCpuFreq.c",
+   "0x1a056c_DataPipe__readCpulimitedFreq.c",
+   "0x1a05d4_DataPipe__getChipName.c",
+   "0x1a063c_DataPipe__readPlatformName.c",
+   "0x1a06a4_DataPipe__readModelName.c",
+   "0x1a070c_DataPipe__readSoCVendor.c",
+   "0x1a0774_DataPipe__getAllData.c",
+   "0x1a0880_DataPipe__controlCpuMaxFreqs.c",
+   "0x1a09c8_DataPipe__releaseCpuMaxFreqs.c",
+   "0x1a0b08_DataPipe__controlCpuMinFreqs.c",
+   "0x1a0c50_DataPipe__releaseCpuMinFreqs.c",
+   "0x1a0d90_DataPipe__controlCore.c",
+   "0x1a0e98_DataPipe__releaseControlCore.c",
+   "0x1a0ef0_DataPipe__formatFreqControl.c"
+  ]
+ },
+ "GameThermalControl": {
+  "methods": {
+   "GameThermalControl": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&"
+   },
+   "parseConfig": {
+    "ret": "bool",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&"
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   },
+   "releaseAllControl": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyTemp": {
+    "ret": "void",
+    "args": "float"
+   },
+   "doControl": {
+    "ret": "void",
+    "args": "ThermalConfig&, float"
+   },
+   "redoAction": {
+    "ret": "void",
+    "args": ""
+   },
+   "parseThermalConfig": {
+    "ret": "void",
+    "args": "Json::Value&, ThermalConfig&"
+   }
+  },
+  "pseudocode": [
+   "0x167b40_GameThermalControl__GameThermalControl.c",
+   "0x1680c0_GameThermalControl__init.c",
+   "0x1683a8_GameThermalControl__parseConfig.c",
+   "0x1688f0_GameThermalControl__reset.c",
+   "0x1689e0_GameThermalControl__releaseAllControl.c",
+   "0x168b7c_GameThermalControl__notifyTemp.c",
+   "0x168d34_GameThermalControl__doControl.c",
+   "0x1691e0_GameThermalControl__redoAction.c",
+   "0x169338_GameThermalControl__parseThermalConfig.c"
+  ]
+ },
+ "TempDistributionCenter": {
+  "methods": {
+   "updateTemp": {
+    "ret": "void",
+    "args": "TEMPTYPE, float"
+   },
+   "registerTempCallback": {
+    "ret": "int32_t",
+    "args": "TEMPTYPE, std::__1::function<void (float)>&&"
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x16cc9c_TempDistributionCenter__updateTemp.c",
+   "0x16cf30_TempDistributionCenter__registerTempCallback.c",
+   "0x16d184_TempDistributionCenter__reset.c"
+  ]
+ },
+ "DataTracker": {
+  "methods": {
+   "DataTracker": {
+    "ret": "void",
+    "args": ""
+   },
+   "start": {
+    "ret": "void",
+    "args": ""
+   },
+   "stop": {
+    "ret": "void",
+    "args": ""
+   },
+   "resume": {
+    "ret": "void",
+    "args": ""
+   },
+   "pause": {
+    "ret": "void",
+    "args": ""
+   },
+   "output": {
+    "ret": "void",
+    "args": ""
+   },
+   "outputData": {
+    "ret": "void",
+    "args": "std::__1::vector<std::__1::vector<float, std::__1::allocator<float> >, std::__1::allocator<std::__1::vector<float, std::__1::allocator<float> > > >&, std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >&, std::__1::vector<float, std::__1::allocator<float> >&"
+   },
+   "addAllData": {
+    "ret": "void",
+    "args": "std::__1::vector<float, std::__1::allocator<float> > const&, unsigned long, float"
+   },
+   "writeData": {
+    "ret": "uint64_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   }
+  },
+  "pseudocode": [
+   "0x16d23c_DataTracker__DataTracker.c",
+   "0x16d274_DataTracker__start.c",
+   "0x16d32c_DataTracker__stop.c",
+   "0x16d3d8_DataTracker__resume.c",
+   "0x16d42c_DataTracker__pause.c",
+   "0x16d47c_DataTracker__output.c",
+   "0x16d864_DataTracker__outputData.c",
+   "0x16dcf8_DataTracker__addAllData.c",
+   "0x16de58_DataTracker__writeData.c"
+  ]
+ }
+}

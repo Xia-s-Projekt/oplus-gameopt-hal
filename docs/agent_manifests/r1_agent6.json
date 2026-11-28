@@ -1,0 +1,474 @@
+{
+ "FreqControl": {
+  "methods": {
+   "freqWrite": {
+    "ret": "uint64_t",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "FreqControl": {
+    "ret": "void",
+    "args": ""
+   },
+   "deleteController": {
+    "ret": "void",
+    "args": ""
+   },
+   "doCpuMaxControl": {
+    "ret": "bool",
+    "args": "unsigned long, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, CLUSTERS"
+   },
+   "decideMax": {
+    "ret": "uint64_t",
+    "args": "std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, unsigned long, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const, unsigned long> > >"
+   },
+   "addMaxRequest": {
+    "ret": "void",
+    "args": "int, unsigned long"
+   },
+   "doCpuMinControl": {
+    "ret": "bool",
+    "args": "unsigned long, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, CLUSTERS"
+   },
+   "decideMin": {
+    "ret": "uint64_t",
+    "args": "std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, unsigned long, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const, unsigned long> > >"
+   },
+   "addMinRequest": {
+    "ret": "void",
+    "args": "int, unsigned long"
+   },
+   "releaseCpuMaxControl": {
+    "ret": "int32_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, CLUSTERS"
+   },
+   "releaseCpuMinControl": {
+    "ret": "int32_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, CLUSTERS"
+   },
+   "doCoreControl": {
+    "ret": "uint64_t",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "releaseCoreControl": {
+    "ret": "uint64_t",
+    "args": ""
+   },
+   "doBoost": {
+    "ret": "uint64_t",
+    "args": "std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, int"
+   },
+   "doAllControl": {
+    "ret": "void",
+    "args": "std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "releaseBoost": {
+    "ret": "uint64_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "releaseAllControl": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "releaseCpuAll": {
+    "ret": "bool",
+    "args": ""
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   },
+   "setMtkORMS": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "formatFreqString": {
+    "ret": "void",
+    "args": ""
+   },
+   "formatMaxString": {
+    "ret": "bool",
+    "args": ""
+   },
+   "formatMinString": {
+    "ret": "bool",
+    "args": ""
+   },
+   "reformatFreqString": {
+    "ret": "void",
+    "args": ""
+   },
+   "reformatMaxString": {
+    "ret": "bool",
+    "args": ""
+   },
+   "reformatMinString": {
+    "ret": "bool",
+    "args": ""
+   },
+   "registerAuthority": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, PRIOLEVEL, FREQCONTROLTYPE"
+   }
+  },
+  "pseudocode": [
+   "0x1901a4_FreqControl__freqWrite.c",
+   "0x1902ac_FreqControl__FreqControl.c",
+   "0x1904b4_FreqControl__deleteController.c",
+   "0x1904e8_FreqControl__doCpuMaxControl.c",
+   "0x191060_FreqControl__decideMax.c",
+   "0x191224_FreqControl__addMaxRequest.c",
+   "0x1913c8_FreqControl__doCpuMinControl.c",
+   "0x191f04_FreqControl__decideMin.c",
+   "0x1920c8_FreqControl__addMinRequest.c",
+   "0x19226c_FreqControl__releaseCpuMaxControl.c",
+   "0x192a94_FreqControl__releaseCpuMinControl.c",
+   "0x19327c_FreqControl__doCoreControl.c",
+   "0x1933d0_FreqControl__releaseCoreControl.c",
+   "0x1934ac_FreqControl__doBoost.c",
+   "0x1935d8_FreqControl__doAllControl.c",
+   "0x193728_FreqControl__releaseBoost.c",
+   "0x193774_FreqControl__releaseAllControl.c",
+   "0x193878_FreqControl__releaseCpuAll.c",
+   "0x193e9c_FreqControl__reset.c",
+   "0x193ee0_FreqControl__setMtkORMS.c",
+   "0x193eec_FreqControl__formatFreqString.c",
+   "0x193f88_FreqControl__formatMaxString.c",
+   "0x194200_FreqControl__formatMinString.c",
+   "0x194424_FreqControl__reformatFreqString.c",
+   "0x1944c0_FreqControl__reformatMaxString.c",
+   "0x1946d8_FreqControl__reformatMinString.c",
+   "0x1948f0_FreqControl__registerAuthority.c"
+  ]
+ },
+ "FreqGovernor": {
+  "methods": {
+   "FreqGovernor": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "systemContainerConstruction": {
+    "ret": "void",
+    "args": ""
+   },
+   "startService": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "checkSysDataStatus": {
+    "ret": "uint8_t",
+    "args": ""
+   },
+   "run": {
+    "ret": "uint64_t",
+    "args": "bool, bool, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "stopService": {
+    "ret": "void",
+    "args": ""
+   },
+   "setFreqModel": {
+    "ret": "void",
+    "args": "FreqModel&"
+   },
+   "setMainLoopState": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "initRecorder": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyTunningStateChange": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "systemContainerDeconstruction": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyFreqLimitChange": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyCoreControlChange": {
+    "ret": "void",
+    "args": ""
+   },
+   "clear": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "notifyFrameBudget": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "modeSwitch": {
+    "ret": "void",
+    "args": "FreqModel&"
+   },
+   "notifyBoostStateChange": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "notifyIntervalChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyBuckStateChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyMFCpuLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyPowerSaveChange": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "notifyCpuBusyLimitChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyDataTracker": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "notifyFastParamChange": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "notifyfeedbackChange": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "notifyFrameDrop": {
+    "ret": "void",
+    "args": "FrameDrop"
+   },
+   "notifyCpuBusyThreshold": {
+    "ret": "void",
+    "args": "std::__1::vector<CpuBusyThreshold, std::__1::allocator<CpuBusyThreshold> >&"
+   },
+   "notifyCpuLoadParams": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >&"
+   },
+   "~FreqGovernor": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x17320c_FreqGovernor__FreqGovernor.c",
+   "0x1737a4_FreqGovernor__init.c",
+   "0x173a30_FreqGovernor__systemContainerConstruction.c",
+   "0x173c6c_FreqGovernor__startService.c",
+   "0x17421c_FreqGovernor__checkSysDataStatus.c",
+   "0x174388_FreqGovernor__run.c",
+   "0x17726c_FreqGovernor__stopService.c",
+   "0x177304_FreqGovernor__setFreqModel.c",
+   "0x17730c_FreqGovernor__setMainLoopState.c",
+   "0x177348_FreqGovernor__initRecorder.c",
+   "0x177508_FreqGovernor__notifyTunningStateChange.c",
+   "0x177780_FreqGovernor__systemContainerDeconstruction.c",
+   "0x17781c_FreqGovernor__notifyFreqLimitChange.c",
+   "0x177d3c_FreqGovernor__notifyCoreControlChange.c",
+   "0x178340_FreqGovernor__clear.c",
+   "0x1783b8_FreqGovernor__notifyFrameProduce.c",
+   "0x178468_FreqGovernor__notifyFrameBudget.c",
+   "0x178470_FreqGovernor__modeSwitch.c",
+   "0x178524_FreqGovernor__notifyBoostStateChange.c",
+   "0x178590_FreqGovernor__notifyIntervalChange.c",
+   "0x1785c4_FreqGovernor__notifyFreqLimitChange.c",
+   "0x1785fc_FreqGovernor__notifyCoreControlChange.c",
+   "0x178634_FreqGovernor__notifyBuckStateChange.c",
+   "0x17864c_FreqGovernor__notifyMFCpuLevel.c",
+   "0x17868c_FreqGovernor__notifyPowerSaveChange.c",
+   "0x1786a0_FreqGovernor__notifyCpuBusyLimitChange.c",
+   "0x1786b0_FreqGovernor__notifyDataTracker.c",
+   "0x1786bc_FreqGovernor__notifyFastParamChange.c",
+   "0x178824_FreqGovernor__notifyfeedbackChange.c",
+   "0x17898c_FreqGovernor__notifyFrameDrop.c",
+   "0x178a00_FreqGovernor__notifyCpuBusyThreshold.c",
+   "0x178a44_FreqGovernor__notifyCpuLoadParams.c",
+   "0x1b1890_FreqGovernor___FreqGovernor.c"
+  ]
+ },
+ "CpuControlPanel": {
+  "methods": {
+   "CpuControlPanel": {
+    "ret": "void",
+    "args": ""
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": ""
+   },
+   "updateShellTemp": {
+    "ret": "void",
+    "args": "float"
+   },
+   "notifyHighTempStateChange": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "setLimitHighTemp": {
+    "ret": "void",
+    "args": "int"
+   },
+   "setCpuCtrlPanelState": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "setCpuCtrlPanelFreqs": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "isCpuCtrlPaneEnable": {
+    "ret": "bool",
+    "args": ""
+   },
+   "getFreqLevelArray": {
+    "ret": "void",
+    "args": ""
+   },
+   "isCpuCtrlHighTemp": {
+    "ret": "bool",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x199658_CpuControlPanel__CpuControlPanel.c",
+   "0x199694_CpuControlPanel__reset.c",
+   "0x1996d8_CpuControlPanel__init.c",
+   "0x199828_CpuControlPanel__updateShellTemp.c",
+   "0x199a10_CpuControlPanel__notifyHighTempStateChange.c",
+   "0x199b30_CpuControlPanel__setLimitHighTemp.c",
+   "0x199bac_CpuControlPanel__setCpuCtrlPanelState.c",
+   "0x199ca8_CpuControlPanel__setCpuCtrlPanelFreqs.c",
+   "0x199fb4_CpuControlPanel__isCpuCtrlPaneEnable.c",
+   "0x199fbc_CpuControlPanel__getFreqLevelArray.c",
+   "0x19a030_CpuControlPanel__isCpuCtrlHighTemp.c"
+  ]
+ },
+ "CpuGovernor": {
+  "methods": {
+   "CpuGovernor": {
+    "ret": "void",
+    "args": ""
+   },
+   "doTLControl": {
+    "ret": "void",
+    "args": "std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > >&"
+   },
+   "readOriginTargetLoad": {
+    "ret": "int32_t",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, bool"
+   },
+   "getCpuGovernor": {
+    "ret": "void",
+    "args": "int"
+   },
+   "isMultiTLEnable": {
+    "ret": "bool",
+    "args": "int"
+   },
+   "writeTargetLoad": {
+    "ret": "uint32_t",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, bool"
+   },
+   "resetTLControl": {
+    "ret": "void",
+    "args": ""
+   },
+   "releaseTLControl": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x198314_CpuGovernor__CpuGovernor.c",
+   "0x1983ec_CpuGovernor__doTLControl.c",
+   "0x1985fc_CpuGovernor__readOriginTargetLoad.c",
+   "0x19898c_CpuGovernor__getCpuGovernor.c",
+   "0x198ba8_CpuGovernor__isMultiTLEnable.c",
+   "0x198d04_CpuGovernor__writeTargetLoad.c",
+   "0x198f88_CpuGovernor__resetTLControl.c",
+   "0x199098_CpuGovernor__releaseTLControl.c"
+  ]
+ },
+ "GeneralControl": {
+  "methods": {
+   "GeneralControl": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": "CommonModel&"
+   },
+   "startControl": {
+    "ret": "uint64_t",
+    "args": ""
+   },
+   "doBusNoLimit": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "setTargetLoad": {
+    "ret": "void",
+    "args": ""
+   },
+   "setCpusCtrl": {
+    "ret": "void",
+    "args": ""
+   },
+   "resetControl": {
+    "ret": "uint64_t",
+    "args": ""
+   },
+   "pipelineBoostControl": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "loadBalanceControl": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "CommonModel&"
+   },
+   "setRtg": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1ad9e0_GeneralControl__GeneralControl.c",
+   "0x1ada5c_GeneralControl__init.c",
+   "0x1adac8_GeneralControl__startControl.c",
+   "0x1adea4_GeneralControl__doBusNoLimit.c",
+   "0x1adf98_GeneralControl__setTargetLoad.c",
+   "0x1ae054_GeneralControl__setCpusCtrl.c",
+   "0x1ae338_GeneralControl__resetControl.c",
+   "0x1ae5e0_GeneralControl__pipelineBoostControl.c",
+   "0x1ae6d4_GeneralControl__loadBalanceControl.c",
+   "0x1ae7c4_GeneralControl__updateModel.c",
+   "0x1aec5c_GeneralControl__setRtg.c"
+  ]
+ }
+}

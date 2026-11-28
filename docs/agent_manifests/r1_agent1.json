@@ -1,0 +1,349 @@
+{
+ "TaskManager": {
+  "methods": {
+   "TaskManager": {
+    "ret": "void",
+    "args": ""
+   },
+   "~TaskManager": {
+    "ret": "void",
+    "args": ""
+   },
+   "setGameZone": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "setGLThread": {
+    "ret": "void",
+    "args": ""
+   },
+   "resetUpdateInterval": {
+    "ret": "void",
+    "args": ""
+   },
+   "startGameZone": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "parseConfig": {
+    "ret": "uint64_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "stopGameZone": {
+    "ret": "void",
+    "args": ""
+   },
+   "handleSystemTasks": {
+    "ret": "void",
+    "args": ""
+   },
+   "parseBindType": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, BindType&"
+   },
+   "getWhiteListByConfig": {
+    "ret": "void",
+    "args": ""
+   },
+   "setSystemWhiteList": {
+    "ret": "void",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "setKeyTask": {
+    "ret": "void",
+    "args": "int, int, int"
+   },
+   "monitorPrimeTaskByGL": {
+    "ret": "void",
+    "args": ""
+   },
+   "getPrimeTaskByGL": {
+    "ret": "void",
+    "args": ""
+   },
+   "startByGLTask": {
+    "ret": "void",
+    "args": ""
+   },
+   "startByLoad": {
+    "ret": "void",
+    "args": ""
+   },
+   "handleKeyTasks": {
+    "ret": "void",
+    "args": ""
+   },
+   "monitorPrimeTaskByLoad": {
+    "ret": "void",
+    "args": ""
+   },
+   "getPrimeTaskByLoad": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "startTracking": {
+    "ret": "void",
+    "args": ""
+   },
+   "monitorTaskLoad": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyGLThread": {
+    "ret": "void",
+    "args": ""
+   },
+   "getTaskLoad": {
+    "ret": "int",
+    "args": "std::__1::vector<std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > >, std::__1::allocator<std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > > >&"
+   },
+   "monitorPrimeTask": {
+    "ret": "void",
+    "args": ""
+   },
+   "getWakeUpTasks": {
+    "ret": "void",
+    "args": ""
+   },
+   "getWakeUpTasksByGL": {
+    "ret": "void",
+    "args": ""
+   },
+   "getFinalKeyTasks": {
+    "ret": "void",
+    "args": "std::__1::map<int, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, int>, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, int> > > >&"
+   },
+   "getFinalBindList": {
+    "ret": "void",
+    "args": "std::__1::map<int, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, BindType>, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, BindType> > > >&"
+   },
+   "getPipelineList": {
+    "ret": "uint64_t",
+    "args": "std::__1::map<int, int, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, int> > >&"
+   },
+   "setAffinity": {
+    "ret": "uint32_t",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, BindType&"
+   },
+   "setPipelineTask": {
+    "ret": "void",
+    "args": "std::__1::map<int, int, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, int> > >&"
+   },
+   "dumpStopStatus": {
+    "ret": "void",
+    "args": ""
+   },
+   "resetUxStatus": {
+    "ret": "void",
+    "args": ""
+   },
+   "resetBindCore": {
+    "ret": "void",
+    "args": ""
+   },
+   "resetMonitorStatus": {
+    "ret": "void",
+    "args": ""
+   },
+   "clearAll": {
+    "ret": "int",
+    "args": ""
+   },
+   "handleMessage": {
+    "ret": "void",
+    "args": "GameMessage const&"
+   }
+  },
+  "pseudocode": [
+   "0x134a2c_TaskManager__TaskManager.c",
+   "0x13565c_TaskManager___TaskManager.c",
+   "0x135828_TaskManager___TaskManager.c",
+   "0x13588c_TaskManager___TaskManager.c",
+   "0x135900_TaskManager__setGameZone.c",
+   "0x135a80_TaskManager__setGLThread.c",
+   "0x135bcc_TaskManager__resetUpdateInterval.c",
+   "0x135d18_TaskManager__startGameZone.c",
+   "0x135ed4_TaskManager__parseConfig.c",
+   "0x1370b8_TaskManager__stopGameZone.c",
+   "0x137174_TaskManager__handleSystemTasks.c",
+   "0x13727c_TaskManager__parseBindType.c",
+   "0x137400_TaskManager__getWhiteListByConfig.c",
+   "0x137b44_TaskManager__setSystemWhiteList.c",
+   "0x137cd4_TaskManager__setKeyTask.c",
+   "0x1382a0_TaskManager__monitorPrimeTaskByGL.c",
+   "0x1383ac_TaskManager__getPrimeTaskByGL.c",
+   "0x138754_TaskManager__startByGLTask.c",
+   "0x1389c0_TaskManager__startByLoad.c",
+   "0x138b60_TaskManager__handleKeyTasks.c",
+   "0x139fc8_TaskManager__monitorPrimeTaskByLoad.c",
+   "0x13a0d0_TaskManager__getPrimeTaskByLoad.c",
+   "0x13a458_TaskManager__startTracking.c",
+   "0x13a518_TaskManager__monitorTaskLoad.c",
+   "0x13a69c_TaskManager__notifyGLThread.c",
+   "0x13a864_TaskManager__getTaskLoad.c",
+   "0x13ac0c_TaskManager__monitorPrimeTask.c",
+   "0x13b744_TaskManager__getWakeUpTasks.c",
+   "0x13c0a4_TaskManager__getWakeUpTasksByGL.c",
+   "0x13c70c_TaskManager__getFinalKeyTasks.c",
+   "0x13d168_TaskManager__getFinalBindList.c",
+   "0x13dc40_TaskManager__getPipelineList.c",
+   "0x13e600_TaskManager__setAffinity.c",
+   "0x13e810_TaskManager__setPipelineTask.c",
+   "0x13ed00_TaskManager__dumpStopStatus.c",
+   "0x13f1d4_TaskManager__resetUxStatus.c",
+   "0x13f36c_TaskManager__resetBindCore.c",
+   "0x13f468_TaskManager__resetMonitorStatus.c",
+   "0x13f75c_TaskManager__clearAll.c",
+   "0x13f8ec_TaskManager__handleMessage.c"
+  ]
+ },
+ "GameInfoCenter": {
+  "methods": {
+   "GameInfoCenter": {
+    "ret": "void",
+    "args": ""
+   },
+   "setGLThread": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "getGLThread": {
+    "ret": "uint64_t",
+    "args": "int, std::__1::map<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > >&"
+   },
+   "setUseConsumeTime": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "getUseConsumeTime": {
+    "ret": "bool",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x148274_GameInfoCenter__GameInfoCenter.c",
+   "0x1483bc_GameInfoCenter__setGLThread.c",
+   "0x1489bc_GameInfoCenter__getGLThread.c",
+   "0x148c7c_GameInfoCenter__setUseConsumeTime.c",
+   "0x148c88_GameInfoCenter__getUseConsumeTime.c"
+  ]
+ },
+ "AffinityService": {
+  "methods": {
+   "AffinityService": {
+    "ret": "void",
+    "args": ""
+   },
+   "bindProcessor": {
+    "ret": "void",
+    "args": "int, unsigned int"
+   },
+   "getCpuset": {
+    "ret": "uint64_t",
+    "args": "unsigned int, cpu_set_t&"
+   },
+   "clusterToCpuBitmask": {
+    "ret": "uint32_t",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >&"
+   },
+   "bindGroup": {
+    "ret": "uint32_t",
+    "args": "int, CLUSTERGROUP"
+   },
+   "unbindCore": {
+    "ret": "void",
+    "args": "int"
+   },
+   "bindProcess": {
+    "ret": "bool",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&, int"
+   },
+   "unbindProcess": {
+    "ret": "bool",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&"
+   },
+   "unbindProcessAll": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x14ed7c_AffinityService__AffinityService.c",
+   "0x14f004_AffinityService__bindProcessor.c",
+   "0x14f2ec_AffinityService__getCpuset.c",
+   "0x14f5f8_AffinityService__clusterToCpuBitmask.c",
+   "0x14f858_AffinityService__bindGroup.c",
+   "0x14fc90_AffinityService__unbindCore.c",
+   "0x14fc98_AffinityService__bindProcess.c",
+   "0x14ffa0_AffinityService__unbindProcess.c",
+   "0x150400_AffinityService__unbindProcessAll.c"
+  ]
+ },
+ "GameoptUx": {
+  "methods": {
+   "GameoptUx": {
+    "ret": "void",
+    "args": ""
+   },
+   "setUxTask": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, int, int"
+   },
+   "resetUxTask": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x14e954_GameoptUx__GameoptUx.c",
+   "0x14e988_GameoptUx__setUxTask.c",
+   "0x14ec6c_GameoptUx__resetUxTask.c"
+  ]
+ },
+ "TargetFpsDecider": {
+  "methods": {
+   "TargetFpsDecider": {
+    "ret": "void",
+    "args": ""
+   },
+   "getTargetFps": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "updateTargetFps": {
+    "ret": "void",
+    "args": "SETTARGETFPSTYPE, int"
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   },
+   "registerTargetFpsCallback": {
+    "ret": "int32_t",
+    "args": "SETTARGETFPSTYPE, std::__1::function<void (int)>&&"
+   },
+   "updateMaxGameFps": {
+    "ret": "void",
+    "args": "int, SETTARGETFPSTYPE"
+   },
+   "init": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "deliverMessage": {
+    "ret": "void",
+    "args": "std::__1::map<SETTARGETFPSTYPE, int, std::__1::less<SETTARGETFPSTYPE>, std::__1::allocator<std::__1::pair<SETTARGETFPSTYPE const, int> > >"
+   }
+  },
+  "pseudocode": [
+   "0x14be20_TargetFpsDecider__TargetFpsDecider.c",
+   "0x14be64_TargetFpsDecider__getTargetFps.c",
+   "0x14be9c_TargetFpsDecider__updateTargetFps.c",
+   "0x14bf40_TargetFpsDecider__reset.c",
+   "0x14bfc0_TargetFpsDecider__registerTargetFpsCallback.c",
+   "0x14c29c_TargetFpsDecider__updateMaxGameFps.c",
+   "0x14c45c_TargetFpsDecider__init.c",
+   "0x14c554_TargetFpsDecider__deliverMessage.c"
+  ]
+ }
+}

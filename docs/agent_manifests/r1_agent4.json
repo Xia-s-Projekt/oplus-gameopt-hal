@@ -1,0 +1,379 @@
+{
+ "GameScene": {
+  "methods": {
+   "GameScene": {
+    "ret": "void",
+    "args": ""
+   },
+   "~GameScene": {
+    "ret": "void",
+    "args": ""
+   },
+   "addMapSignal": {
+    "ret": "void",
+    "args": ""
+   },
+   "addGameSceneToRecognize": {
+    "ret": "void",
+    "args": "GAMESCENETYPE, SceneStrategy&"
+   },
+   "runMainLoop": {
+    "ret": "void",
+    "args": ""
+   },
+   "updateFreqModel": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "getSceneName": {
+    "ret": "void",
+    "args": "GAMESCENETYPE"
+   },
+   "notifyGameScene": {
+    "ret": "void",
+    "args": "GAMESCENETYPE"
+   },
+   "provideGameMessageCallback": {
+    "ret": "void",
+    "args": "std::__1::function<void (GameMessage)>"
+   },
+   "parseConfig": {
+    "ret": "void",
+    "args": "unsigned long, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "parseSceneStrategy": {
+    "ret": "void",
+    "args": "Json::Value&"
+   },
+   "start": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "prepare": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "stop": {
+    "ret": "void",
+    "args": ""
+   },
+   "initRecorder": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<SysRecorder>"
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "notifyInputData": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >&&"
+   },
+   "notifyDrawcall": {
+    "ret": "void",
+    "args": "int, int"
+   },
+   "notifyGameSignalChange": {
+    "ret": "void",
+    "args": "int, int, int"
+   },
+   "notifyMDVillage": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyMDCity": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyLYVillage": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyLYCity": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyCYJYVillage": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyDQVillage": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyDQCity": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyYXGVillage": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyXMVillage": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyXMCity": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyFDVillage": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyFDCity": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyAbypass": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyTcg": {
+    "ret": "void",
+    "args": ""
+   },
+   "sendMessage": {
+    "ret": "void",
+    "args": "GameMessage const&"
+   },
+   "handleMessage": {
+    "ret": "void",
+    "args": "GameMessage const&"
+   }
+  },
+  "pseudocode": [
+   "0x1b2334_GameScene__GameScene.c",
+   "0x1b4e38_GameScene___GameScene.c",
+   "0x1b5088_GameScene___GameScene.c",
+   "0x1b50ec_GameScene___GameScene.c",
+   "0x1b5160_GameScene__addMapSignal.c",
+   "0x1b5ab8_GameScene__addGameSceneToRecognize.c",
+   "0x1b97ac_GameScene__runMainLoop.c",
+   "0x1bb470_GameScene__updateFreqModel.c",
+   "0x1bbb8c_GameScene__getSceneName.c",
+   "0x1bbe74_GameScene__notifyGameScene.c",
+   "0x1bc4d0_GameScene__provideGameMessageCallback.c",
+   "0x1bc598_GameScene__parseConfig.c",
+   "0x1bce7c_GameScene__parseSceneStrategy.c",
+   "0x1bda0c_GameScene__start.c",
+   "0x1bdc98_GameScene__prepare.c",
+   "0x1be588_GameScene__stop.c",
+   "0x1bec50_GameScene__initRecorder.c",
+   "0x1becb8_GameScene__notifyFrameProduce.c",
+   "0x1becf8_GameScene__notifyInputData.c",
+   "0x1bf1a4_GameScene__notifyDrawcall.c",
+   "0x1bf368_GameScene__notifyGameSignalChange.c",
+   "0x1c045c_GameScene__notifyMDVillage.c",
+   "0x1c0538_GameScene__notifyMDCity.c",
+   "0x1c05e8_GameScene__notifyLYVillage.c",
+   "0x1c0698_GameScene__notifyLYCity.c",
+   "0x1c0748_GameScene__notifyCYJYVillage.c",
+   "0x1c07f8_GameScene__notifyDQVillage.c",
+   "0x1c08a8_GameScene__notifyDQCity.c",
+   "0x1c0958_GameScene__notifyYXGVillage.c",
+   "0x1c0a08_GameScene__notifyXMVillage.c",
+   "0x1c0ab8_GameScene__notifyXMCity.c",
+   "0x1c0b68_GameScene__notifyFDVillage.c",
+   "0x1c0c18_GameScene__notifyFDCity.c",
+   "0x1c0cc8_GameScene__notifyAbypass.c",
+   "0x1c0d78_GameScene__notifyTcg.c",
+   "0x1c0e28_GameScene__sendMessage.c",
+   "0x1c0f60_GameScene__handleMessage.c"
+  ]
+ },
+ "GameSceneCenter": {
+  "methods": {
+   "GameSceneCenter": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyGameScene": {
+    "ret": "void",
+    "args": "int, int, int"
+   },
+   "registerCallback": {
+    "ret": "void",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::function<void (int, int)>&&"
+   },
+   "unregisterCallback": {
+    "ret": "void",
+    "args": "int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "gameSceneChange": {
+    "ret": "void",
+    "args": "int, int"
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x166cbc_GameSceneCenter__GameSceneCenter.c",
+   "0x166ce4_GameSceneCenter__notifyGameScene.c",
+   "0x16707c_GameSceneCenter__registerCallback.c",
+   "0x1673b4_GameSceneCenter__unregisterCallback.c",
+   "0x1674f8_GameSceneCenter__gameSceneChange.c",
+   "0x167540_GameSceneCenter__reset.c"
+  ]
+ },
+ "GameSceneRecognition": {
+  "methods": {
+   "startCollectDrawcall": {
+    "ret": "void",
+    "args": "int"
+   },
+   "recognizeGameStart": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeLoading": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeSceneSwitch": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeTuanzhan": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeFierceBattle": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeRoleFreeze": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeParachute": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeDrive": {
+    "ret": "void",
+    "args": ""
+   },
+   "recognizeLanding": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, int"
+   },
+   "stopCollectInput": {
+    "ret": "void",
+    "args": ""
+   },
+   "stopCollectDrawcall": {
+    "ret": "void",
+    "args": ""
+   },
+   "startCollectInput": {
+    "ret": "void",
+    "args": ""
+   },
+   "GameSceneRecognition": {
+    "ret": "void",
+    "args": ""
+   },
+   "doRecognize": {
+    "ret": "void",
+    "args": "GAMESCENETYPE, int"
+   },
+   "startCollectFrameInfo": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "~GameSceneRecognition": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1b9f40_GameSceneRecognition__startCollectDrawcall.c",
+   "0x1ba36c_GameSceneRecognition__recognizeGameStart.c",
+   "0x1ba42c_GameSceneRecognition__recognizeLoading.c",
+   "0x1ba780_GameSceneRecognition__recognizeSceneSwitch.c",
+   "0x1ba920_GameSceneRecognition__recognizeTuanzhan.c",
+   "0x1babd0_GameSceneRecognition__recognizeFierceBattle.c",
+   "0x1baebc_GameSceneRecognition__recognizeRoleFreeze.c",
+   "0x1bb0c8_GameSceneRecognition__recognizeParachute.c",
+   "0x1bb200_GameSceneRecognition__recognizeDrive.c",
+   "0x1bb338_GameSceneRecognition__recognizeLanding.c",
+   "0x1be290_GameSceneRecognition__init.c",
+   "0x1be738_GameSceneRecognition__stopCollectInput.c",
+   "0x1be944_GameSceneRecognition__stopCollectDrawcall.c",
+   "0x1bea44_GameSceneRecognition__startCollectInput.c",
+   "0x1c1810_GameSceneRecognition__GameSceneRecognition.c",
+   "0x1c1d50_GameSceneRecognition__doRecognize.c",
+   "0x1c1f40_GameSceneRecognition__startCollectFrameInfo.c",
+   "0x1c932c_GameSceneRecognition___GameSceneRecognition.c"
+  ]
+ },
+ "GameSceneObserver": {
+  "methods": {
+   "GameSceneObserver": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "~GameSceneObserver": {
+    "ret": "void",
+    "args": ""
+   },
+   "releaseSceneMonitor": {
+    "ret": "void",
+    "args": ""
+   },
+   "getRegisteredScenes": {
+    "ret": "void",
+    "args": ""
+   },
+   "registerMonitor": {
+    "ret": "void",
+    "args": "int, std::__1::function<void (int)>, bool"
+   },
+   "unregisterMonitor": {
+    "ret": "void",
+    "args": "int"
+   }
+  },
+  "pseudocode": [
+   "0x1cb66c_GameSceneObserver__GameSceneObserver.c",
+   "0x1cb698_GameSceneObserver___GameSceneObserver.c",
+   "0x1cb6dc_GameSceneObserver__releaseSceneMonitor.c",
+   "0x1cb7e0_GameSceneObserver__getRegisteredScenes.c",
+   "0x1cb934_GameSceneObserver__registerMonitor.c",
+   "0x1cbc44_GameSceneObserver__unregisterMonitor.c"
+  ]
+ },
+ "FeatureReactor": {
+  "methods": {
+   "FeatureReactor": {
+    "ret": "void",
+    "args": ""
+   },
+   "registerGameSceneObserver": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::vector<int, std::__1::allocator<int> >, std::__1::function<void (int)>, bool"
+   },
+   "switchGameSceneObserver": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::vector<int, std::__1::allocator<int> >, std::__1::function<void (int)>, bool"
+   },
+   "releaseGameSceneObserver": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   }
+  },
+  "pseudocode": [
+   "0x1cad28_FeatureReactor__FeatureReactor.c",
+   "0x1cad54_FeatureReactor__registerGameSceneObserver.c",
+   "0x1cb148_FeatureReactor__switchGameSceneObserver.c",
+   "0x1cb41c_FeatureReactor__releaseGameSceneObserver.c"
+  ]
+ }
+}

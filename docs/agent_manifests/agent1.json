@@ -1,0 +1,836 @@
+{
+ "TaskManager": {
+  "methods": {
+   "TaskManager": {
+    "ret": "void",
+    "args": "",
+    "addr": 1264172
+   },
+   "~TaskManager": {
+    "ret": "void",
+    "args": "",
+    "addr": 1267904
+   },
+   "setGLThread": {
+    "ret": "void",
+    "args": "",
+    "addr": 1268352
+   },
+   "resetUpdateInterval": {
+    "ret": "void",
+    "args": "",
+    "addr": 1268684
+   },
+   "stopGameZone": {
+    "ret": "void",
+    "args": "",
+    "addr": 1274040
+   },
+   "handleSystemTasks": {
+    "ret": "void",
+    "args": "",
+    "addr": 1274228
+   },
+   "getWhiteListByConfig": {
+    "ret": "void",
+    "args": "",
+    "addr": 1274880
+   },
+   "setKeyTask": {
+    "ret": "void",
+    "args": "int, int, int",
+    "addr": 1277140
+   },
+   "monitorPrimeTaskByGL": {
+    "ret": "void",
+    "args": "",
+    "addr": 1278624
+   },
+   "getPrimeTaskByGL": {
+    "ret": "void",
+    "args": "",
+    "addr": 1278892
+   },
+   "startByGLTask": {
+    "ret": "void",
+    "args": "",
+    "addr": 1279828
+   },
+   "startByLoad": {
+    "ret": "void",
+    "args": "",
+    "addr": 1280448
+   },
+   "handleKeyTasks": {
+    "ret": "void",
+    "args": "",
+    "addr": 1280864
+   },
+   "monitorPrimeTaskByLoad": {
+    "ret": "void",
+    "args": "",
+    "addr": 1286088
+   },
+   "getPrimeTaskByLoad": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1286352
+   },
+   "startTracking": {
+    "ret": "void",
+    "args": "",
+    "addr": 1287256
+   },
+   "monitorTaskLoad": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1287448
+   },
+   "notifyGLThread": {
+    "ret": "void",
+    "args": "",
+    "addr": 1287836
+   },
+   "monitorPrimeTask": {
+    "ret": "void",
+    "args": "",
+    "addr": 1289228
+   },
+   "getWakeUpTasks": {
+    "ret": "void",
+    "args": "",
+    "addr": 1292100
+   },
+   "getWakeUpTasksByGL": {
+    "ret": "void",
+    "args": "",
+    "addr": 1294500
+   },
+   "dumpStopStatus": {
+    "ret": "void",
+    "args": "",
+    "addr": 1305856
+   },
+   "resetUxStatus": {
+    "ret": "void",
+    "args": "",
+    "addr": 1307092
+   },
+   "resetBindCore": {
+    "ret": "void",
+    "args": "",
+    "addr": 1307500
+   },
+   "resetMonitorStatus": {
+    "ret": "void",
+    "args": "",
+    "addr": 1307752
+   },
+   "clearAll": {
+    "ret": "int",
+    "args": "",
+    "addr": 1308508
+   },
+   "handleMessage": {
+    "ret": "void",
+    "args": "GameMessage const&",
+    "addr": 1308908
+   }
+  },
+  "pseudocode": [
+   "0x134a2c_TaskManager__TaskManager.c",
+   "0x13565c_TaskManager___TaskManager.c",
+   "0x135828_TaskManager___TaskManager.c",
+   "0x13588c_TaskManager___TaskManager.c",
+   "0x135900_TaskManager__setGameZone.c",
+   "0x135a80_TaskManager__setGLThread.c",
+   "0x135bcc_TaskManager__resetUpdateInterval.c",
+   "0x135d18_TaskManager__startGameZone.c",
+   "0x135ed4_TaskManager__parseConfig.c",
+   "0x1370b8_TaskManager__stopGameZone.c",
+   "0x137174_TaskManager__handleSystemTasks.c",
+   "0x13727c_TaskManager__parseBindType.c",
+   "0x137400_TaskManager__getWhiteListByConfig.c",
+   "0x137b44_TaskManager__setSystemWhiteList.c",
+   "0x137cd4_TaskManager__setKeyTask.c",
+   "0x1382a0_TaskManager__monitorPrimeTaskByGL.c",
+   "0x1383ac_TaskManager__getPrimeTaskByGL.c",
+   "0x138754_TaskManager__startByGLTask.c",
+   "0x1389c0_TaskManager__startByLoad.c",
+   "0x138b60_TaskManager__handleKeyTasks.c",
+   "0x139fc8_TaskManager__monitorPrimeTaskByLoad.c",
+   "0x13a0d0_TaskManager__getPrimeTaskByLoad.c",
+   "0x13a458_TaskManager__startTracking.c",
+   "0x13a518_TaskManager__monitorTaskLoad.c",
+   "0x13a69c_TaskManager__notifyGLThread.c",
+   "0x13a864_TaskManager__getTaskLoad.c",
+   "0x13ac0c_TaskManager__monitorPrimeTask.c",
+   "0x13b744_TaskManager__getWakeUpTasks.c",
+   "0x13c0a4_TaskManager__getWakeUpTasksByGL.c",
+   "0x13c70c_TaskManager__getFinalKeyTasks.c",
+   "0x13d168_TaskManager__getFinalBindList.c",
+   "0x13dc40_TaskManager__getPipelineList.c",
+   "0x13e600_TaskManager__setAffinity.c",
+   "0x13e810_TaskManager__setPipelineTask.c",
+   "0x13ed00_TaskManager__dumpStopStatus.c",
+   "0x13f1d4_TaskManager__resetUxStatus.c",
+   "0x13f36c_TaskManager__resetBindCore.c",
+   "0x13f468_TaskManager__resetMonitorStatus.c",
+   "0x13f75c_TaskManager__clearAll.c",
+   "0x13f8ec_TaskManager__handleMessage.c"
+  ]
+ },
+ "GameInfoCenter": {
+  "methods": {
+   "GameInfoCenter": {
+    "ret": "void",
+    "args": "",
+    "addr": 1344116
+   },
+   "setUseConsumeTime": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1346684
+   },
+   "getUseConsumeTime": {
+    "ret": "GameInfoCenter",
+    "args": "",
+    "addr": 1346696
+   }
+  },
+  "pseudocode": [
+   "0x148274_GameInfoCenter__GameInfoCenter.c",
+   "0x1483bc_GameInfoCenter__setGLThread.c",
+   "0x1489bc_GameInfoCenter__getGLThread.c",
+   "0x148c7c_GameInfoCenter__setUseConsumeTime.c",
+   "0x148c88_GameInfoCenter__getUseConsumeTime.c"
+  ]
+ },
+ "AffinityService": {
+  "methods": {
+   "AffinityService": {
+    "ret": "void",
+    "args": "",
+    "addr": 1371516
+   },
+   "bindProcessor": {
+    "ret": "void",
+    "args": "int, unsigned int",
+    "addr": 1372164
+   },
+   "getCpuset": {
+    "ret": "undefined8 __thiscall",
+    "args": "unsigned int, cpu_set_t&",
+    "addr": 1372908
+   },
+   "bindGroup": {
+    "ret": "uint",
+    "args": "int, CLUSTERGROUP",
+    "addr": 1374296
+   },
+   "unbindCore": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1375376
+   },
+   "unbindProcessAll": {
+    "ret": "void",
+    "args": "",
+    "addr": 1377280
+   }
+  },
+  "pseudocode": [
+   "0x14ed7c_AffinityService__AffinityService.c",
+   "0x14f004_AffinityService__bindProcessor.c",
+   "0x14f2ec_AffinityService__getCpuset.c",
+   "0x14f5f8_AffinityService__clusterToCpuBitmask.c",
+   "0x14f858_AffinityService__bindGroup.c",
+   "0x14fc90_AffinityService__unbindCore.c",
+   "0x14fc98_AffinityService__bindProcess.c",
+   "0x14ffa0_AffinityService__unbindProcess.c",
+   "0x150400_AffinityService__unbindProcessAll.c"
+  ]
+ },
+ "GameoptUx": {
+  "methods": {
+   "GameoptUx": {
+    "ret": "void",
+    "args": "",
+    "addr": 1370452
+   },
+   "resetUxTask": {
+    "ret": "void",
+    "args": "",
+    "addr": 1371244
+   }
+  },
+  "pseudocode": [
+   "0x14e954_GameoptUx__GameoptUx.c",
+   "0x14e988_GameoptUx__setUxTask.c",
+   "0x14ec6c_GameoptUx__resetUxTask.c"
+  ]
+ },
+ "GameoptIoctl": {
+  "methods": {
+   "GameoptIoctl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1753104
+   },
+   "init": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1753272
+   },
+   "useFbg": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1753404
+   },
+   "removeKeyThread": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1754208
+   },
+   "readFbgInfo": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1755376
+   },
+   "getCurrentRunningTime": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1755608
+   },
+   "getCurrentUtil": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1755748
+   }
+  },
+  "pseudocode": [
+   "0x1ac010_GameoptIoctl__GameoptIoctl.c",
+   "0x1ac0b8_GameoptIoctl__init.c",
+   "0x1ac13c_GameoptIoctl__useFbg.c",
+   "0x1ac238_GameoptIoctl__addKeyThread.c",
+   "0x1ac460_GameoptIoctl__removeKeyThread.c",
+   "0x1ac614_GameoptIoctl__removeKeyThread.c",
+   "0x1ac8f0_GameoptIoctl__readFbgInfo.c",
+   "0x1ac9d8_GameoptIoctl__getCurrentRunningTime.c",
+   "0x1aca64_GameoptIoctl__getCurrentUtil.c",
+   "0x1acaf0_GameoptIoctl__bindMainThread.c",
+   "0x1acc8c_GameoptIoctl__unbindMainThread.c"
+  ]
+ },
+ "InfoReader": {
+  "methods": {
+   "readCpuBusy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1625500
+   },
+   "readCurrentGpuFreq": {
+    "ret": "void",
+    "args": "",
+    "addr": 1625500
+   },
+   "readGpulimitedFreq": {
+    "ret": "void",
+    "args": "",
+    "addr": 1625500
+   },
+   "readGpuAvailableFreqTableQC": {
+    "ret": "void",
+    "args": "",
+    "addr": 1625500
+   },
+   "readGpuAvailableFreqTableMTK": {
+    "ret": "void",
+    "args": "",
+    "addr": 1625500
+   },
+   "readGpuAvailableFreqTableZEKU": {
+    "ret": "void",
+    "args": "",
+    "addr": 1625500
+   },
+   "InfoReader": {
+    "ret": "void",
+    "args": "",
+    "addr": 1735252
+   },
+   "readCpuStructure": {
+    "ret": "void",
+    "args": "",
+    "addr": 1735452
+   },
+   "readCpuLoad": {
+    "ret": "void",
+    "args": "",
+    "addr": 1737944
+   },
+   "readFbgUtil": {
+    "ret": "undefined8 __thiscall",
+    "args": "RTGTYPE",
+    "addr": 1739280
+   },
+   "readFbgRunningTime": {
+    "ret": "void",
+    "args": "",
+    "addr": 1739384
+   },
+   "readCurrentCpuFreq": {
+    "ret": "void",
+    "args": "",
+    "addr": 1739472
+   },
+   "readCpulimitedFreq": {
+    "ret": "void",
+    "args": "",
+    "addr": 1740112
+   },
+   "getChipName": {
+    "ret": "void",
+    "args": "",
+    "addr": 1741088
+   },
+   "readPlatformName": {
+    "ret": "void",
+    "args": "",
+    "addr": 1741464
+   },
+   "readModelName": {
+    "ret": "void",
+    "args": "",
+    "addr": 1741840
+   },
+   "readSoCVendor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1742216
+   },
+   "getCpuStructureOrigin": {
+    "ret": "void",
+    "args": "",
+    "addr": 1742696
+   },
+   "getCpuClustersOrigin": {
+    "ret": "void",
+    "args": "",
+    "addr": 1742984
+   },
+   "getLeadingCore": {
+    "ret": "int",
+    "args": "CLUSTERS",
+    "addr": 1743228
+   },
+   "getCluster": {
+    "ret": "undefined4 __thiscall",
+    "args": "int",
+    "addr": 1744164
+   },
+   "getCoreIndex": {
+    "ret": "ulong",
+    "args": "CLUSTERS",
+    "addr": 1744492
+   },
+   "getCpuStructureMap": {
+    "ret": "void",
+    "args": "",
+    "addr": 1744952
+   },
+   "getMaxFreqLevel": {
+    "ret": "int",
+    "args": "CLUSTERS",
+    "addr": 1745528
+   }
+  },
+  "pseudocode": [
+   "0x1a7a54_InfoReader__InfoReader.c",
+   "0x1a7b1c_InfoReader__readCpuStructure.c",
+   "0x1a84d8_InfoReader__readCpuLoad.c",
+   "0x1a8a10_InfoReader__readFbgUtil.c",
+   "0x1a8a78_InfoReader__readFbgRunningTime.c",
+   "0x1a8ad0_InfoReader__readCurrentCpuFreq.c",
+   "0x1a8d50_InfoReader__readCpulimitedFreq.c",
+   "0x1a9120_InfoReader__getChipName.c",
+   "0x1a9298_InfoReader__readPlatformName.c",
+   "0x1a9410_InfoReader__readModelName.c",
+   "0x1a9588_InfoReader__readSoCVendor.c",
+   "0x1a9700_InfoReader__readAll.c",
+   "0x1a9768_InfoReader__getCpuStructureOrigin.c",
+   "0x1a9888_InfoReader__getCpuClustersOrigin.c",
+   "0x1a997c_InfoReader__getLeadingCore.c",
+   "0x1a9d24_InfoReader__getCluster.c",
+   "0x1a9e6c_InfoReader__getCoreIndex.c",
+   "0x1aa038_InfoReader__getCpuStructureMap.c",
+   "0x1aa278_InfoReader__getMaxFreqLevel.c"
+  ]
+ },
+ "RepeatReader": {
+  "methods": {
+   "stopReader": {
+    "ret": "void",
+    "args": "",
+    "addr": 1752744
+   },
+   "initReader": {
+    "ret": "void",
+    "args": "",
+    "addr": 1752800
+   },
+   "~RepeatReader": {
+    "ret": "void",
+    "args": "",
+    "addr": 1752852
+   }
+  },
+  "pseudocode": [
+   "0x1abd2c_RepeatReader__startReader.c",
+   "0x1abea8_RepeatReader__stopReader.c",
+   "0x1abee0_RepeatReader__initReader.c",
+   "0x1abf14_RepeatReader___RepeatReader.c"
+  ]
+ },
+ "PerformanceProxy": {
+  "methods": {
+   "checkService": {
+    "ret": "int",
+    "args": ")::$_0::__invoke(void*",
+    "addr": 1309836
+   },
+   "setKeyTask": {
+    "ret": "undefined4 __thiscall",
+    "args": "int, int, int",
+    "addr": 1265484
+   }
+  },
+  "pseudocode": [
+   "0x134cb8_PerformanceProxy__checkService.c",
+   "0x134f4c_PerformanceProxy__setKeyTask.c",
+   "0x13fc8c_PerformanceProxy__checkService______0____invoke.c"
+  ]
+ },
+ "GPA": {
+  "methods": {
+   "getTaskNameByTid": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1322024
+   },
+   "isFileExist": {
+    "ret": "bool",
+    "args": "char const*",
+    "addr": 1322800
+   },
+   "getPidByName": {
+    "ret": "void",
+    "args": "char const*, int, bool",
+    "addr": 1325416
+   },
+   "toHex": {
+    "ret": "void",
+    "args": "unsigned int",
+    "addr": 1335220
+   },
+   "transferToBinary": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1336896
+   },
+   "timeDiffMicroSeconds": {
+    "ret": "ulong",
+    "args": "timespec&, timespec&",
+    "addr": 1337164
+   }
+  },
+  "pseudocode": [
+   "0x142958_GPA__splitString.c",
+   "0x142c28_GPA__getTaskNameByTid.c",
+   "0x142f30_GPA__isFileExist.c",
+   "0x142f54_GPA__getSystemFile.c",
+   "0x1431dc_GPA__getFileList.c",
+   "0x1434c0_GPA__getTaskList.c",
+   "0x143910_GPA__isNumeric.c",
+   "0x143968_GPA__getPidByName.c",
+   "0x144178_GPA__getPidByName.c",
+   "0x144b38_GPA__writeSystemFile.c",
+   "0x144c68_GPA__stringTrim.c",
+   "0x144d24_GPA__jsonString2Map.c",
+   "0x1452f8_GPA__getValue.c",
+   "0x145434_GPA__parseFeature.c",
+   "0x1456f0_GPA__parseArray.c",
+   "0x145844_GPA__parseArray.c",
+   "0x145994_GPA__jsonToString.c",
+   "0x145c84_GPA__stringToJson.c",
+   "0x145d64_GPA__getJsonValue.c",
+   "0x145e7c_GPA__getJsonValue.c",
+   "0x145fb4_GPA__toHex.c",
+   "0x14614c_GPA__toDecimal.c",
+   "0x14642c_GPA__Error__resetError.c",
+   "0x146468_GPA__Error__enableError.c",
+   "0x146560_GPA__Error__writeMsg.c",
+   "0x146570_GPA__Error__checkError.c",
+   "0x146640_GPA__transferToBinary.c",
+   "0x14674c_GPA__timeDiffMicroSeconds.c",
+   "0x17d674_GPA__streamWrapper___streamWrapper.c",
+   "0x180610_GPA__streamWrapper___streamWrapper.c",
+   "0x188570_GPA__listSort_int_.c",
+   "0x1a11d4_GPA__listSort_unsigned_long_.c"
+  ]
+ },
+ "GPA::Error": {
+  "methods": {
+   "resetError": {
+    "ret": "void",
+    "args": "",
+    "addr": 1336364
+   },
+   "enableError": {
+    "ret": "void",
+    "args": "ERRORTYPE",
+    "addr": 1336424
+   },
+   "checkError": {
+    "ret": "undefined8 GPA::",
+    "args": "",
+    "addr": 1336688
+   }
+  },
+  "pseudocode": [
+   "0x14642c_GPA__Error__resetError.c",
+   "0x146468_GPA__Error__enableError.c",
+   "0x146560_GPA__Error__writeMsg.c",
+   "0x146570_GPA__Error__checkError.c"
+  ]
+ },
+ "GPA::streamWrapper": {
+  "methods": {
+   "~streamWrapper": {
+    "ret": "void",
+    "args": "",
+    "addr": 1574540
+   }
+  },
+  "pseudocode": [
+   "0x17d674_GPA__streamWrapper___streamWrapper.c",
+   "0x180610_GPA__streamWrapper___streamWrapper.c"
+  ]
+ },
+ "Controller": {
+  "methods": {
+   "updatePairRelation": {
+    "ret": "void",
+    "args": "",
+    "addr": 1626256
+   },
+   "changeLevel": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1626656
+   },
+   "initController": {
+    "ret": "void",
+    "args": "",
+    "addr": 1626720
+   },
+   "getLevel": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1626824
+   },
+   "getFreq": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1626832
+   },
+   "getFreqTable": {
+    "ret": "void",
+    "args": "",
+    "addr": 1626868
+   },
+   "checkAllowedRange": {
+    "ret": "bool",
+    "args": "ControllerAction const&",
+    "addr": 1626984
+   },
+   "applyAction": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1627460
+   },
+   "getCeilingFreq": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1627520
+   },
+   "getFloorFreq": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1627556
+   },
+   "getControllerName": {
+    "ret": "void",
+    "args": "",
+    "addr": 1627592
+   }
+  },
+  "pseudocode": [
+   "0x18cf7c_Controller__doLinkControllers.c",
+   "0x18d090_Controller__updatePairRelation.c",
+   "0x18d220_Controller__changeLevel.c",
+   "0x18d260_Controller__initController.c",
+   "0x18d2c8_Controller__getLevel.c",
+   "0x18d2d0_Controller__getFreq.c",
+   "0x18d2d8_Controller__setFreqTable.c",
+   "0x18d2f4_Controller__getFreqTable.c",
+   "0x18d368_Controller__checkAllowedRange.c",
+   "0x18d398_Controller__bindControlFunction.c",
+   "0x18d4e8_Controller__applyAction.c",
+   "0x18d544_Controller__applyAction.c",
+   "0x18d580_Controller__getCeilingFreq.c",
+   "0x18d5a4_Controller__getFloorFreq.c",
+   "0x18d5c8_Controller__getControllerName.c",
+   "0x18d5d4_Controller__setControllerName.c"
+  ]
+ },
+ "ControllerBase": {
+  "methods": {
+   "ControllerBase": {
+    "ret": "void",
+    "args": "",
+    "addr": 1627612
+   },
+   "~ControllerBase": {
+    "ret": "void",
+    "args": "",
+    "addr": 1627636
+   },
+   "getAllowedControlTable": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1627644
+   },
+   "getController": {
+    "ret": "void",
+    "args": "CONTROLTYPE",
+    "addr": 1628192
+   },
+   "contains": {
+    "ret": "bool",
+    "args": "CONTROLTYPE",
+    "addr": 1628884
+   },
+   "freqLevel": {
+    "ret": "undefined4 __thiscall",
+    "args": "CONTROLTYPE",
+    "addr": 1628956
+   },
+   "freqVal": {
+    "ret": "undefined8 __thiscall",
+    "args": "CONTROLTYPE",
+    "addr": 1629080
+   },
+   "applyControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1629204
+   },
+   "releaseControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1629664
+   }
+  },
+  "pseudocode": [
+   "0x18d5dc_ControllerBase__ControllerBase.c",
+   "0x18d5f4_ControllerBase___ControllerBase.c",
+   "0x18d5fc_ControllerBase__getAllowedControlTable.c",
+   "0x18d820_ControllerBase__getController.c",
+   "0x18dad4_ControllerBase__contains.c",
+   "0x18db1c_ControllerBase__freqLevel.c",
+   "0x18db98_ControllerBase__freqVal.c",
+   "0x18dc14_ControllerBase__applyControl.c",
+   "0x18dde0_ControllerBase__releaseControl.c"
+  ]
+ },
+ "ControllerAction": {
+  "methods": {
+   "ControllerAction": {
+    "ret": "void __thiscall",
+    "args": "CONTROLTYPE, int, unsigned long",
+    "addr": 1625936
+   }
+  },
+  "pseudocode": [
+   "0x18cf50_ControllerAction__ControllerAction.c",
+   "0x18cf5c_ControllerAction__operator__.c"
+  ]
+ },
+ "Event": {
+  "methods": {
+   "Event": {
+    "ret": "void",
+    "args": "",
+    "addr": 1631648
+   },
+   "newLoop": {
+    "ret": "void",
+    "args": "",
+    "addr": 1631700
+   },
+   "reset": {
+    "ret": "void",
+    "args": "",
+    "addr": 1632568
+   },
+   "addEvent": {
+    "ret": "void",
+    "args": "EVENTTYPE, int, bool",
+    "addr": 1632740
+   },
+   "addReadEvent": {
+    "ret": "void",
+    "args": "bool, int",
+    "addr": 1633264
+   },
+   "addAlgorithmEvent": {
+    "ret": "void",
+    "args": "bool, int",
+    "addr": 1633376
+   },
+   "increCount": {
+    "ret": "void",
+    "args": "",
+    "addr": 1633500
+   },
+   "eraseEvent": {
+    "ret": "undefined8 __thiscall",
+    "args": "EVENTTYPE",
+    "addr": 1633516
+   },
+   "getOneEvent": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1634036
+   },
+   "getPeriod": {
+    "ret": "undefined4 __thiscall",
+    "args": "EVENTTYPE",
+    "addr": 1634164
+   }
+  },
+  "pseudocode": [
+   "0x18e5a0_Event__Event.c",
+   "0x18e5d4_Event__newLoop.c",
+   "0x18e938_Event__reset.c",
+   "0x18e9e4_Event__addEvent.c",
+   "0x18ebf0_Event__addReadEvent.c",
+   "0x18ec60_Event__addAlgorithmEvent.c",
+   "0x18ecdc_Event__increCount.c",
+   "0x18ecec_Event__eraseEvent.c",
+   "0x18eef4_Event__getOneEvent.c",
+   "0x18ef74_Event__getPeriod.c"
+  ]
+ }
+}

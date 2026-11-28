@@ -1,0 +1,457 @@
+{
+ "SceneCenter": {
+  "methods": {
+   "SceneCenter": {
+    "ret": "void",
+    "args": "",
+    "addr": 1395464
+   },
+   "~SceneCenter": {
+    "ret": "void",
+    "args": "",
+    "addr": 1403224
+   },
+   "setEnvEnable": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1403288
+   },
+   "getEnvEnable": {
+    "ret": "SceneCenter",
+    "args": "",
+    "addr": 1403300
+   },
+   "setEnvEnableFrs": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1403308
+   },
+   "getEnvEnableFrs": {
+    "ret": "SceneCenter",
+    "args": "",
+    "addr": 1403320
+   },
+   "sendMessage": {
+    "ret": "void",
+    "args": "GameMessage const&",
+    "addr": 1403328
+   },
+   "gameModeOff": {
+    "ret": "void",
+    "args": "",
+    "addr": 1405984
+   },
+   "getGameMaxFps": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1418784
+   },
+   "getSceneState": {
+    "ret": "undefined4 __thiscall",
+    "args": "SCENETYPE",
+    "addr": 1418792
+   },
+   "getEtherParam": {
+    "ret": "undefined4 __thiscall",
+    "args": "ETHERPARAM",
+    "addr": 1418932
+   },
+   "makeSceneChangeRequest": {
+    "ret": "void",
+    "args": "SCENETYPE, int",
+    "addr": 1419072
+   },
+   "notifyTargetFpsChange": {
+    "ret": "void",
+    "args": "",
+    "addr": 1419676
+   },
+   "notifySceneChange": {
+    "ret": "void",
+    "args": "SCENETYPE, int",
+    "addr": 1428356
+   },
+   "notifyGpaState": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1429936
+   },
+   "notifySceneChangeAsync": {
+    "ret": "void",
+    "args": "",
+    "addr": 1431616
+   },
+   "handleMessage": {
+    "ret": "void",
+    "args": "GameMessage const&",
+    "addr": 1455680
+   }
+  },
+  "pseudocode": [
+   "0x154b08_SceneCenter__SceneCenter.c",
+   "0x156734_SceneCenter___SceneCenter.c",
+   "0x1568c0_SceneCenter___SceneCenter.c",
+   "0x156924_SceneCenter___SceneCenter.c",
+   "0x156998_SceneCenter__setEnvEnable.c",
+   "0x1569a4_SceneCenter__getEnvEnable.c",
+   "0x1569ac_SceneCenter__setEnvEnableFrs.c",
+   "0x1569b8_SceneCenter__getEnvEnableFrs.c",
+   "0x1569c0_SceneCenter__sendMessage.c",
+   "0x156af8_SceneCenter__gameModeOn.c",
+   "0x157420_SceneCenter__gameModeOff.c",
+   "0x157754_SceneCenter__parseConfig.c",
+   "0x1587f4_SceneCenter__chooseTargetFps_CommonModel_.c",
+   "0x158d7c_SceneCenter__chooseTargetFps_FreqModel_.c",
+   "0x159708_SceneCenter__chooseTargetFps_FrameModel_.c",
+   "0x159f4c_SceneCenter__chooseTargetFps_FStabModel_.c",
+   "0x15a620_SceneCenter__getGameMaxFps.c",
+   "0x15a628_SceneCenter__getSceneState.c",
+   "0x15a6b4_SceneCenter__getEtherParam.c",
+   "0x15a740_SceneCenter__makeSceneChangeRequest.c",
+   "0x15a99c_SceneCenter__notifyTargetFpsChange.c",
+   "0x15acb4_SceneCenter__updateModel.c",
+   "0x15c8bc_SceneCenter__notifyEtherMargin.c",
+   "0x15cb84_SceneCenter__notifySceneChange.c",
+   "0x15d00c_SceneCenter__notifyGameScene.c",
+   "0x15d1b0_SceneCenter__notifyGpaState.c",
+   "0x15d364_SceneCenter__notifySceneChange.c",
+   "0x15d840_SceneCenter__notifySceneChangeAsync.c",
+   "0x15e7cc_SceneCenter__parseGpaConfig.c",
+   "0x160ff8_SceneCenter__parseThermalConfig.c",
+   "0x161a68_SceneCenter__parseFrsConfig.c",
+   "0x1620d4_SceneCenter__parseFpsStabConfig.c",
+   "0x162c1c_SceneCenter__getParseArray.c",
+   "0x162fa8_SceneCenter__parseGameMode.c",
+   "0x163640_SceneCenter__handleMessage.c"
+  ]
+ },
+ "BaseStrategy": {
+  "methods": {
+   "BaseStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1903524
+   },
+   "~BaseStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1903636
+   }
+  },
+  "pseudocode": [
+   "0x15d100_BaseStrategy__update.c",
+   "0x15dcdc_BaseStrategy__apply_CommonModel_.c",
+   "0x15e15c_BaseStrategy__apply_FreqModel_.c",
+   "0x15e500_BaseStrategy__apply_FrameModel_.c",
+   "0x15e554_BaseStrategy__apply_FrsModel_.c",
+   "0x15e778_BaseStrategy__apply_FStabModel_.c",
+   "0x1d0ba4_BaseStrategy__BaseStrategy.c",
+   "0x1d0bb8_BaseStrategy___BaseStrategy.c",
+   "0x1d0c14_BaseStrategy___BaseStrategy.c"
+  ]
+ },
+ "GameSceneStrategy": {
+  "methods": {
+   "~GameSceneStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1942884
+   }
+  },
+  "pseudocode": [
+   "0x1da2e8_GameSceneStrategy__GameSceneStrategy.c",
+   "0x1da370_GameSceneStrategy__updateFreqLimit.c",
+   "0x1da4f4_GameSceneStrategy__updateModel.c",
+   "0x1da528_GameSceneStrategy___GameSceneStrategy.c",
+   "0x1da564_GameSceneStrategy___GameSceneStrategy.c"
+  ]
+ },
+ "AccModeStrategy": {
+  "methods": {
+   "~AccModeStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d8aa4_AccModeStrategy__AccModeStrategy.c",
+   "0x1d8b24_AccModeStrategy__updateModel.c"
+  ]
+ },
+ "ChargingStrategy": {
+  "methods": {
+   "~ChargingStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1dc88c_ChargingStrategy__ChargingStrategy.c",
+   "0x1dc90c_ChargingStrategy__updateModel.c"
+  ]
+ },
+ "CpuCtrlPanelStrategy": {
+  "methods": {
+   "~CpuCtrlPanelStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1dd028_CpuCtrlPanelStrategy__CpuCtrlPanelStrategy.c",
+   "0x1dd0a4_CpuCtrlPanelStrategy__updateModel.c",
+   "0x1dd37c_CpuCtrlPanelStrategy__updateModel.c"
+  ]
+ },
+ "EDStrategy": {
+  "methods": {
+   "~EDStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1daaa8_EDStrategy__EDStrategy.c",
+   "0x1dab28_EDStrategy__updateModel.c"
+  ]
+ },
+ "EnvOffsetStrategy": {
+  "methods": {
+   "~EnvOffsetStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d9a50_EnvOffsetStrategy__EnvOffsetStrategy.c",
+   "0x1d9ad0_EnvOffsetStrategy__updateModel.c",
+   "0x1d9c5c_EnvOffsetStrategy__updateModel.c"
+  ]
+ },
+ "EtherStrategy": {
+  "methods": {
+   "~EtherStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d7cb4_EtherStrategy__EtherStrategy.c",
+   "0x1d7d34_EtherStrategy__updateModel.c",
+   "0x1d7ee4_EtherStrategy__updateModel.c",
+   "0x1d807c_EtherStrategy__updateModel.c"
+  ]
+ },
+ "FloatWindowStrategy": {
+  "methods": {
+   "~FloatWindowStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d7608_FloatWindowStrategy__FloatWindowStrategy.c",
+   "0x1d7688_FloatWindowStrategy__updateModel.c"
+  ]
+ },
+ "FpsStrategy": {
+  "methods": {
+   "~FpsStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d1670_FpsStrategy__FpsStrategy.c",
+   "0x1d1718_FpsStrategy__updateModel.c"
+  ]
+ },
+ "GameModeStrategy": {
+  "methods": {
+   "~GameModeStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1912380
+   }
+  },
+  "pseudocode": [
+   "0x1d2944_GameModeStrategy__GameModeStrategy.c",
+   "0x1d2e04_GameModeStrategy___GameModeStrategy.c",
+   "0x1d2e3c_GameModeStrategy___GameModeStrategy.c",
+   "0x1d2e7c_GameModeStrategy__updateModel.c",
+   "0x1d32a0_GameModeStrategy__updateModel.c",
+   "0x1d3e54_GameModeStrategy__parseNLShape.c"
+  ]
+ },
+ "GraphicsQualityStrategy": {
+  "methods": {
+   "~GraphicsQualityStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d16f0_GraphicsQualityStrategy___GraphicsQualityStrategy.c",
+   "0x1d16f4_GraphicsQualityStrategy___GraphicsQualityStrategy.c",
+   "0x1d592c_GraphicsQualityStrategy__GraphicsQualityStrategy.c",
+   "0x1d59ac_GraphicsQualityStrategy__updateModel.c",
+   "0x1d5b9c_GraphicsQualityStrategy__updateModel.c"
+  ]
+ },
+ "GSBStrategy": {
+  "methods": {
+   "~GSBStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1db544_GSBStrategy__GSBStrategy.c",
+   "0x1db5c4_GSBStrategy__updateModel.c"
+  ]
+ },
+ "GTModeStrategy": {
+  "methods": {
+   "~GTModeStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d61d4_GTModeStrategy__GTModeStrategy.c",
+   "0x1d6254_GTModeStrategy__updateModel.c"
+  ]
+ },
+ "ModelQualityStrategy": {
+  "methods": {
+   "~ModelQualityStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1dc03c_ModelQualityStrategy__ModelQualityStrategy.c",
+   "0x1dc0bc_ModelQualityStrategy__updateModel.c"
+  ]
+ },
+ "NetworkStrategy": {
+  "methods": {
+   "~NetworkStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d5098_NetworkStrategy__NetworkStrategy.c",
+   "0x1d5118_NetworkStrategy__updateModel.c"
+  ]
+ },
+ "PerfPlusStrategy": {
+  "methods": {
+   "~PerfPlusStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d4580_PerfPlusStrategy__PerfPlusStrategy.c",
+   "0x1d4600_PerfPlusStrategy__updateModel.c",
+   "0x1d483c_PerfPlusStrategy__updateModel.c"
+  ]
+ },
+ "SRorEDRStrategy": {
+  "methods": {
+   "~SRorEDRStrategy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1906420
+   }
+  },
+  "pseudocode": [
+   "0x1d924c_SRorEDRStrategy__SRorEDRStrategy.c",
+   "0x1d92cc_SRorEDRStrategy__updateModel.c"
+  ]
+ },
+ "CommonModel": {
+  "methods": {
+   "CommonModel": {
+    "ret": "void",
+    "args": "",
+    "addr": 1453672
+   }
+  },
+  "pseudocode": [
+   "0x1589f8_CommonModel__toJsonString.c",
+   "0x15d918_CommonModel__CommonModel.c",
+   "0x162e68_CommonModel__CommonModel.c"
+  ]
+ },
+ "FreqModel": {
+  "methods": {
+   "FreqModel": {
+    "ret": "void",
+    "args": "FreqModel const&",
+    "addr": 1432880
+   },
+   "addFreqLimit": {
+    "ret": "void __thiscall",
+    "args": "int, int, int, int, int, int, int",
+    "addr": 1907056
+   },
+   "setFreqLimit": {
+    "ret": "void __thiscall",
+    "args": "int, int, int, int, int, int",
+    "addr": 1926720
+   }
+  },
+  "pseudocode": [
+   "0x158f6c_FreqModel__operator_.c",
+   "0x159034_FreqModel__toJsonString.c",
+   "0x15dd30_FreqModel__FreqModel.c",
+   "0x1d1970_FreqModel__addFreqLimit.c",
+   "0x1d6640_FreqModel__setFreqLimit.c",
+   "0x1d6d20_FreqModel__setCoreControl.c"
+  ]
+ },
+ "FrameModel": {
+  "methods": {
+   "FrameModel": {
+    "ret": "void",
+    "args": "FrameModel const&",
+    "addr": 1434032
+   }
+  },
+  "pseudocode": [
+   "0x1598b0_FrameModel__toJsonString.c",
+   "0x15e1b0_FrameModel__FrameModel.c"
+  ]
+ },
+ "FStabModel": {
+  "methods": {
+   "FStabModel": {
+    "ret": "void",
+    "args": "",
+    "addr": 1454940
+   }
+  },
+  "pseudocode": [
+   "0x15a0f0_FStabModel__toJsonString.c",
+   "0x15e5a8_FStabModel__FStabModel.c",
+   "0x16335c_FStabModel__FStabModel.c"
+  ]
+ }
+}

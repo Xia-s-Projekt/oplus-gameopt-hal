@@ -1,0 +1,414 @@
+{
+ "SceneCenter": {
+  "methods": {
+   "SceneCenter": {
+    "ret": "void",
+    "args": ""
+   },
+   "~SceneCenter": {
+    "ret": "void",
+    "args": ""
+   },
+   "setEnvEnable": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "getEnvEnable": {
+    "ret": "bool",
+    "args": ""
+   },
+   "setEnvEnableFrs": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "getEnvEnableFrs": {
+    "ret": "bool",
+    "args": ""
+   },
+   "sendMessage": {
+    "ret": "void",
+    "args": "GameMessage const&"
+   },
+   "gameModeOn": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, bool"
+   },
+   "gameModeOff": {
+    "ret": "void",
+    "args": ""
+   },
+   "parseConfig": {
+    "ret": "uint32_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "getGameMaxFps": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "getSceneState": {
+    "ret": "int32_t",
+    "args": "SCENETYPE"
+   },
+   "getEtherParam": {
+    "ret": "int32_t",
+    "args": "ETHERPARAM"
+   },
+   "makeSceneChangeRequest": {
+    "ret": "void",
+    "args": "SCENETYPE, int"
+   },
+   "notifyTargetFpsChange": {
+    "ret": "void",
+    "args": ""
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "std::__1::map<GPAFEATURES, bool, std::__1::less<GPAFEATURES>, std::__1::allocator<std::__1::pair<GPAFEATURES const, bool> > > const&"
+   },
+   "notifyEtherMargin": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "notifySceneChange": {
+    "ret": "void",
+    "args": "SCENETYPE, int"
+   },
+   "notifyGameScene": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "notifyGpaState": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "notifySceneChangeAsync": {
+    "ret": "void",
+    "args": ""
+   },
+   "parseGpaConfig": {
+    "ret": "void",
+    "args": "Json::Value&, int"
+   },
+   "parseThermalConfig": {
+    "ret": "void",
+    "args": "Json::Value&, int"
+   },
+   "parseFrsConfig": {
+    "ret": "void",
+    "args": "Json::Value&, int"
+   },
+   "parseFpsStabConfig": {
+    "ret": "void",
+    "args": "Json::Value&, int"
+   },
+   "getParseArray": {
+    "ret": "void",
+    "args": "Json::Value&, std::__1::map<CONFIGNAME, bool, std::__1::less<CONFIGNAME>, std::__1::allocator<std::__1::pair<CONFIGNAME const, bool> > >&, Json::Value&"
+   },
+   "parseGameMode": {
+    "ret": "void",
+    "args": "int, GAMEMODE, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, Json::Value&, FrameModel&"
+   },
+   "handleMessage": {
+    "ret": "void",
+    "args": "GameMessage const&"
+   },
+   "chooseTargetFps<CommonModel>": {
+    "ret": "void",
+    "args": "std::__1::map<int, CommonModel, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, CommonModel> > >&, int, int&"
+   },
+   "chooseTargetFps<FreqModel>": {
+    "ret": "void",
+    "args": "std::__1::map<int, FreqModel, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, FreqModel> > >&, int, int&"
+   },
+   "chooseTargetFps<FrameModel>": {
+    "ret": "void",
+    "args": "std::__1::map<int, FrameModel, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, FrameModel> > >&, int, int&"
+   },
+   "chooseTargetFps<FStabModel>": {
+    "ret": "void",
+    "args": "std::__1::map<int, FStabModel, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, FStabModel> > >&, int, int&"
+   }
+  },
+  "pseudocode": [
+   "0x154b08_SceneCenter__SceneCenter.c",
+   "0x156734_SceneCenter___SceneCenter.c",
+   "0x1568c0_SceneCenter___SceneCenter.c",
+   "0x156924_SceneCenter___SceneCenter.c",
+   "0x156998_SceneCenter__setEnvEnable.c",
+   "0x1569a4_SceneCenter__getEnvEnable.c",
+   "0x1569ac_SceneCenter__setEnvEnableFrs.c",
+   "0x1569b8_SceneCenter__getEnvEnableFrs.c",
+   "0x1569c0_SceneCenter__sendMessage.c",
+   "0x156af8_SceneCenter__gameModeOn.c",
+   "0x157420_SceneCenter__gameModeOff.c",
+   "0x157754_SceneCenter__parseConfig.c",
+   "0x1587f4_SceneCenter__chooseTargetFps_CommonModel_.c",
+   "0x158d7c_SceneCenter__chooseTargetFps_FreqModel_.c",
+   "0x159708_SceneCenter__chooseTargetFps_FrameModel_.c",
+   "0x159f4c_SceneCenter__chooseTargetFps_FStabModel_.c",
+   "0x15a620_SceneCenter__getGameMaxFps.c",
+   "0x15a628_SceneCenter__getSceneState.c",
+   "0x15a6b4_SceneCenter__getEtherParam.c",
+   "0x15a740_SceneCenter__makeSceneChangeRequest.c",
+   "0x15a99c_SceneCenter__notifyTargetFpsChange.c",
+   "0x15acb4_SceneCenter__updateModel.c",
+   "0x15c8bc_SceneCenter__notifyEtherMargin.c",
+   "0x15cb84_SceneCenter__notifySceneChange.c",
+   "0x15d00c_SceneCenter__notifyGameScene.c",
+   "0x15d1b0_SceneCenter__notifyGpaState.c",
+   "0x15d364_SceneCenter__notifySceneChange.c",
+   "0x15d840_SceneCenter__notifySceneChangeAsync.c",
+   "0x15e7cc_SceneCenter__parseGpaConfig.c",
+   "0x160ff8_SceneCenter__parseThermalConfig.c",
+   "0x161a68_SceneCenter__parseFrsConfig.c",
+   "0x1620d4_SceneCenter__parseFpsStabConfig.c",
+   "0x162c1c_SceneCenter__getParseArray.c",
+   "0x162fa8_SceneCenter__parseGameMode.c",
+   "0x163640_SceneCenter__handleMessage.c"
+  ]
+ },
+ "SceneStrategy": {
+  "methods": {
+   "SceneStrategy": {
+    "ret": "void",
+    "args": ""
+   },
+   "constructBoostModel": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "constructMinfreq": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "~SceneStrategy": {
+    "ret": "void",
+    "args": ""
+   },
+   "operator=": {
+    "ret": "SceneStrategy",
+    "args": "SceneStrategy const&"
+   }
+  },
+  "pseudocode": [
+   "0x1b487c_SceneStrategy__SceneStrategy.c",
+   "0x1b4a20_SceneStrategy__constructBoostModel.c",
+   "0x1b4c84_SceneStrategy__constructMinfreq.c",
+   "0x1bd928_SceneStrategy___SceneStrategy.c",
+   "0x1c25ec_SceneStrategy__operator_.c"
+  ]
+ },
+ "GameSceneStrategy": {
+  "methods": {
+   "GameSceneStrategy": {
+    "ret": "void",
+    "args": "std::__1::shared_ptr<BaseStrategy>"
+   },
+   "updateFreqLimit": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FreqModel&, Json::Value const&"
+   },
+   "~GameSceneStrategy": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1da2e8_GameSceneStrategy__GameSceneStrategy.c",
+   "0x1da370_GameSceneStrategy__updateFreqLimit.c",
+   "0x1da4f4_GameSceneStrategy__updateModel.c",
+   "0x1da528_GameSceneStrategy___GameSceneStrategy.c",
+   "0x1da564_GameSceneStrategy___GameSceneStrategy.c"
+  ]
+ },
+ "BaseStrategy": {
+  "methods": {
+   "updateModel": {
+    "ret": "void",
+    "args": "FrameModel&, Json::Value const&"
+   },
+   "updateFreqLimit": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "update": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "BaseStrategy": {
+    "ret": "void",
+    "args": ""
+   },
+   "~BaseStrategy": {
+    "ret": "void",
+    "args": ""
+   },
+   "apply<CommonModel>": {
+    "ret": "void",
+    "args": "CommonModel&, Json::Value const&"
+   },
+   "apply<FreqModel>": {
+    "ret": "void",
+    "args": "FreqModel&, Json::Value const&"
+   },
+   "apply<FrameModel>": {
+    "ret": "void",
+    "args": "FrameModel&, Json::Value const&"
+   },
+   "apply<FrsModel>": {
+    "ret": "void",
+    "args": "FrsModel&, Json::Value const&"
+   },
+   "apply<FStabModel>": {
+    "ret": "void",
+    "args": "FStabModel&, Json::Value const&"
+   }
+  },
+  "pseudocode": [
+   "0x15d100_BaseStrategy__update.c",
+   "0x15dcdc_BaseStrategy__apply_CommonModel_.c",
+   "0x15e15c_BaseStrategy__apply_FreqModel_.c",
+   "0x15e500_BaseStrategy__apply_FrameModel_.c",
+   "0x15e554_BaseStrategy__apply_FrsModel_.c",
+   "0x15e778_BaseStrategy__apply_FStabModel_.c",
+   "0x1d0ba4_BaseStrategy__BaseStrategy.c",
+   "0x1d0bb8_BaseStrategy___BaseStrategy.c",
+   "0x1d0c14_BaseStrategy___BaseStrategy.c"
+  ]
+ },
+ "GPA": {
+  "methods": {
+   "splitString": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > >&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "getTaskNameByTid": {
+    "ret": "void",
+    "args": "int, int"
+   },
+   "isFileExist": {
+    "ret": "bool",
+    "args": "char const*"
+   },
+   "getSystemFile": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "getFileList": {
+    "ret": "void",
+    "args": "char const*, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > >&"
+   },
+   "getTaskList": {
+    "ret": "uint64_t",
+    "args": "int, std::__1::set<int, std::__1::less<int>, std::__1::allocator<int> >&"
+   },
+   "isNumeric": {
+    "ret": "bool",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "getPidByName": {
+    "ret": "void",
+    "args": "char const*, int, bool"
+   },
+   "writeSystemFile": {
+    "ret": "uint64_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "stringTrim": {
+    "ret": "char*",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >&"
+   },
+   "jsonString2Map": {
+    "ret": "bool",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > >&"
+   },
+   "getValue": {
+    "ret": "void",
+    "args": "std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > >, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "parseFeature": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > >&"
+   },
+   "parseArray": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::vector<int, std::__1::allocator<int> >&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "jsonToString": {
+    "ret": "void",
+    "args": "Json::Value&"
+   },
+   "stringToJson": {
+    "ret": "uint32_t",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, Json::Value&"
+   },
+   "getJsonValue": {
+    "ret": "uint64_t",
+    "args": "Json::Value const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, int"
+   },
+   "toHex": {
+    "ret": "void",
+    "args": "unsigned int"
+   },
+   "toDecimal": {
+    "ret": "int",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "transferToBinary": {
+    "ret": "void",
+    "args": "int"
+   },
+   "timeDiffMicroSeconds": {
+    "ret": "uint64_t",
+    "args": "timespec&, timespec&"
+   },
+   "listSort<int>": {
+    "ret": "void",
+    "args": "std::__1::list<int, std::__1::allocator<int> >&, int, int"
+   },
+   "listSort<unsigned long>": {
+    "ret": "void",
+    "args": "std::__1::list<unsigned long, std::__1::allocator<unsigned long> >&, unsigned long, unsigned long"
+   }
+  },
+  "pseudocode": [
+   "0x142958_GPA__splitString.c",
+   "0x142c28_GPA__getTaskNameByTid.c",
+   "0x142f30_GPA__isFileExist.c",
+   "0x142f54_GPA__getSystemFile.c",
+   "0x1431dc_GPA__getFileList.c",
+   "0x1434c0_GPA__getTaskList.c",
+   "0x143910_GPA__isNumeric.c",
+   "0x143968_GPA__getPidByName.c",
+   "0x144178_GPA__getPidByName.c",
+   "0x144b38_GPA__writeSystemFile.c",
+   "0x144c68_GPA__stringTrim.c",
+   "0x144d24_GPA__jsonString2Map.c",
+   "0x1452f8_GPA__getValue.c",
+   "0x145434_GPA__parseFeature.c",
+   "0x1456f0_GPA__parseArray.c",
+   "0x145844_GPA__parseArray.c",
+   "0x145994_GPA__jsonToString.c",
+   "0x145c84_GPA__stringToJson.c",
+   "0x145d64_GPA__getJsonValue.c",
+   "0x145e7c_GPA__getJsonValue.c",
+   "0x145fb4_GPA__toHex.c",
+   "0x14614c_GPA__toDecimal.c",
+   "0x14642c_GPA__Error__resetError.c",
+   "0x146468_GPA__Error__enableError.c",
+   "0x146560_GPA__Error__writeMsg.c",
+   "0x146570_GPA__Error__checkError.c",
+   "0x146640_GPA__transferToBinary.c",
+   "0x14674c_GPA__timeDiffMicroSeconds.c",
+   "0x17d674_GPA__streamWrapper___streamWrapper.c",
+   "0x180610_GPA__streamWrapper___streamWrapper.c",
+   "0x188570_GPA__listSort_int_.c",
+   "0x1a11d4_GPA__listSort_unsigned_long_.c"
+  ]
+ }
+}

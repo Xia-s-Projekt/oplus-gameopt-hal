@@ -1,0 +1,543 @@
+{
+ "SysRecorder": {
+  "methods": {
+   "getGpuLoad": {
+    "ret": "RewParam",
+    "args": ""
+   },
+   "getMaxGameFps": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "getFramesInOneSeconds": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "getCurrentFps": {
+    "ret": "uint64_t",
+    "args": ""
+   },
+   "getCurrentTargetFps": {
+    "ret": "int",
+    "args": ""
+   },
+   "getCurrentFrameTime": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "SysRecorder": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "~SysRecorder": {
+    "ret": "void",
+    "args": ""
+   },
+   "setPlatInfo": {
+    "ret": "void",
+    "args": "PlatformInfo&"
+   },
+   "getPlatInfo": {
+    "ret": "void",
+    "args": ""
+   },
+   "getCpuStructure": {
+    "ret": "void",
+    "args": ""
+   },
+   "setCpuStructure": {
+    "ret": "void",
+    "args": "std::__1::vector<CpuCluster, std::__1::allocator<CpuCluster> >"
+   },
+   "setCpuStructureMap": {
+    "ret": "void",
+    "args": "std::__1::map<CLUSTERS, CpuCluster, std::__1::less<CLUSTERS>, std::__1::allocator<std::__1::pair<CLUSTERS const, CpuCluster> > > const&"
+   },
+   "setGpuStructure": {
+    "ret": "void",
+    "args": "std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >"
+   },
+   "initVoltageMap": {
+    "ret": "void",
+    "args": ""
+   },
+   "calculateFF": {
+    "ret": "int",
+    "args": "int"
+   },
+   "setMaxGameFps": {
+    "ret": "bool",
+    "args": "int"
+   },
+   "resetOriginLevel": {
+    "ret": "void",
+    "args": ""
+   },
+   "changeMaxSilverLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMaxSilverLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "changeMinGoldLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMinGoldLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "changeMaxGoldLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMaxGoldLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "changeMinTitaniumLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMinTitaniumLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "changeMaxTitaniumLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMaxTitaniumLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "changeMaxPrimeLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMaxPrimeLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "changeMinPrimeLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMinPrimeLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "changeCoreControlConfig": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "getCoreControlConfig": {
+    "ret": "void",
+    "args": ""
+   },
+   "setClusterInfo": {
+    "ret": "void",
+    "args": "std::__1::vector<ClusterInfo, std::__1::allocator<ClusterInfo> >"
+   },
+   "setClusterCur": {
+    "ret": "void",
+    "args": "std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >"
+   },
+   "setClusterMax": {
+    "ret": "void",
+    "args": "std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >"
+   },
+   "setClusterMin": {
+    "ret": "void",
+    "args": "std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >"
+   },
+   "setGpuCur": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "setGpuMax": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "setGpuMin": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "setCpuLoad": {
+    "ret": "void",
+    "args": "std::__1::vector<float, std::__1::allocator<float> >"
+   },
+   "setCpuBusy": {
+    "ret": "void",
+    "args": "std::__1::vector<float, std::__1::allocator<float> >"
+   },
+   "setFbgUtil": {
+    "ret": "void",
+    "args": "RTGTYPE, unsigned long"
+   },
+   "setFbgRunningTime": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "getLimitedCpuFreq": {
+    "ret": "void",
+    "args": ""
+   },
+   "getCpuLoad": {
+    "ret": "void",
+    "args": "CLUSTERS"
+   },
+   "getCpuBusy": {
+    "ret": "float",
+    "args": "CLUSTERS"
+   },
+   "getFbgUtil": {
+    "ret": "uint64_t",
+    "args": "RTGTYPE"
+   },
+   "getLastFrameTime": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "getLastTime": {
+    "ret": "uint64_t",
+    "args": ""
+   },
+   "getFramesInShortTime": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "newFramesProduced": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "setFrameBudget": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "getFrameBudget": {
+    "ret": "float",
+    "args": ""
+   },
+   "setPowerSave": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "getPowerSave": {
+    "ret": "bool",
+    "args": ""
+   },
+   "setCpuBusyLimit": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getCpuBusyLimit": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "setFastDecisionConfig": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "getFastDecisionConfig": {
+    "ret": "void",
+    "args": ""
+   },
+   "setFeedbackConfig": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >"
+   },
+   "getFeedbackConfig": {
+    "ret": "void",
+    "args": ""
+   },
+   "setFrameDrop": {
+    "ret": "void",
+    "args": "FrameDrop const&"
+   },
+   "getFrameDrop": {
+    "ret": "uint64_t",
+    "args": ""
+   },
+   "setBuckState": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "getBuckState": {
+    "ret": "bool",
+    "args": ""
+   },
+   "setMFCpuLevel": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getMFCpuLevel": {
+    "ret": "int32_t",
+    "args": ""
+   },
+   "setJumpState": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "getJumpState": {
+    "ret": "bool",
+    "args": ""
+   },
+   "addFreqToRecorder": {
+    "ret": "void",
+    "args": "CLUSTERS, unsigned long"
+   },
+   "setDecisionRes": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "setCpuBusyThresIndex": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getCpuBusyThresIndex": {
+    "ret": "int32_t",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1a1000_SysRecorder__getMaxGameFps.c",
+   "0x1a1038_SysRecorder__getFramesInOneSeconds.c",
+   "0x1a1040_SysRecorder__getCurrentFps.c",
+   "0x1a108c_SysRecorder__getCurrentTargetFps.c",
+   "0x1a10d0_SysRecorder__getCurrentFrameTime.c",
+   "0x1a10d8_SysRecorder__ControlFreqRecorder__add.c",
+   "0x1a1320_SysRecorder__SysRecorder.c",
+   "0x1a16d4_SysRecorder___SysRecorder.c",
+   "0x1a1990_SysRecorder__setPlatInfo.c",
+   "0x1a19dc_SysRecorder__getPlatInfo.c",
+   "0x1a1a2c_SysRecorder__getCpuStructure.c",
+   "0x1a1acc_SysRecorder__setCpuStructure.c",
+   "0x1a1e28_SysRecorder__setCpuStructureMap.c",
+   "0x1a2048_SysRecorder__setGpuStructure.c",
+   "0x1a2258_SysRecorder__initVoltageMap.c",
+   "0x1a228c_SysRecorder__calculateFF.c",
+   "0x1a2320_SysRecorder__setMaxGameFps.c",
+   "0x1a2420_SysRecorder__resetOriginLevel.c",
+   "0x1a2428_SysRecorder__changeMaxSilverLevel.c",
+   "0x1a248c_SysRecorder__getMaxSilverLevel.c",
+   "0x1a2494_SysRecorder__changeMinGoldLevel.c",
+   "0x1a24f4_SysRecorder__getMinGoldLevel.c",
+   "0x1a2500_SysRecorder__changeMaxGoldLevel.c",
+   "0x1a2564_SysRecorder__getMaxGoldLevel.c",
+   "0x1a2570_SysRecorder__changeMinTitaniumLevel.c",
+   "0x1a25d0_SysRecorder__getMinTitaniumLevel.c",
+   "0x1a25dc_SysRecorder__changeMaxTitaniumLevel.c",
+   "0x1a2640_SysRecorder__getMaxTitaniumLevel.c",
+   "0x1a264c_SysRecorder__changeMaxPrimeLevel.c",
+   "0x1a26b4_SysRecorder__getMaxPrimeLevel.c",
+   "0x1a26bc_SysRecorder__changeMinPrimeLevel.c",
+   "0x1a2720_SysRecorder__getMinPrimeLevel.c",
+   "0x1a2728_SysRecorder__changeCoreControlConfig.c",
+   "0x1a2840_SysRecorder__getCoreControlConfig.c",
+   "0x1a28b8_SysRecorder__setClusterInfo.c",
+   "0x1a28d4_SysRecorder__setClusterCur.c",
+   "0x1a2930_SysRecorder__setClusterMax.c",
+   "0x1a298c_SysRecorder__setClusterMin.c",
+   "0x1a29e8_SysRecorder__setGpuCur.c",
+   "0x1a2a1c_SysRecorder__setGpuMax.c",
+   "0x1a2a50_SysRecorder__setGpuMin.c",
+   "0x1a2a84_SysRecorder__setCpuLoad.c",
+   "0x1a2ca0_SysRecorder__setCpuBusy.c",
+   "0x1a2e00_SysRecorder__setFbgUtil.c",
+   "0x1a2ee8_SysRecorder__setFbgRunningTime.c",
+   "0x1a2ef0_SysRecorder__getLimitedCpuFreq.c",
+   "0x1a3074_SysRecorder__getCpuLoad.c",
+   "0x1a31c8_SysRecorder__getCpuLoad.c",
+   "0x1a3240_SysRecorder__getCpuBusy.c",
+   "0x1a339c_SysRecorder__getFbgUtil.c",
+   "0x1a34a4_SysRecorder__getLastFrameTime.c",
+   "0x1a34ac_SysRecorder__getLastTime.c",
+   "0x1a34b4_SysRecorder__getFramesInShortTime.c",
+   "0x1a34bc_SysRecorder__newFramesProduced.c",
+   "0x1a380c_SysRecorder__setFrameBudget.c",
+   "0x1a3864_SysRecorder__getFrameBudget.c",
+   "0x1a38fc_SysRecorder__setPowerSave.c",
+   "0x1a3908_SysRecorder__getPowerSave.c",
+   "0x1a3910_SysRecorder__setCpuBusyLimit.c",
+   "0x1a3918_SysRecorder__getCpuBusyLimit.c",
+   "0x1a3920_SysRecorder__setFastDecisionConfig.c",
+   "0x1a393c_SysRecorder__getFastDecisionConfig.c",
+   "0x1a39b0_SysRecorder__setFeedbackConfig.c",
+   "0x1a39cc_SysRecorder__getFeedbackConfig.c",
+   "0x1a3a40_SysRecorder__setFrameDrop.c",
+   "0x1a3ab8_SysRecorder__getFrameDrop.c",
+   "0x1a3ac4_SysRecorder__setBuckState.c",
+   "0x1a3ad0_SysRecorder__getBuckState.c",
+   "0x1a3ad8_SysRecorder__setMFCpuLevel.c",
+   "0x1a3ae0_SysRecorder__getMFCpuLevel.c",
+   "0x1a3ae8_SysRecorder__setJumpState.c",
+   "0x1a3af4_SysRecorder__getJumpState.c",
+   "0x1a3afc_SysRecorder__addFreqToRecorder.c",
+   "0x1a3c08_SysRecorder__setDecisionRes.c",
+   "0x1a3c10_SysRecorder__setCpuBusyThresIndex.c",
+   "0x1a3c18_SysRecorder__getCpuBusyThresIndex.c"
+  ]
+ },
+ "Statistics": {
+  "methods": {
+   "notifyStat": {
+    "ret": "void",
+    "args": "STATISTICSTYPE, int, unsigned long, int, CLUSTERS, bool"
+   },
+   "addCurFreqStat": {
+    "ret": "void",
+    "args": "CLUSTERS, unsigned long"
+   },
+   "addMaxFreqStat": {
+    "ret": "void",
+    "args": "CLUSTERS, unsigned long"
+   },
+   "addMinFreqStat": {
+    "ret": "void",
+    "args": "CLUSTERS, unsigned long"
+   },
+   "addBoostStat": {
+    "ret": "void",
+    "args": "int, bool"
+   },
+   "addTargetFpsStat": {
+    "ret": "void",
+    "args": "int"
+   },
+   "Statistics": {
+    "ret": "void",
+    "args": ""
+   },
+   "addGameSceneStat": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "initGameSceneStr": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "print": {
+    "ret": "void",
+    "args": ""
+   },
+   "reportBigData": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >"
+   },
+   "clear": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1cc86c_Statistics__notifyStat.c",
+   "0x1cc988_Statistics__addCurFreqStat.c",
+   "0x1ccb40_Statistics__addMaxFreqStat.c",
+   "0x1ccd64_Statistics__addMinFreqStat.c",
+   "0x1ccf1c_Statistics__addBoostStat.c",
+   "0x1cd0fc_Statistics__addTargetFpsStat.c",
+   "0x1cd258_Statistics__Statistics.c",
+   "0x1cd3e0_Statistics__addGameSceneStat.c",
+   "0x1cd4c4_Statistics__initGameSceneStr.c",
+   "0x1cd5b8_Statistics__print.c",
+   "0x1cdfc0_Statistics__reportBigData.c",
+   "0x1ce06c_Statistics__clear.c",
+   "0x1ce16c_Statistics__init.c"
+  ]
+ },
+ "GameList": {
+  "methods": {
+   "contains": {
+    "ret": "bool",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   }
+  },
+  "pseudocode": [
+   "0x1ce1c4_GameList__contains.c"
+  ]
+ },
+ "GameListRecorder": {
+  "methods": {
+   "GameListRecorder": {
+    "ret": "void",
+    "args": ""
+   },
+   "~GameListRecorder": {
+    "ret": "void",
+    "args": ""
+   },
+   "loadData": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "contains": {
+    "ret": "bool",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   }
+  },
+  "pseudocode": [
+   "0x1ce528_GameListRecorder__GameListRecorder.c",
+   "0x1ce624_GameListRecorder___GameListRecorder.c",
+   "0x1ce650_GameListRecorder__loadData.c",
+   "0x1ce81c_GameListRecorder__contains.c"
+  ]
+ },
+ "ThermalControlRecoder": {
+  "methods": {
+   "ThermalControlRecoder": {
+    "ret": "void",
+    "args": ""
+   },
+   "~ThermalControlRecoder": {
+    "ret": "void",
+    "args": ""
+   },
+   "loadData": {
+    "ret": "void",
+    "args": "std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&"
+   },
+   "getLimit": {
+    "ret": "int32_t",
+    "args": "ThermalConfig&, int, bool"
+   },
+   "setClusterMap": {
+    "ret": "void",
+    "args": "std::__1::map<int, CLUSTERS, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, CLUSTERS> > >&"
+   },
+   "setCloudModel": {
+    "ret": "void",
+    "args": "std::__1::map<int, ThermalConfig, std::__1::greater<int>, std::__1::allocator<std::__1::pair<int const, ThermalConfig> > >&"
+   },
+   "clearCloudModel": {
+    "ret": "void",
+    "args": ""
+   },
+   "getModel": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "printModel": {
+    "ret": "void",
+    "args": "std::__1::map<int, ThermalConfig, std::__1::greater<int>, std::__1::allocator<std::__1::pair<int const, ThermalConfig> > >&"
+   }
+  },
+  "pseudocode": [
+   "0x1ce820_ThermalControlRecoder__ThermalControlRecoder.c",
+   "0x1ce864_ThermalControlRecoder___ThermalControlRecoder.c",
+   "0x1ce8b8_ThermalControlRecoder__loadData.c",
+   "0x1cee8c_ThermalControlRecoder__getLimit.c",
+   "0x1cef5c_ThermalControlRecoder__setClusterMap.c",
+   "0x1cf10c_ThermalControlRecoder__setCloudModel.c",
+   "0x1cf128_ThermalControlRecoder__clearCloudModel.c",
+   "0x1cf158_ThermalControlRecoder__getModel.c",
+   "0x1cf17c_ThermalControlRecoder__printModel.c"
+  ]
+ }
+}

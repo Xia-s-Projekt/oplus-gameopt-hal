@@ -1,0 +1,293 @@
+{
+ "Boost": {
+  "methods": {
+   "Boost": {
+    "ret": "void",
+    "args": ""
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FStabModel&"
+   },
+   "updateBoostFreq": {
+    "ret": "void",
+    "args": ""
+   },
+   "getFrameStep": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": "bool, FStabModel&"
+   },
+   "changedisableFlag": {
+    "ret": "void",
+    "args": "int"
+   },
+   "stopBoost": {
+    "ret": "void",
+    "args": ""
+   },
+   "forceStart": {
+    "ret": "void",
+    "args": ""
+   },
+   "forceStop": {
+    "ret": "void",
+    "args": ""
+   },
+   "frameTimeChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getStandardStage": {
+    "ret": "void",
+    "args": ""
+   },
+   "updateDynamicBoostLowFpsStep": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": ""
+   },
+   "deleteController": {
+    "ret": "void",
+    "args": ""
+   },
+   "releaseBoost": {
+    "ret": "uint32_t",
+    "args": ""
+   },
+   "setTimeStamp": {
+    "ret": "void",
+    "args": "long"
+   },
+   "setBufferNum": {
+    "ret": "void",
+    "args": "int"
+   },
+   "applyBoost": {
+    "ret": "void",
+    "args": "int"
+   },
+   "getBoostFreq": {
+    "ret": "void",
+    "args": "int"
+   },
+   "doBoost": {
+    "ret": "uint32_t",
+    "args": "std::__1::vector<unsigned long, std::__1::allocator<unsigned long> >, int"
+   },
+   "cancelBoost": {
+    "ret": "void",
+    "args": ""
+   },
+   "calculateWaitTime": {
+    "ret": "int64_t",
+    "args": "float, int, int&"
+   },
+   "checkEnable": {
+    "ret": "uint64_t",
+    "args": "unsigned long"
+   },
+   "checkBoostStatus": {
+    "ret": "int32_t",
+    "args": "int"
+   },
+   "setFrameBudget": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "getFTstage": {
+    "ret": "void",
+    "args": ""
+   },
+   "waitForFrameBudgetUpdate": {
+    "ret": "void",
+    "args": ""
+   },
+   "setDisableFlag": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "isDynamicBoostEnable": {
+    "ret": "bool",
+    "args": ""
+   },
+   "setDynamicBoostLowFps": {
+    "ret": "void",
+    "args": "bool"
+   },
+   "getDynamicBoostFrameTH": {
+    "ret": "uint64_t",
+    "args": "int"
+   },
+   "setDrop": {
+    "ret": "void",
+    "args": "int"
+   },
+   "setSysrecorderCallBack": {
+    "ret": "void",
+    "args": "std::__1::function<int ()>&&"
+   }
+  },
+  "pseudocode": [
+   "0x12a75c_std____function____func_Boost__Boost______1_std__allocator_Boost__Boos.c",
+   "0x1841a0_Boost__Boost.c",
+   "0x1844bc_Boost__updateModel.c",
+   "0x184680_Boost__updateBoostFreq.c",
+   "0x184b00_Boost__getFrameStep.c",
+   "0x184c68_Boost__init.c",
+   "0x1857b4_Boost__changedisableFlag.c",
+   "0x185ac0_Boost__stopBoost.c",
+   "0x185b94_Boost__forceStart.c",
+   "0x185d30_Boost__forceStop.c",
+   "0x185f4c_Boost__frameTimeChange.c",
+   "0x186380_Boost__getStandardStage.c",
+   "0x186414_Boost__updateDynamicBoostLowFpsStep.c",
+   "0x186574_Boost__notifyFrameProduce.c",
+   "0x186784_Boost__deleteController.c",
+   "0x186860_Boost__releaseBoost.c",
+   "0x1868f8_Boost__setTimeStamp.c",
+   "0x186910_Boost__setBufferNum.c",
+   "0x186964_Boost__applyBoost.c",
+   "0x186b38_Boost__getBoostFreq.c",
+   "0x186c90_Boost__doBoost.c",
+   "0x186dcc_Boost__cancelBoost.c",
+   "0x186ec0_Boost__calculateWaitTime.c",
+   "0x187004_Boost__checkEnable.c",
+   "0x18700c_Boost__checkBoostStatus.c",
+   "0x187118_Boost__setFrameBudget.c",
+   "0x18724c_Boost__getFTstage.c",
+   "0x1872fc_Boost__waitForFrameBudgetUpdate.c",
+   "0x1873b4_Boost__setDisableFlag.c",
+   "0x1875c0_Boost__isDynamicBoostEnable.c",
+   "0x1875c8_Boost__setDynamicBoostLowFps.c",
+   "0x187698_Boost__getDynamicBoostFrameTH.c",
+   "0x1876fc_Boost__setDrop.c",
+   "0x187704_Boost__setSysrecorderCallBack.c"
+  ]
+ },
+ "Predictor": {
+  "methods": {
+   "init": {
+    "ret": "void",
+    "args": ""
+   },
+   "~Predictor": {
+    "ret": "void",
+    "args": ""
+   },
+   "run": {
+    "ret": "int",
+    "args": "int"
+   },
+   "addData": {
+    "ret": "int32_t",
+    "args": "int"
+   },
+   "setTunningParam": {
+    "ret": "void",
+    "args": "float, int"
+   },
+   "setFrameLoss": {
+    "ret": "void",
+    "args": "bool, bool, bool"
+   }
+  },
+  "pseudocode": [
+   "0x187f90_Predictor___Predictor.c",
+   "0x187fd0_Predictor__run.c",
+   "0x187fd8_Predictor__addData.c",
+   "0x1880b4_Predictor__setTunningParam.c",
+   "0x1880ec_Predictor__setFrameLoss.c",
+   "0x188934_Predictor___Predictor.c"
+  ]
+ },
+ "UtilPredictor": {
+  "methods": {
+   "UtilPredictor": {
+    "ret": "void",
+    "args": "UTILPREDICTMETHOD"
+   },
+   "updateParam": {
+    "ret": "void",
+    "args": "float, int"
+   },
+   "doPrediction": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyFrameDrop": {
+    "ret": "void",
+    "args": "bool, bool, bool"
+   }
+  },
+  "pseudocode": [
+   "0x188734_UtilPredictor__UtilPredictor.c",
+   "0x188890_UtilPredictor__updateParam.c",
+   "0x188908_UtilPredictor__doPrediction.c",
+   "0x188918_UtilPredictor__notifyFrameDrop.c"
+  ]
+ },
+ "Smooth": {
+  "methods": {
+   "~Smooth": {
+    "ret": "void",
+    "args": ""
+   },
+   "init": {
+    "ret": "void",
+    "args": ""
+   },
+   "run": {
+    "ret": "int",
+    "args": "int"
+   },
+   "setTunningParam": {
+    "ret": "void",
+    "args": "float, int"
+   }
+  },
+  "pseudocode": [
+   "0x188128_Smooth__init.c",
+   "0x188144_Smooth__run.c",
+   "0x188258_Smooth__setTunningParam.c"
+  ]
+ },
+ "HistoryBase": {
+  "methods": {
+   "init": {
+    "ret": "void",
+    "args": ""
+   },
+   "setFrameLoss": {
+    "ret": "void",
+    "args": "bool, bool, bool"
+   },
+   "run": {
+    "ret": "int",
+    "args": "int"
+   },
+   "setTunningParam": {
+    "ret": "void",
+    "args": "float, int"
+   },
+   "~HistoryBase": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1882ac_HistoryBase__init.c",
+   "0x18832c_HistoryBase__setFrameLoss.c",
+   "0x18835c_HistoryBase__run.c",
+   "0x1886c4_HistoryBase__setTunningParam.c",
+   "0x188968_HistoryBase___HistoryBase.c",
+   "0x1889f8_HistoryBase___HistoryBase.c"
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "FrameBudget": {
+  "methods": {
+   "FrameBudget": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "int, long"
+   },
+   "addFrameInterval": {
+    "ret": "bool",
+    "args": "int, long"
+   },
+   "calibrateConsumeTime": {
+    "ret": "void",
+    "args": "unsigned long"
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyTargetFpsChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyThermalFpsChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "registerFpsCallback": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x15326c_FrameBudget__FrameBudget.c",
+   "0x153384_FrameBudget__notifyFrameProduce.c",
+   "0x153630_FrameBudget__addFrameInterval.c",
+   "0x153760_FrameBudget__calibrateConsumeTime.c",
+   "0x1537f4_FrameBudget__reset.c",
+   "0x153894_FrameBudget__notifyTargetFpsChange.c",
+   "0x153984_FrameBudget__notifyThermalFpsChange.c",
+   "0x153b3c_FrameBudget__registerFpsCallback.c"
+  ]
+ },
+ "FrameGovernor": {
+  "methods": {
+   "FrameGovernor": {
+    "ret": "void",
+    "args": ""
+   },
+   "~FrameGovernor": {
+    "ret": "void",
+    "args": ""
+   },
+   "releaseControl": {
+    "ret": "uint32_t",
+    "args": ""
+   },
+   "initModel": {
+    "ret": "void",
+    "args": "FrameModel&"
+   },
+   "notifyResetScenes": {
+    "ret": "void",
+    "args": "std::__1::vector<int, std::__1::allocator<int> >&"
+   },
+   "notifyTargetFps": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyTemp": {
+    "ret": "void",
+    "args": "float"
+   },
+   "calculateFps": {
+    "ret": "void",
+    "args": "float"
+   },
+   "decideFps": {
+    "ret": "int",
+    "args": ""
+   },
+   "makeControl": {
+    "ret": "uint32_t",
+    "args": "int, float"
+   },
+   "setRefreshRate": {
+    "ret": "void",
+    "args": "int, float"
+   },
+   "notifyEnvTemp": {
+    "ret": "void",
+    "args": "float"
+   },
+   "getNLFrameLimit": {
+    "ret": "uint64_t",
+    "args": "float, int&"
+   },
+   "recalculate": {
+    "ret": "void",
+    "args": ""
+   },
+   "endLoop": {
+    "ret": "void",
+    "args": ""
+   },
+   "resetFps": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyFpsRangeChange": {
+    "ret": "void",
+    "args": "Range&"
+   },
+   "notifyTempOffsetChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyShapeChange": {
+    "ret": "void",
+    "args": "std::__1::vector<Line, std::__1::allocator<Line> >&"
+   },
+   "notifyNLShape": {
+    "ret": "void",
+    "args": "std::__1::map<int, int, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, int> > >&"
+   }
+  },
+  "pseudocode": [
+   "0x16e970_FrameGovernor__FrameGovernor.c",
+   "0x16eac8_FrameGovernor___FrameGovernor.c",
+   "0x16eba4_FrameGovernor__releaseControl.c",
+   "0x16eca4_FrameGovernor__initModel.c",
+   "0x16f18c_FrameGovernor__notifyResetScenes.c",
+   "0x16f454_FrameGovernor__notifyTargetFps.c",
+   "0x16f654_FrameGovernor__notifyTemp.c",
+   "0x16f82c_FrameGovernor__calculateFps.c",
+   "0x170208_FrameGovernor__decideFps.c",
+   "0x1703ec_FrameGovernor__makeControl.c",
+   "0x170618_FrameGovernor__setRefreshRate.c",
+   "0x17071c_FrameGovernor__notifyEnvTemp.c",
+   "0x1707a4_FrameGovernor__getNLFrameLimit.c",
+   "0x170a80_FrameGovernor__recalculate.c",
+   "0x170ba0_FrameGovernor__endLoop.c",
+   "0x170c20_FrameGovernor__resetFps.c",
+   "0x170de0_FrameGovernor__notifyFpsRangeChange.c",
+   "0x171074_FrameGovernor__notifyTempOffsetChange.c",
+   "0x17116c_FrameGovernor__notifyShapeChange.c",
+   "0x171274_FrameGovernor__notifyNLShape.c"
+  ]
+ },
+ "FrsGovernor": {
+  "methods": {
+   "FrsGovernor": {
+    "ret": "void",
+    "args": ""
+   },
+   "initModel": {
+    "ret": "void",
+    "args": "FrsModel&"
+   },
+   "notifyEnvTemp": {
+    "ret": "void",
+    "args": "float"
+   },
+   "notifyShellTemp": {
+    "ret": "void",
+    "args": "float"
+   },
+   "makeFrameControl": {
+    "ret": "uint32_t",
+    "args": "int, float"
+   },
+   "resetFps": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyTempOffsetChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyTempGapChange": {
+    "ret": "void",
+    "args": "float"
+   },
+   "notifyMinimumFpsChange": {
+    "ret": "void",
+    "args": "int"
+   },
+   "notifyStartTempChange": {
+    "ret": "void",
+    "args": "float"
+   },
+   "notifyTargetTempChange": {
+    "ret": "void",
+    "args": "float"
+   },
+   "notifySlopChange": {
+    "ret": "void",
+    "args": "float"
+   },
+   "notifyMidPositionChange": {
+    "ret": "void",
+    "args": "float"
+   },
+   "notifySpeedChange": {
+    "ret": "void",
+    "args": "float"
+   }
+  },
+  "pseudocode": [
+   "0x171a40_FrsGovernor__FrsGovernor.c",
+   "0x171aa0_FrsGovernor__initModel.c",
+   "0x171d50_FrsGovernor__notifyEnvTemp.c",
+   "0x171de0_FrsGovernor__notifyShellTemp.c",
+   "0x171f04_FrsGovernor__makeFrameControl.c",
+   "0x1721cc_FrsGovernor__resetFps.c",
+   "0x172360_FrsGovernor__notifyTempOffsetChange.c",
+   "0x1723a8_FrsGovernor__notifyTempGapChange.c",
+   "0x1723f0_FrsGovernor__notifyMinimumFpsChange.c",
+   "0x172438_FrsGovernor__notifyStartTempChange.c",
+   "0x172480_FrsGovernor__notifyTargetTempChange.c",
+   "0x1724c8_FrsGovernor__notifySlopChange.c",
+   "0x172510_FrsGovernor__notifyMidPositionChange.c",
+   "0x172558_FrsGovernor__notifySpeedChange.c"
+  ]
+ },
+ "FrameDataTracker": {
+  "methods": {
+   "FrameDataTracker": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyProduceFrame": {
+    "ret": "void",
+    "args": "long"
+   },
+   "monitorFpsForDynamicBoost": {
+    "ret": "void",
+    "args": "long"
+   },
+   "printFps": {
+    "ret": "void",
+    "args": ""
+   },
+   "notifyCalculateFpsChange": {
+    "ret": "void",
+    "args": ""
+   },
+   "reset": {
+    "ret": "void",
+    "args": ""
+   },
+   "registerFpsCallback": {
+    "ret": "void",
+    "args": ""
+   }
+  },
+  "pseudocode": [
+   "0x1332fc_FrameDataTracker__FrameDataTracker.c",
+   "0x1333d4_FrameDataTracker__notifyProduceFrame.c",
+   "0x1335e0_FrameDataTracker__monitorFpsForDynamicBoost.c",
+   "0x133898_FrameDataTracker__printFps.c",
+   "0x133a30_FrameDataTracker__notifyCalculateFpsChange.c",
+   "0x133bd4_FrameDataTracker__reset.c",
+   "0x133d34_FrameDataTracker__registerFpsCallback.c"
+  ]
+ },
+ "FrameInsert": {
+  "methods": {
+   "FrameInsert": {
+    "ret": "void",
+    "args": ""
+   },
+   "frameInsertChange": {
+    "ret": "void",
+    "args": "int"
+   }
+  },
+  "pseudocode": [
+   "0x1980c4_FrameInsert__FrameInsert.c"
+  ]
+ }
+}

@@ -1,0 +1,555 @@
+{
+ "SystemContainer": {
+  "methods": {
+   "~SystemContainer": {
+    "ret": "void",
+    "args": "",
+    "addr": 1546096
+   },
+   "getCurrentControlLevel": {
+    "ret": "undefined8 __thiscall",
+    "args": "CONTROLTYPE",
+    "addr": 1731664
+   },
+   "getCurrentControlFreq": {
+    "ret": "undefined8 __thiscall",
+    "args": "CONTROLTYPE",
+    "addr": 1731732
+   },
+   "getCpuFreq": {
+    "ret": "void",
+    "args": "",
+    "addr": 1732668
+   },
+   "getGpuFreq": {
+    "ret": "uint64_t",
+    "args": "",
+    "addr": 1732676
+   },
+   "getCpuLimit": {
+    "ret": "void",
+    "args": "",
+    "addr": 1732808
+   },
+   "getCpuBusy": {
+    "ret": "void",
+    "args": "",
+    "addr": 1732816
+   },
+   "getGpuLimit": {
+    "ret": "void",
+    "args": "",
+    "addr": 1732816
+   },
+   "getCpuLoad": {
+    "ret": "void",
+    "args": "",
+    "addr": 1732824
+   },
+   "getFbgUtil": {
+    "ret": "void",
+    "args": "RTGTYPE",
+    "addr": 1732832
+   },
+   "getFbgRunningTime": {
+    "ret": "void",
+    "args": "",
+    "addr": 1732840
+   },
+   "updateControllerLimit": {
+    "ret": "void",
+    "args": "CONTROLTYPE, int, int",
+    "addr": 1732848
+   },
+   "updateGoldControllerLimit": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1733276
+   },
+   "updateTitaniumControllerLimit": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1733292
+   },
+   "updateSilverControllerLimit": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1733308
+   },
+   "updatePrimeControllerLimit": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1733324
+   },
+   "adjustFreqLimitByFrame": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1733340
+   },
+   "startControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1733356
+   },
+   "resetControl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1733620
+   }
+  },
+  "pseudocode": [
+   "0x179770_SystemContainer___SystemContainer.c",
+   "0x1a4e88_SystemContainer__SystemContainer.c",
+   "0x1a4fac_SystemContainer__refresh.c",
+   "0x1a4ff0_SystemContainer__readAllInfo.c",
+   "0x1a5674_SystemContainer__setupControllers.c",
+   "0x1a6b84_SystemContainer__doControlCore.c",
+   "0x1a6c50_SystemContainer__getCurrentControlLevel.c",
+   "0x1a6c94_SystemContainer__getCurrentControlFreq.c",
+   "0x1a6cd8_SystemContainer__getControllerInfo.c",
+   "0x1a6e78_SystemContainer__checkActionSetAllowed.c",
+   "0x1a6f6c_SystemContainer__getAllData.c",
+   "0x1a703c_SystemContainer__getCpuFreq.c",
+   "0x1a7044_SystemContainer__getGpuFreq.c",
+   "0x1a70c8_SystemContainer__getCpuLimit.c",
+   "0x1a70d0_SystemContainer__getGpuLimit.c",
+   "0x1a70d8_SystemContainer__getCpuLoad.c",
+   "0x1a70e0_SystemContainer__getFbgUtil.c",
+   "0x1a70e8_SystemContainer__getFbgRunningTime.c",
+   "0x1a70f0_SystemContainer__updateControllerLimit.c",
+   "0x1a729c_SystemContainer__updateGoldControllerLimit.c",
+   "0x1a72ac_SystemContainer__updateTitaniumControllerLimit.c",
+   "0x1a72bc_SystemContainer__updateSilverControllerLimit.c",
+   "0x1a72cc_SystemContainer__updatePrimeControllerLimit.c",
+   "0x1a72dc_SystemContainer__adjustFreqLimitByFrame.c",
+   "0x1a72ec_SystemContainer__startControl.c",
+   "0x1a73f4_SystemContainer__resetControl.c",
+   "0x1a7424_SystemContainer__applyAction.c",
+   "0x1a757c_SystemContainer__applyAction.c"
+  ]
+ },
+ "FeatureReactor": {
+  "methods": {
+   "FeatureReactor": {
+    "ret": "void",
+    "args": "",
+    "addr": 1879336
+   }
+  },
+  "pseudocode": [
+   "0x1cad28_FeatureReactor__FeatureReactor.c",
+   "0x1cad54_FeatureReactor__registerGameSceneObserver.c",
+   "0x1cb148_FeatureReactor__switchGameSceneObserver.c",
+   "0x1cb41c_FeatureReactor__releaseGameSceneObserver.c"
+  ]
+ },
+ "InfoCollector": {
+  "methods": {
+   "updateTaskutil": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1810912
+   },
+   "updateDrawCall": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1831400
+   },
+   "newFrameProduce": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1840348
+   },
+   "~InfoCollector": {
+    "ret": "void",
+    "args": "",
+    "addr": 1873064
+   }
+  },
+  "pseudocode": [
+   "0x1ba068_InfoCollector__updateCpuLoad.c",
+   "0x1ba1e0_InfoCollector__updateTaskutil.c",
+   "0x1bedbc_InfoCollector__updateInputData.c",
+   "0x1bf1e8_InfoCollector__updateDrawCall.c",
+   "0x1c14dc_InfoCollector__newFrameProduce.c",
+   "0x1c94a8_InfoCollector___InfoCollector.c",
+   "0x1c955c_InfoCollector__CpuInfo___CpuInfo.c"
+  ]
+ },
+ "GameSceneCenter": {
+  "methods": {
+   "GameSceneCenter": {
+    "ret": "void",
+    "args": "",
+    "addr": 1469628
+   },
+   "notifyGameScene": {
+    "ret": "void",
+    "args": "int, int, int",
+    "addr": 1469668
+   },
+   "gameSceneChange": {
+    "ret": "void",
+    "args": "int, int",
+    "addr": 1471736
+   },
+   "reset": {
+    "ret": "void",
+    "args": "",
+    "addr": 1471808
+   }
+  },
+  "pseudocode": [
+   "0x166cbc_GameSceneCenter__GameSceneCenter.c",
+   "0x166ce4_GameSceneCenter__notifyGameScene.c",
+   "0x16707c_GameSceneCenter__registerCallback.c",
+   "0x1673b4_GameSceneCenter__unregisterCallback.c",
+   "0x1674f8_GameSceneCenter__gameSceneChange.c",
+   "0x167540_GameSceneCenter__reset.c"
+  ]
+ },
+ "GameoptIoctl": {
+  "methods": {
+   "GameoptIoctl": {
+    "ret": "void",
+    "args": "",
+    "addr": 1753104
+   },
+   "init": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1753272
+   },
+   "useFbg": {
+    "ret": "bool",
+    "args": "",
+    "addr": 1753404
+   },
+   "removeKeyThread": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1754208
+   },
+   "readFbgInfo": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1755376
+   },
+   "getCurrentRunningTime": {
+    "ret": "undefined4 __thiscall",
+    "args": "",
+    "addr": 1755608
+   },
+   "getCurrentUtil": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1755748
+   }
+  },
+  "pseudocode": [
+   "0x1ac010_GameoptIoctl__GameoptIoctl.c",
+   "0x1ac0b8_GameoptIoctl__init.c",
+   "0x1ac13c_GameoptIoctl__useFbg.c",
+   "0x1ac238_GameoptIoctl__addKeyThread.c",
+   "0x1ac460_GameoptIoctl__removeKeyThread.c",
+   "0x1ac614_GameoptIoctl__removeKeyThread.c",
+   "0x1ac8f0_GameoptIoctl__readFbgInfo.c",
+   "0x1ac9d8_GameoptIoctl__getCurrentRunningTime.c",
+   "0x1aca64_GameoptIoctl__getCurrentUtil.c",
+   "0x1acaf0_GameoptIoctl__bindMainThread.c",
+   "0x1acc8c_GameoptIoctl__unbindMainThread.c"
+  ]
+ },
+ "Frs": {
+  "methods": {
+   "registerFeature": {
+    "ret": "void",
+    "args": "GPAFEATURES",
+    "addr": 1766760
+   },
+   "Frs": {
+    "ret": "void",
+    "args": "",
+    "addr": 1769264
+   },
+   "~Frs": {
+    "ret": "void",
+    "args": "",
+    "addr": 1769548
+   },
+   "isFeatureEnable": {
+    "ret": "ulong",
+    "args": "unsigned long",
+    "addr": 1769648
+   },
+   "featureStart": {
+    "ret": "undefined8 __thiscall",
+    "args": "FrsModel&",
+    "addr": 1769656
+   },
+   "featureStop": {
+    "ret": "void",
+    "args": "",
+    "addr": 1769836
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FrsModel&",
+    "addr": 1769852
+   }
+  },
+  "pseudocode": [
+   "0x1af568_Frs__registerFeature.c",
+   "0x1aff30_Frs__Frs.c",
+   "0x1afff0_Frs___Frs.c",
+   "0x1b004c_Frs___Frs.c",
+   "0x1b00b0_Frs__isFeatureEnable.c",
+   "0x1b00b8_Frs__featureStart.c",
+   "0x1b016c_Frs__featureStop.c",
+   "0x1b017c_Frs__updateModel.c"
+  ]
+ },
+ "FrameTunning": {
+  "methods": {
+   "FrameTunning": {
+    "ret": "void",
+    "args": "",
+    "addr": 1766276
+   },
+   "~FrameTunning": {
+    "ret": "void",
+    "args": "",
+    "addr": 1766716
+   },
+   "isFeatureEnable": {
+    "ret": "ulong",
+    "args": "unsigned long",
+    "addr": 1766752
+   },
+   "registerFeature": {
+    "ret": "void",
+    "args": "GPAFEATURES",
+    "addr": 1766760
+   },
+   "featureStart": {
+    "ret": "undefined8 __thiscall",
+    "args": "FrameModel&",
+    "addr": 1766872
+   },
+   "featureStop": {
+    "ret": "undefined8 __thiscall",
+    "args": "",
+    "addr": 1767124
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FrameModel&",
+    "addr": 1767176
+   }
+  },
+  "pseudocode": [
+   "0x1af384_FrameTunning__FrameTunning.c",
+   "0x1af4a8_FrameTunning___FrameTunning.c",
+   "0x1af53c_FrameTunning___FrameTunning.c",
+   "0x1af560_FrameTunning__isFeatureEnable.c",
+   "0x1af5d8_FrameTunning__featureStart.c",
+   "0x1af6d4_FrameTunning__featureStop.c",
+   "0x1af708_FrameTunning__updateModel.c"
+  ]
+ },
+ "Boost": {
+  "methods": {
+   "Boost": {
+    "ret": "void",
+    "args": "",
+    "addr": 1589664
+   },
+   "updateModel": {
+    "ret": "void",
+    "args": "FStabModel&",
+    "addr": 1590460
+   },
+   "updateBoostFreq": {
+    "ret": "void",
+    "args": "",
+    "addr": 1590912
+   },
+   "getFrameStep": {
+    "ret": "void",
+    "args": "",
+    "addr": 1592064
+   },
+   "init": {
+    "ret": "void",
+    "args": "bool, FStabModel&",
+    "addr": 1592424
+   },
+   "changedisableFlag": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1595316
+   },
+   "stopBoost": {
+    "ret": "void",
+    "args": "",
+    "addr": 1596096
+   },
+   "forceStart": {
+    "ret": "void",
+    "args": "",
+    "addr": 1596308
+   },
+   "forceStop": {
+    "ret": "void",
+    "args": "",
+    "addr": 1596720
+   },
+   "frameTimeChange": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1597260
+   },
+   "getStandardStage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1598336
+   },
+   "updateDynamicBoostLowFpsStep": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1598484
+   },
+   "notifyFrameProduce": {
+    "ret": "void",
+    "args": "",
+    "addr": 1598836
+   },
+   "deleteController": {
+    "ret": "void",
+    "args": "",
+    "addr": 1599364
+   },
+   "releaseBoost": {
+    "ret": "uint",
+    "args": "",
+    "addr": 1599584
+   },
+   "setTimeStamp": {
+    "ret": "void",
+    "args": "long",
+    "addr": 1599736
+   },
+   "setBufferNum": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1599760
+   },
+   "applyBoost": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1599844
+   },
+   "getBoostFreq": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1600312
+   },
+   "cancelBoost": {
+    "ret": "void",
+    "args": "",
+    "addr": 1600972
+   },
+   "calculateWaitTime": {
+    "ret": "long",
+    "args": "float, int, int&",
+    "addr": 1601216
+   },
+   "checkEnable": {
+    "ret": "ulong",
+    "args": "unsigned long",
+    "addr": 1601540
+   },
+   "checkBoostStatus": {
+    "ret": "undefined4 __thiscall",
+    "args": "int",
+    "addr": 1601548
+   },
+   "setFrameBudget": {
+    "ret": "void",
+    "args": "unsigned long",
+    "addr": 1601816
+   },
+   "getFTstage": {
+    "ret": "void",
+    "args": "",
+    "addr": 1602124
+   },
+   "waitForFrameBudgetUpdate": {
+    "ret": "void",
+    "args": "",
+    "addr": 1602300
+   },
+   "setDisableFlag": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1602484
+   },
+   "isDynamicBoostEnable": {
+    "ret": "Boost",
+    "args": "",
+    "addr": 1603008
+   },
+   "setDynamicBoostLowFps": {
+    "ret": "void",
+    "args": "bool",
+    "addr": 1603016
+   },
+   "getDynamicBoostFrameTH": {
+    "ret": "ulong",
+    "args": "int",
+    "addr": 1603224
+   },
+   "setDrop": {
+    "ret": "void",
+    "args": "int",
+    "addr": 1603324
+   }
+  },
+  "pseudocode": [
+   "0x12a75c_std____function____func_Boost__Boost______1_std__allocator_Boost__Boos.c",
+   "0x1841a0_Boost__Boost.c",
+   "0x1844bc_Boost__updateModel.c",
+   "0x184680_Boost__updateBoostFreq.c",
+   "0x184b00_Boost__getFrameStep.c",
+   "0x184c68_Boost__init.c",
+   "0x1857b4_Boost__changedisableFlag.c",
+   "0x185ac0_Boost__stopBoost.c",
+   "0x185b94_Boost__forceStart.c",
+   "0x185d30_Boost__forceStop.c",
+   "0x185f4c_Boost__frameTimeChange.c",
+   "0x186380_Boost__getStandardStage.c",
+   "0x186414_Boost__updateDynamicBoostLowFpsStep.c",
+   "0x186574_Boost__notifyFrameProduce.c",
+   "0x186784_Boost__deleteController.c",
+   "0x186860_Boost__releaseBoost.c",
+   "0x1868f8_Boost__setTimeStamp.c",
+   "0x186910_Boost__setBufferNum.c",
+   "0x186964_Boost__applyBoost.c",
+   "0x186b38_Boost__getBoostFreq.c",
+   "0x186c90_Boost__doBoost.c",
+   "0x186dcc_Boost__cancelBoost.c",
+   "0x186ec0_Boost__calculateWaitTime.c",
+   "0x187004_Boost__checkEnable.c",
+   "0x18700c_Boost__checkBoostStatus.c",
+   "0x187118_Boost__setFrameBudget.c",
+   "0x18724c_Boost__getFTstage.c",
+   "0x1872fc_Boost__waitForFrameBudgetUpdate.c",
+   "0x1873b4_Boost__setDisableFlag.c",
+   "0x1875c0_Boost__isDynamicBoostEnable.c",
+   "0x1875c8_Boost__setDynamicBoostLowFps.c",
+   "0x187698_Boost__getDynamicBoostFrameTH.c",
+   "0x1876fc_Boost__setDrop.c",
+   "0x187704_Boost__setSysrecorderCallBack.c"
+  ]
+ }
+}
