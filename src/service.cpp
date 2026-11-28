@@ -7,7 +7,8 @@
  * LogMessage, and the failing check sits at line 0x25 (37) of that file.
  *
  * Behaviour, in the order the instructions execute:
- *   1. log "oplus gameopt service init!" at priority 3 when gLogLevel >= 1
+ *   1. log "oplus gameopt service init!" at priority 3 when the central
+ *      Rianixia debug prop is enabled
  *   2. ABinderProcess_setThreadPoolMaxThreadCount(0)
  *   3. construct GameOptHalService (0x50 bytes) and wrap it in a SharedRefBase
  *   4. build the instance name  <descriptor> + "/default"

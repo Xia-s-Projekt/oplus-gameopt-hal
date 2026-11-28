@@ -1,19 +1,54 @@
 /*
- * Log.cpp - the global verbosity gate.
+ * Log.cpp - the central debug gate.
  *
- * The shipped binary keeps the log level in a single global word and
- * compares it before every log statement:
- *   priority <= 3  ->  printed when level > 0
- *   priority >= 4  ->  printed when level > -1
+ * All verbose lines are gated by ONE property, shared with the other
+ * Rianixia HALs:
  *
- * The level is changed at runtime by the "loglevel switch %s" message, which
- * accepts any value below 4.
+ *   persist.vendor.rianixia.debug  (checked first)
+ *   persist.sys.rianixia.debug
+ *
+ * "1" / "true" enables; unset / "0" / "false" disables. On Android the value
+ * is read with __system_property_get(); host build checks RIANIXIA_DEBUG.
+ *
+ * The old per-binary runtime "loglevel switch" was diagnostic-only and is
+ * no longer honoured in production: it emitted logs but changed no game
+ * behaviour. ERROR/FATAL lines are unconditional.
  */
 
 #include "gameopt/Log.h"
+#include "gameopt/DebugGate.h"
+
+#include <cstdlib>
+#include <cstring>
+#include <strings.h>
+
+#ifdef __ANDROID__
+#include <sys/system_properties.h>
+#endif
 
 namespace gopt {
+namespace {
 
-int gLogLevel = 1;
+bool enabledValue(const char* v) {
+    return v != nullptr &&
+           (std::strcmp(v, "1") == 0 || ::strcasecmp(v, "true") == 0);
+}
+
+}  // namespace
+
+bool debugEnabled() {
+#ifdef __ANDROID__
+    char value[PROP_VALUE_MAX] = {};
+    int n = __system_property_get("persist.vendor.rianixia.debug", value);
+    if (n <= 0) {
+        value[0] = '\0';
+        n = __system_property_get("persist.sys.rianixia.debug", value);
+    }
+    return n > 0 && enabledValue(value);
+#else
+    // No property service off-target; the env var is only a host-test aid.
+    return enabledValue(std::getenv("RIANIXIA_DEBUG"));
+#endif
+}
 
 }  // namespace gopt

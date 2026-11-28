@@ -1,24 +1,21 @@
 /*
  * Log.h - logging shim used across the gameopt HAL.
  *
- * The shipped binary logs through android_log_write() with the fixed tag
- * "gameoptHal" and a level gate stored in a single global (DAT_001f0800 in the
- * decompilation). The gate is checked with `0 < gate` before INFO level logs
- * and `-1 < gate` before ERROR level logs, i.e. the global is a log level
- * where higher means more verbose, and the binary is compiled against a
- * logging macro that looks like:
+ * The shipped binary gated its INFO/WARN lines on a runtime global set by a
+ * "loglevel switch" message. That per-binary knob has been replaced by the
+ * one central Rianixia debug property (see DebugGate.h). ERROR/FATAL lines
+ * stay unconditional.
  *
- *     ALOG_LOG(level, "gameoptHal") << "...";
- *
- * The numeric priorities observed in the binary are
- *   3 = INFO, 4 = WARN, 5 = ERROR, 6 = FATAL
- * (android_log_write priorities are 3..7, so these are the raw prio values
- * passed to __android_log_print).
+ * Numeric priorities used here (raw __android_log_print values):
+ *   3 = INFO, 4 = WARN, 5 = ERROR, 6 = FATAL.
+ * INFO and WARN are gated; ERROR/FATAL always reach logcat.
  */
 
 #pragma once
 
 #include <android/log.h>
+
+#include "gameopt/DebugGate.h"
 
 namespace gopt {
 
@@ -26,19 +23,13 @@ namespace gopt {
 static constexpr const char* kLogTag = "gameoptHal";
 
 /**
- * Global verbosity gate. The binary keeps it in one global word and compares
- * it with 0 / -1 before emitting a log line, so a lower value silences the
- * service. It is settable at runtime (the "loglevel switch %s" message).
+ * Emits a log line. INFO/WARN require the central debug prop; ERROR/FATAL
+ * are genuine failures and are never silenced.
  */
-extern int gLogLevel;
-
-/** Emits a log line when the current level allows it. */
-#define GAMEOPT_LOG(prio, ...)                             \
-    do {                                                   \
-        if ((prio) >= 4 ? (-1 < ::gopt::gLogLevel)     \
-                        : (0 < ::gopt::gLogLevel)) {    \
-            __android_log_print((prio), ::gopt::kLogTag, __VA_ARGS__); \
-        }                                                  \
+#define GAMEOPT_LOG(prio, ...)                                        \
+    do {                                                              \
+        if ((prio) <= 4 && !::gopt::debugEnabled()) break;            \
+        __android_log_print((prio), ::gopt::kLogTag, __VA_ARGS__);     \
     } while (0)
 
 #define GAMEOPT_LOGI(...) GAMEOPT_LOG(3, __VA_ARGS__)

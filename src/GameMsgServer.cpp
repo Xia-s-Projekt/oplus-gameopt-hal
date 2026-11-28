@@ -119,14 +119,11 @@ void GameMsgServer::handleMessage(const GameMessage& msg) {
             packageSwitch(msg.str1);
             break;
 
-        case MSG_LOG_LEVEL: {
-            GAMEOPT_LOGW("loglevel switch %s", msg.str1.c_str());
-            int level = atoi(msg.str1.c_str());
-            if (level < 4) {
-                gLogLevel = level;
-            }
+        case MSG_LOG_LEVEL:
+            // Diagnostic-only switch. Kept as a no-op in production: verbose
+            // logging is controlled solely by the central Rianixia debug prop.
+            GAMEOPT_LOGW("loglevel switch %s (runtime level ignored)", msg.str1.c_str());
             break;
-        }
 
         case MSG_NOTIFY_TOP_APP:
             GAMEOPT_LOGI("notify top app %s", msg.str1.c_str());
