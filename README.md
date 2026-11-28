@@ -1,11 +1,59 @@
-# OPlus gameopt AIDL HAL
+# OplusGameopt
 
-Standalone implementation of `vendor.oplus.hardware.gameopt.IGameOptHalService` (v2) for AArch64 Android. No OPlus libraries and no `libcutils` shadow are required; the binary links only to system libs (`libbinder_ndk`, `liblog`, `libm`, `libdl`, `libc`, `libc++`).
+A standalone C++ implementation of the OPlus gameopt AIDL HAL service.
 
-Build:
+## What it does
 
-```sh
-./standalone/build.sh
+Functionally, gameopt is the framework's game-mode control surface. The
+framework reports game state, frame-buffer production and key threads to it,
+and registers a callback so the HAL can push optimisation hints back.
+
+`OplusGameopt` registers
+`vendor.oplus.hardware.gameopt.IGameOptHalService` (version 2) with the Android
+service manager and serves its six methods plus the reserved
+`getInterfaceVersion` and `getInterfaceHash` transactions. Notifications are
+accepted and callbacks can be registered or removed; the service stays resident
+in the binder thread pool.
+
+The binder transport uses the NDK C API. The service needs no OPlus libraries
+and does not shadow `libcutils`: it links only to `libbinder_ndk`, `liblog`,
+`libm`, `libdl`, `libc` and `libc++`.
+
+## Layout
+
+- `aidl/` — the interface definitions. Method order defines transaction codes
+  and is load-bearing.
+- `include/`, `src/` — the reconstructed service and its internal controllers.
+- `standalone/` — `build.sh` builds the service without an AOSP tree;
+  `dist/` receives the stripped AArch64 binary.
+
+## Requirements
+
+- An Android NDK providing `aarch64-linux-android34-clang` and `llvm-strip`.
+  Set `NDK` to the NDK root.
+- AIDL 34.0.0 (`AIDL`) and AOSP platform binder headers (`BINDER_HEADERS`).
+- A platform `libbinder_ndk.so` exporting `AServiceManager_addService` and the
+  `ABinderProcess_*` entry points (`LIBBINDER_NDK`).
+
+## Prebuilt
+
+[Get Prebuilt](https://github.com/Xia-s-Projekt/oplus-gameopt-hal/releases/latest) — AArch64 ODM archive containing the service under `odm/bin/hw/`, its init rc under `odm/etc/init/`, and the VINTF manifest under `odm/etc/vintf/manifest/`.
+
+## Build
+
+```bash
+NDK=/path/to/android-ndk \
+AIDL=/path/to/build-tools/34.0.0/aidl \
+BINDER_HEADERS=/path/to/include_platform \
+LIBBINDER_NDK=/path/to/platform/libbinder_ndk.so \
+  standalone/build.sh
 ```
 
-The built service is staged at `standalone/dist/vendor.oplus.hardware.gameopt-service`.
+The stripped release binary is written to
+`standalone/dist/vendor.oplus.hardware.gameopt-service`.
+
+## Staging
+
+Copy the built service to `vendor/bin/hw/vendor.oplus.hardware.gameopt-service`
+in an unpacked vendor tree. The init rc and VINTF manifest that reference that
+path are supplied by the target platform.
